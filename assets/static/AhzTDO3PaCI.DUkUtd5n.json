@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T16:37:35Z",
+ "reviewedAt": "2026-12-22T16:41:13Z",
  "tracks": [
   {
    "language": "en",
@@ -3270,7 +3270,7 @@
     {
      "start": 4743.61,
      "end": 4747.05,
-     "text": "After What's My L, the Ikizulive members"
+     "text": "After \"What is my L?\",\nthe Ikizulive members"
     },
     {
      "start": 4747.05,
@@ -3300,7 +3300,7 @@
     {
      "start": 4768.93,
      "end": 4773.11,
-     "text": "And to the L High students who\ncame to our 1st LIVE, What's My L,"
+     "text": "And to the L High students who came\nto our 1st LIVE, \"What is my L?\","
     },
     {
      "start": 4773.11,
@@ -3445,7 +3445,7 @@
     {
      "start": 4909.55,
      "end": 4912.61,
-     "text": "supported What's My L\nand made it a success,"
+     "text": "supported \"What is my L?\"\nand made it a success,"
     },
     {
      "start": 4912.61,
