@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T16:44:17Z",
+ "reviewedAt": "2026-12-22T19:05:44Z",
  "tracks": [
   {
    "language": "en",
@@ -203,9 +203,14 @@
      "text": "Thanks so much!"
     },
     {
+     "start": 1937.2,
+     "end": 1941.8,
+     "text": "Next up! Not very girly, no hidden side,"
+    },
+    {
      "start": 1941.89,
      "end": 1946.11,
-     "text": "Lover of programming, logic and retro PCs,"
+     "text": "Lover of beautiful code,\nlogic and TRON PCs,"
     },
     {
      "start": 1946.11,
@@ -865,7 +870,7 @@
     {
      "start": 2597.66,
      "end": 2601.2,
-     "text": "Ikizulive Club! Love Live!"
+     "text": "Ikizulive! Love Live! Bluebird!"
     },
     {
      "start": 2603.34,
@@ -1593,6 +1598,11 @@
      "text": "You know, the four in Asakusa\nare especially lively, so..."
     },
     {
+     "start": 3453.0,
+     "end": 3458.6,
+     "text": "Polka goes \"Ahh!\",\nthen Mai-chan goes \"Ahh!\""
+    },
+    {
      "start": 3459.6,
      "end": 3463.6,
      "text": "It fits, it fits perfectly!"
@@ -1605,7 +1615,7 @@
     {
      "start": 3471.6,
      "end": 3475.69,
-     "text": "How does it sound?\nKind of a \"chiki-chiki\" feel."
+     "text": "How does it sound?\nKind of a \"chaki-chaki\" feel."
     },
     {
      "start": 3475.69,
@@ -1613,9 +1623,14 @@
      "text": "That's way off!"
     },
     {
+     "start": 3477.8,
+     "end": 3482.6,
+     "text": "Totally a \"chaki-chaki\" kind of vibe!"
+    },
+    {
      "start": 3482.76,
      "end": 3485.88,
-     "text": "I can feel that \"chiki\"\nthing. I love it too!"
+     "text": "I can feel that \"chaki\"\nthing. I love it too!"
     },
     {
      "start": 3485.88,
@@ -1770,7 +1785,7 @@
     {
      "start": 3658.25,
      "end": 3660.17,
-     "text": "All jiggly! Such jiggly faces!"
+     "text": "All jiggly! So jiggly!"
     },
     {
      "start": 3660.17,
@@ -1780,7 +1795,7 @@
     {
      "start": 3663.55,
      "end": 3665.96,
-     "text": "The faces are stylish too. Yeah, true."
+     "text": "And really stylish. Yeah, true."
     },
     {
      "start": 3665.96,
@@ -1815,12 +1830,12 @@
     {
      "start": 3692.87,
      "end": 3699.03,
-     "text": "Puru puru puru, so cute! Um, really?"
+     "text": "Puru puru puru, so good! So, how is it?"
     },
     {
      "start": 3699.07,
      "end": 3700.69,
-     "text": "Is that so? Aaaaah!"
+     "text": "What do you think?"
     },
     {
      "start": 3700.69,
@@ -2195,12 +2210,12 @@
     {
      "start": 4068.53,
      "end": 4074.47,
-     "text": "Thank you. \"The meaning:\nbicycles, exercise,"
+     "text": "Thank you. \"Akira-chan\nloves cycling. Cycling means"
     },
     {
      "start": 4074.51,
      "end": 4079.31,
-     "text": "running, the outdoors, wind.\""
+     "text": "riding, and riding means\nthe outdoors and wind.\""
     },
     {
      "start": 4079.46,
@@ -2375,7 +2390,7 @@
     {
      "start": 4260.25,
      "end": 4264.63,
-     "text": "It's so bouba, all soft\nand round. It looks tasty!"
+     "text": "It kind of looks tasty,\nright? Looks yummy!"
     },
     {
      "start": 4264.63,
@@ -2970,7 +2985,7 @@
     {
      "start": 4819.12,
      "end": 4824.27,
-     "text": "Thank you. So much praise! Things\nare lively and my eyes are sparkling."
+     "text": "Thank you! So much praise! Look at\nthose sparkling eyes. Thank you!"
     },
     {
      "start": 4824.27,
@@ -3573,9 +3588,14 @@
      "text": "Here you go. Whoa!"
     },
     {
+     "start": 5443.0,
+     "end": 5446.8,
+     "text": "Whoa! Oh my gosh!"
+    },
+    {
      "start": 5447.16,
      "end": 5452.76,
-     "text": "Um, sorry, my eyes are tired. I'm tired."
+     "text": "I want that hoodie! Um,\nsorry, my eyes are tired."
     },
     {
      "start": 5452.76,
@@ -3713,6 +3733,11 @@
      "text": "They say some have arrived\nhere at the studio!"
     },
     {
+     "start": 5585.0,
+     "end": 5590.8,
+     "text": "Yay! What could it be?"
+    },
+    {
      "start": 5591.52,
      "end": 5593.52,
      "text": "A surprise!"
@@ -3735,7 +3760,12 @@
     {
      "start": 5614.44,
      "end": 5621.0,
-     "text": "Here's the Ikizulive Blade.\nIt lights up! Huh, not yet?"
+     "text": "Here's the Ikizulive Blade.\nIt lights up, it lights up!"
+    },
+    {
+     "start": 5621.8,
+     "end": 5627.8,
+     "text": "There's more colors?\nSo yellow's in there too?"
     },
     {
      "start": 5628.88,
@@ -3745,12 +3775,12 @@
     {
      "start": 5633.6,
      "end": 5640.96,
-     "text": "So cute. How's it look?\nI want to hold it. Here, hold it."
+     "text": "So cute. What's it like?\nI want to see the handle!"
     },
     {
      "start": 5643.08,
      "end": 5644.92,
-     "text": "How does it feel to hold?"
+     "text": "What's the handle like?"
     },
     {
      "start": 5644.92,
@@ -4035,12 +4065,12 @@
     {
      "start": 5882.67,
      "end": 5887.41,
-     "text": "From 9:30, advance mail..."
+     "text": "It was there! And the\nWhat is my LIFE? outfits,"
     },
     {
      "start": 5887.41,
      "end": 5893.36,
-     "text": "I'm so happy there's new art\nwith these outfits for sale."
+     "text": "now with brand new art!\nI'm so happy. Too happy!"
     },
     {
      "start": 5898.96,
@@ -4629,9 +4659,14 @@
      "text": "よろしくお願いします"
     },
     {
+     "start": 1937.2,
+     "end": 1941.8,
+     "text": "続いて、女子力低め、表裏なし、"
+    },
+    {
      "start": 1941.89,
      "end": 1946.11,
-     "text": "プログラムと論理的思考の、レトロPCを愛する"
+     "text": "美しいプログラムと論理的思考、TRONのPCを愛する"
     },
     {
      "start": 1946.11,
@@ -5291,7 +5326,7 @@
     {
      "start": 2597.66,
      "end": 2601.2,
-     "text": "いきづらい部！ラブライブ"
+     "text": "イキヅライブ！ラブライブ！BLUEBIRD"
     },
     {
      "start": 2603.34,
@@ -6019,6 +6054,11 @@
      "text": "なんかね、浅草の4人は特に活発というかがあって言って"
     },
     {
+     "start": 3453.0,
+     "end": 3458.6,
+     "text": "ポルカがあーってやって、麻衣ちゃんがあーってやって"
+    },
+    {
      "start": 3459.6,
      "end": 3463.6,
      "text": "ぴったりにぴったり"
@@ -6031,7 +6071,7 @@
     {
      "start": 3471.6,
      "end": 3475.69,
-     "text": "どうですか?なんかチキチキって感じ。"
+     "text": "どうですか？なんかチャキチャキって感じ。"
     },
     {
      "start": 3475.69,
@@ -6039,9 +6079,14 @@
      "text": "めちゃ遠いな。"
     },
     {
+     "start": 3477.8,
+     "end": 3482.6,
+     "text": "めっちゃチャキチャキって感じでね。"
+    },
+    {
      "start": 3482.76,
      "end": 3485.88,
-     "text": "感じるチキるって感じ。私もお気に入りです。"
+     "text": "感じるチャキるって感じ。私もお気に入りです。"
     },
     {
      "start": 3485.88,
@@ -6196,7 +6241,7 @@
     {
      "start": 3658.25,
      "end": 3660.17,
-     "text": "ぷるぷるしてますね　ぷるぷるしてる顔"
+     "text": "ぷるぷるしてますね。ぷるぷるしてる。"
     },
     {
      "start": 3660.17,
@@ -6206,7 +6251,7 @@
     {
      "start": 3663.55,
      "end": 3665.96,
-     "text": "顔はおしゃれだし。うん。そうだね。"
+     "text": "おしゃれだし。うん。そうだね。"
     },
     {
      "start": 3665.96,
@@ -6241,12 +6286,12 @@
     {
      "start": 3692.87,
      "end": 3699.03,
-     "text": "ぷるぷるぷるみな可愛いえっとねそうですか\nプルプルしてプルプル。"
+     "text": "ぷるぷるぷる、いいです、いい。\nえ、どうですか？どうですか？"
     },
     {
      "start": 3699.07,
      "end": 3700.69,
-     "text": "ねそうですかああああああああ"
+     "text": "どうですか？"
     },
     {
      "start": 3700.69,
@@ -6621,12 +6666,12 @@
     {
      "start": 4068.53,
      "end": 4074.47,
-     "text": "自転車、ありがとうございます。由来はあら、運動"
+     "text": "ありがとうございます。由来はあきらちゃんは\n自転車運動が好き。自転車運動といえば"
     },
     {
      "start": 4074.51,
      "end": 4079.31,
-     "text": "走る、外、風"
+     "text": "走る。走るといえば、外、風"
     },
     {
      "start": 4079.46,
@@ -6801,7 +6846,7 @@
     {
      "start": 4260.25,
      "end": 4264.63,
-     "text": "ブーバーしたハイプレクリア美味しそうだよ。美味しい"
+     "text": "なんか美味しそうだよね。美味しそう"
     },
     {
      "start": 4264.63,
@@ -7396,7 +7441,7 @@
     {
      "start": 4819.12,
      "end": 4824.27,
-     "text": "ありがとう。褒めてるね。こっち盛り\n上がって目がキラキラして。ありがと"
+     "text": "ありがとう。褒めてるね。\n目がキラキラして。ありがとうございます"
     },
     {
      "start": 4824.27,
@@ -7999,9 +8044,14 @@
      "text": "どうぞ。どうぞ。うお。"
     },
     {
+     "start": 5443.0,
+     "end": 5446.8,
+     "text": "うわー！やばい！"
+    },
+    {
      "start": 5447.16,
      "end": 5452.76,
-     "text": "疲れ欲しいんだけど。あの、\n疲れ目なもんでごめんなさい。疲れた。"
+     "text": "パーカー欲しいんだけど。あの、\n疲れ目なもんでごめんなさい。"
     },
     {
      "start": 5452.76,
@@ -8139,6 +8189,11 @@
      "text": "スタジオにいくつか届いてますとのことです。"
     },
     {
+     "start": 5585.0,
+     "end": 5590.8,
+     "text": "やったー！私、なんだろう？"
+    },
+    {
      "start": 5591.52,
      "end": 5593.52,
      "text": "サプライズい"
@@ -8161,7 +8216,12 @@
     {
      "start": 5614.44,
      "end": 5621.0,
-     "text": "こちらイキヅライブレードになって\nおります。光る、光る。え、まだ"
+     "text": "こちらイキヅライブレードに\nなっております。光る、光る。"
+    },
+    {
+     "start": 5621.8,
+     "end": 5627.8,
+     "text": "まだ光るの？イエローも入ってるってこと？"
     },
     {
      "start": 5628.88,
@@ -8171,12 +8231,12 @@
     {
      "start": 5633.6,
      "end": 5640.96,
-     "text": "かわいい。どうなってる?持ってみたい。持ってろ。"
+     "text": "かわいい。どうなってる？持ち手見たい、持ち手。"
     },
     {
      "start": 5643.08,
      "end": 5644.92,
-     "text": "持ってどんな感じ?"
+     "text": "持ち手どんな感じ？"
     },
     {
      "start": 5644.92,
@@ -8461,12 +8521,12 @@
     {
      "start": 5882.67,
      "end": 5887.41,
-     "text": "21時半から事前通"
+     "text": "出てた。やっぱこのさ、\nWhat is my LIFE?の"
     },
     {
      "start": 5887.41,
      "end": 5893.36,
-     "text": "衣装でさ、新しいイラストが販売、\nあるっていうのが嬉しい。すぎる。"
+     "text": "衣装でさ、新しいイラストがあるって\nいうのが嬉しい。嬉しすぎる。"
     },
     {
      "start": 5898.96,
