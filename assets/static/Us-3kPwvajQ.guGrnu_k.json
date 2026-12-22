@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T19:03:12Z",
+ "reviewedAt": "2026-12-22T19:36:16Z",
  "tracks": [
   {
    "language": "en",
@@ -835,12 +835,12 @@
     {
      "start": 2931.56,
      "end": 2934.17,
-     "text": "And it's on your minds in the mail too."
+     "text": "Some of your mail wondered about it too,"
     },
     {
      "start": 2934.17,
      "end": 2936.07,
-     "text": "Thank you! LOVELIVE! BLUEBIRD..."
+     "text": "about LOVELIVE! BLUEBIRD..."
     },
     {
      "start": 2936.07,
@@ -1295,7 +1295,7 @@
     {
      "start": 3403.36,
      "end": 3409.4,
-     "text": "and even posts from this time of day\ngive you a peek into their lives!"
+     "text": "and even the times they post\ngive you a peek into their lives!"
     },
     {
      "start": 3409.4,
@@ -1500,7 +1500,7 @@
     {
      "start": 3605.92,
      "end": 3612.74,
-     "text": "About dodgeball..."
+     "text": "But there's a bit of a gap with\nMidori-chan when it comes to dodgeball..."
     },
     {
      "start": 3612.74,
@@ -2560,7 +2560,7 @@
     {
      "start": 4611.85,
      "end": 4614.76,
-     "text": "In just ten seconds,\ntheir personalities..."
+     "text": "And their personalities, you know..."
     },
     {
      "start": 4615.24,
@@ -3178,6 +3178,11 @@
      "text": "The speed! They're so fast."
     },
     {
+     "start": 5331.1,
+     "end": 5334.4,
+     "text": "We're getting \"Come to\nYamanashi!\" and such."
+    },
+    {
      "start": 5334.52,
      "end": 5336.84,
      "text": "I can't keep up. This is crazy!"
@@ -3490,7 +3495,7 @@
     {
      "start": 5719.25,
      "end": 5725.37,
-     "text": "Polka-chan looks like she's about\nto pop right out! I wanna hear it!"
+     "text": "Polka-chan looks like she's about to\npop right out! I wanna hear the solo!"
     },
     {
      "start": 5725.37,
@@ -3570,12 +3575,12 @@
     {
      "start": 5801.44,
      "end": 5805.92,
-     "text": "We were shocked too."
+     "text": "So that more people get\nto know Ikizulive Club,"
     },
     {
      "start": 5805.92,
      "end": 5809.92,
-     "text": "Gotta get fired up a bit. Yeah, let's go!"
+     "text": "let's get a little more\nfired up. Yeah, here we go!"
     },
     {
      "start": 5809.92,
@@ -4836,12 +4841,12 @@
     {
      "start": 2931.56,
      "end": 2934.17,
-     "text": "そのね、メールでも気にしてくださ"
+     "text": "そのね、メールでも気にしてくださっていましたが"
     },
     {
      "start": 2934.17,
      "end": 2936.07,
-     "text": "ありがとうございます。\nLOVELIVE! BLUEBIRD"
+     "text": "ラブライブ！BLUEBIRD"
     },
     {
      "start": 2936.07,
@@ -5296,7 +5301,7 @@
     {
      "start": 3403.36,
      "end": 3409.4,
-     "text": "この時間帯とかからもみんなの生活が\n垣間見えるじゃん。緑ちゃんなんて"
+     "text": "投稿の時間帯とかからもみんなの生活が\n垣間見えるじゃん。緑ちゃんなんて"
     },
     {
      "start": 3409.4,
@@ -5501,7 +5506,7 @@
     {
      "start": 3605.92,
      "end": 3612.74,
-     "text": "ドッジボールについて。"
+     "text": "緑ちゃんのちょっとギャップ、ドッジボールになると"
     },
     {
      "start": 3612.74,
@@ -6561,7 +6566,7 @@
     {
      "start": 4611.85,
      "end": 4614.76,
-     "text": "10秒で性がね、"
+     "text": "の個性がね、"
     },
     {
      "start": 4615.24,
@@ -7179,6 +7184,11 @@
      "text": "スピードがスピード"
     },
     {
+     "start": 5331.1,
+     "end": 5334.4,
+     "text": "山梨来てくれとか。"
+    },
+    {
      "start": 5334.52,
      "end": 5336.84,
      "text": "わかんない。やばい。"
@@ -7491,7 +7501,7 @@
     {
      "start": 5719.25,
      "end": 5725.37,
-     "text": "今にも飛び出してきそうなポルカちゃんが\n描かれてますね聞きたいね聞きたい"
+     "text": "今にも飛び出してきそうなポルカちゃんが\n描かれてますね。早くソロ聞きたい。聞きたいね"
     },
     {
      "start": 5725.37,
@@ -7571,7 +7581,7 @@
     {
      "start": 5801.44,
      "end": 5805.92,
-     "text": "私たちもびっくりで"
+     "text": "もっといきづらい部をいろんな方に知ってもらえるように"
     },
     {
      "start": 5805.92,
