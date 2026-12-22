@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T16:48:05Z",
+ "reviewedAt": "2026-12-22T20:10:41Z",
  "tracks": [
   {
    "language": "en",
@@ -460,7 +460,7 @@
     {
      "start": 2506.27,
      "end": 2514.98,
-     "text": "So nervous! Not me! Super\nnervous! Nope, not at all!"
+     "text": "I'm not nervous! Nope! No, no, not at all!"
     },
     {
      "start": 2515.02,
@@ -1100,7 +1100,7 @@
     {
      "start": 3129.96,
      "end": 3135.9,
-     "text": "A W, and an L,"
+     "text": "It's the W in What and the L in LIFE,"
     },
     {
      "start": 3135.9,
@@ -1190,7 +1190,7 @@
     {
      "start": 3216.4,
      "end": 3220.32,
-     "text": "Just before that, a couple of\nparts earlier, our eyes meet."
+     "text": "Our eyes meet a little before that,\njust ahead of Mai-Mai's part."
     },
     {
      "start": 3220.32,
@@ -2520,7 +2520,7 @@
     {
      "start": 4455.8,
      "end": 4461.3,
-     "text": "So far... a whole lot. Yeah. Now then,"
+     "text": "That's really lovely. Yeah. Now then,"
     },
     {
      "start": 4461.34,
@@ -2626,6 +2626,11 @@
      "start": 4568.32,
      "end": 4574.96,
      "text": "But really, everyone's personality\ncomes through, it's like, wow."
+    },
+    {
+     "start": 4575.05,
+     "end": 4580.0,
+     "text": "Oh, no, but, but the money...\nthat was kind of funny."
     },
     {
      "start": 4580.07,
@@ -3155,7 +3160,7 @@
     {
      "start": 5104.6,
      "end": 5109.48,
-     "text": "Yes. Okay, here you go.\nYes! In a word... ooh!"
+     "text": "Okay, and now for the last one!\nYes! In a word... ooh!"
     },
     {
      "start": 5109.48,
@@ -3600,7 +3605,7 @@
     {
      "start": 5547.36,
      "end": 5553.2,
-     "text": "Thank you! So, yeah,"
+     "text": "Thank you! So cute! So, yeah,"
     },
     {
      "start": 5553.24,
@@ -4636,7 +4641,7 @@
     {
      "start": 2506.27,
      "end": 2514.98,
-     "text": "すごいし。してない。すごいしすごいし。\nしないしない。してないし。"
+     "text": "緊張はしてないし。してない。\nしないしない。してないし。"
     },
     {
      "start": 2515.02,
@@ -5276,7 +5281,7 @@
     {
      "start": 3129.96,
      "end": 3135.9,
-     "text": "Y2のW、Y2のL、この"
+     "text": "WhatのW、LIFEのL、この"
     },
     {
      "start": 3135.9,
@@ -5366,7 +5371,7 @@
     {
      "start": 3216.4,
      "end": 3220.32,
-     "text": "そこのちょっと前の前々パートの手前で目が合うから。"
+     "text": "そこのちょっと前のマイマイパートの\n手前で目が合うから。"
     },
     {
      "start": 3220.32,
@@ -6696,7 +6701,7 @@
     {
      "start": 4455.8,
      "end": 4461.3,
-     "text": "これまで、めちゃくちゃ。うん。さて、こ"
+     "text": "素敵だね。めちゃくちゃ。うん。さて、こ"
     },
     {
      "start": 4461.34,
@@ -6802,6 +6807,11 @@
      "start": 4568.32,
      "end": 4574.96,
      "text": "でも本当にこうね、あの、それぞれのキャラクター性が\n出てるというか、もうわあってなってること。"
+    },
+    {
+     "start": 4575.05,
+     "end": 4580.0,
+     "text": "あ、いや、でも、でもお金が、ちょっと面白かった。"
     },
     {
      "start": 4580.07,
@@ -7331,7 +7341,7 @@
     {
      "start": 5104.6,
      "end": 5109.48,
-     "text": "はい。あ、じゃあどうぞ。はい。ずばり、おお。"
+     "text": "はい。あ、じゃあ、そしてラストね。\nはい。ずばり、おお。"
     },
     {
      "start": 5109.48,
