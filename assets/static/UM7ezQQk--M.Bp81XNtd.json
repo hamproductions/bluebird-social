@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T16:47:28Z",
+ "reviewedAt": "2026-12-22T21:25:57Z",
  "tracks": [
   {
    "language": "en",
@@ -560,7 +560,7 @@
     {
      "start": 2386.65,
      "end": 2393.52,
-     "text": "They really are close. Or is it that side?"
+     "text": "They really are close. So cute!"
     },
     {
      "start": 2395.92,
@@ -1845,7 +1845,7 @@
     {
      "start": 3787.19,
      "end": 3791.49,
-     "text": "All Green!"
+     "text": "Candidate two is? Ready, go! All Green!"
     },
     {
      "start": 3791.53,
@@ -2843,6 +2843,11 @@
      "text": "And Shion Sasaki-chan's\nicon idea is cat ears!"
     },
     {
+     "start": 4691.3,
+     "end": 4694.4,
+     "text": "So cute! Not that it's me, though."
+    },
+    {
      "start": 4700.12,
      "end": 4704.61,
      "text": "You all sent so many ideas,\nand they fit their images perfectly."
@@ -2990,12 +2995,12 @@
     {
      "start": 4853.24,
      "end": 4860.44,
-     "text": "This one's in katakana."
+     "text": "And that's the katakana \"i.\""
     },
     {
      "start": 4861.8,
      "end": 4864.94,
-     "text": "Yes. There are ten. Next..."
+     "text": "Yes, you see that one a lot. Next..."
     },
     {
      "start": 4864.94,
@@ -3490,7 +3495,7 @@
     {
      "start": 5374.1,
      "end": 5378.14,
-     "text": "Next, Ikizulive! goods!"
+     "text": "Next up, Ikizulive Club goods news!"
     },
     {
      "start": 5378.18,
@@ -3516,6 +3521,11 @@
      "start": 5402.35,
      "end": 5409.48,
      "text": "here are the actual\nplush straps! Ooh, nice."
+    },
+    {
+     "start": 5412.3,
+     "end": 5414.4,
+     "text": "So tiny!"
     },
     {
      "start": 5414.56,
@@ -3631,6 +3641,11 @@
      "start": 5525.24,
      "end": 5531.43,
      "text": "I'll get it later.\nIt's gone, you say? Oh dear."
+    },
+    {
+     "start": 5531.6,
+     "end": 5533.8,
+     "text": "It fell off!"
     },
     {
      "start": 5535.12,
@@ -3840,7 +3855,7 @@
     {
      "start": 5750.78,
      "end": 5754.73,
-     "text": "Who is it? Me, me, me?"
+     "text": "Hm? Oh? Could it be?"
     },
     {
      "start": 5757.26,
@@ -4055,7 +4070,7 @@
     {
      "start": 5947.59,
      "end": 5955.39,
-     "text": "Please! Ikizulive! L High! We're\ngetting carried away looking. Sorry."
+     "text": "Wait, isn't that a butt?\nEveryone's standing up to look! Sorry!"
     },
     {
      "start": 5955.39,
@@ -4235,7 +4250,7 @@
     {
      "start": 6132.76,
      "end": 6138.08,
-     "text": "No way, that's off limits!\nLet's go! No! I might want to go."
+     "text": "Oh, that's a hard no.\nMight be off limits for me."
     },
     {
      "start": 6138.12,
@@ -4249,13 +4264,23 @@
     },
     {
      "start": 6147.91,
-     "end": 6153.03,
+     "end": 6153.0,
      "text": "If it's long distance,\nI'd rather go super ultra long."
+    },
+    {
+     "start": 6153.0,
+     "end": 6158.2,
+     "text": "Just hearing the shuttle run\nbeeps gets me, every single time."
     },
     {
      "start": 6159.62,
      "end": 6165.84,
-     "text": "People were saying things like\nwe should all run together."
+     "text": "It was a fad. A fad? Someone would\nplay it and everyone would run."
+    },
+    {
+     "start": 6168.2,
+     "end": 6172.4,
+     "text": "That might be a regional thing."
     },
     {
      "start": 6173.04,
@@ -4460,7 +4485,7 @@
     {
      "start": 6342.93,
      "end": 6348.63,
-     "text": "Chofu's Ria Seko, and as\nMiracle Kanazawa... Well then,"
+     "text": "Chofu's Ria Seko, and Aiha Sakano\nas Miracle Kanazawa. Well then,"
     },
     {
      "start": 6350.8,
@@ -5026,7 +5051,7 @@
     {
      "start": 2386.65,
      "end": 2393.52,
-     "text": "仲良しだねやっぱり。そっちかいね。"
+     "text": "仲良しだねやっぱり。かわいいね。"
     },
     {
      "start": 2395.92,
@@ -5901,7 +5926,7 @@
     {
      "start": 3345.94,
      "end": 3350.48,
-     "text": "いい匂いしてきてる。\n可愛い美味しそうみたいなほんとに二人だけのねこの"
+     "text": "いい匂いしてきてる。\n可愛い美味しそうみたいなほんとに二人だけのね、この"
     },
     {
      "start": 3350.48,
@@ -6311,7 +6336,7 @@
     {
      "start": 3787.19,
      "end": 3791.49,
-     "text": "All Green!"
+     "text": "2つ目がせーの、All Green!"
     },
     {
      "start": 3791.53,
@@ -7309,6 +7334,11 @@
      "text": "そして　佐々木翔音ちゃんの\nアイコンアイデアは　猫耳に決定しました"
     },
     {
+     "start": 4691.3,
+     "end": 4694.4,
+     "text": "かわいい。自分じゃないからね。"
+    },
+    {
      "start": 4700.12,
      "end": 4704.61,
      "text": "いろんなアイデアをくださって\nイメージにぴったりだなって"
@@ -7456,12 +7486,12 @@
     {
      "start": 4853.24,
      "end": 4860.44,
-     "text": "こちらカタカナのになっております。"
+     "text": "こちらカタカナのイになっております。"
     },
     {
      "start": 4861.8,
      "end": 4864.94,
-     "text": "はい。10個あります。こで続"
+     "text": "はい。よくありますね。続いて"
     },
     {
      "start": 4864.94,
@@ -7956,7 +7986,7 @@
     {
      "start": 5374.1,
      "end": 5378.14,
-     "text": "イキヅライブの"
+     "text": "続いてはいきづらい部グッズ情報です。"
     },
     {
      "start": 5378.18,
@@ -7982,6 +8012,11 @@
      "start": 5402.35,
      "end": 5409.48,
      "text": "ぬいぐるみストラップの実物が\nあります。こちらです。いいな。"
+    },
+    {
+     "start": 5412.3,
+     "end": 5414.4,
+     "text": "小さい！"
     },
     {
      "start": 5414.56,
@@ -8026,7 +8061,7 @@
     {
      "start": 5459.75,
      "end": 5467.29,
-     "text": "のりこ　あの皆さん　眉毛がありますと\nみちゃんの眉毛ちゃんと言いますねえ"
+     "text": "のりこ　あの皆さん　眉毛があります。\nのりちゃんの眉毛ちゃんとありますねえ"
     },
     {
      "start": 5471.36,
@@ -8097,6 +8132,11 @@
      "start": 5525.24,
      "end": 5531.43,
      "text": "後で取ります。なくなっちゃったって。\nあらあら。明日行っちゃっ"
+    },
+    {
+     "start": 5531.6,
+     "end": 5533.8,
+     "text": "落ちちゃったよ。"
     },
     {
      "start": 5535.12,
@@ -8306,7 +8346,7 @@
     {
      "start": 5750.78,
      "end": 5754.73,
-     "text": "番はうん。オレオレオレ?"
+     "text": "うん？あれあれあれ？"
     },
     {
      "start": 5757.26,
@@ -8521,7 +8561,7 @@
     {
      "start": 5947.59,
      "end": 5955.39,
-     "text": "おねがいします!イキヅライブ L高イキヅライブ L高がって\n見れています。すいません。"
+     "text": "あれ？お尻じゃない？ちょっとみんな、\nみんな立ち上がって見てます。すいません。"
     },
     {
      "start": 5955.39,
@@ -8546,7 +8586,7 @@
     {
      "start": 5982.4,
      "end": 5989.96,
-     "text": "すいません。本当に申し訳ない。\n本当本当にね。ヅですよね。"
+     "text": "すいません。本当に申し訳ない。\n本当本当にね。ですよね。"
     },
     {
      "start": 5989.96,
@@ -8701,7 +8741,7 @@
     {
      "start": 6132.76,
      "end": 6138.08,
-     "text": "いやNG 行きましょうNG 行きたいかも"
+     "text": "いや、もうNG。NGかも。"
     },
     {
      "start": 6138.12,
@@ -8715,13 +8755,23 @@
     },
     {
      "start": 6147.91,
-     "end": 6153.03,
+     "end": 6153.0,
      "text": "長距離は超超距離のほうがいい"
+    },
+    {
+     "start": 6153.0,
+     "end": 6158.2,
+     "text": "シャトルランの音とか聞くともうね、\nなっちゃう。いつも。"
     },
     {
      "start": 6159.62,
      "end": 6165.84,
-     "text": "言ってたよみんなでつけてみんなで走るとか。"
+     "text": "流行ってたよ。流行ってた？\n誰かかけて、みんなで走るとか。"
+    },
+    {
+     "start": 6168.2,
+     "end": 6172.4,
+     "text": "これは地域差出てるかも。"
     },
     {
      "start": 6173.04,
@@ -8926,7 +8976,7 @@
     {
      "start": 6342.93,
      "end": 6348.63,
-     "text": "布のりこ役　瀬古梨愛　金澤奇跡役　それでは"
+     "text": "布のりこ役　瀬古梨愛と\n金澤奇跡役　坂野愛羽でした。それでは"
     },
     {
      "start": 6350.8,
