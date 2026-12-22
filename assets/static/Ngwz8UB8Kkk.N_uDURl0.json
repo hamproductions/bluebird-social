@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T19:03:12Z",
+ "reviewedAt": "2026-12-22T19:06:49Z",
  "tracks": [
   {
    "language": "en",
@@ -200,7 +200,7 @@
     {
      "start": 2283.04,
      "end": 2289.44,
-     "text": "I'd been so tense, and now I've\nloosened up, maybe my hair even grew!"
+     "text": "My scalp was pulled so tight. Now that's\neased, maybe my hair even grew a bit!"
     },
     {
      "start": 2289.44,
@@ -690,7 +690,7 @@
     {
      "start": 2709.34,
      "end": 2713.84,
-     "text": "From Saba-san!"
+     "text": "Yes, and another one came in!"
     },
     {
      "start": 2713.88,
@@ -750,7 +750,7 @@
     {
      "start": 2755.25,
      "end": 2759.71,
-     "text": "Ah, a bit at a time, please. Heave-ho!"
+     "text": "Excuse me, excuse me!"
     },
     {
      "start": 2759.71,
@@ -765,7 +765,7 @@
     {
      "start": 2763.63,
      "end": 2768.28,
-     "text": "Lots of spirit! Ah, here they come!"
+     "text": "Ah, here they come, here they come!"
     },
     {
      "start": 2768.51,
@@ -808,6 +808,11 @@
      "text": "Ready, go! Spin, spin, spin!"
     },
     {
+     "start": 2802.4,
+     "end": 2804.2,
+     "text": "Ta-da!"
+    },
+    {
      "start": 2805.4,
      "end": 2806.77,
      "text": "Nice! Nice!"
@@ -815,7 +820,7 @@
     {
      "start": 2806.77,
      "end": 2811.07,
-     "text": "Umeda crew, everyone,\ndo you have a favorite point?"
+     "text": "Umeda crew, Plumina,\ndo you have a favorite point?"
     },
     {
      "start": 2811.11,
@@ -855,17 +860,17 @@
     {
      "start": 2840.81,
      "end": 2843.07,
-     "text": "See, I wear mine loose."
+     "text": "I'm Rora, so I'm wearing it a bit loose."
     },
     {
      "start": 2843.07,
      "end": 2850.0,
-     "text": "Compare them! Ahahaha!"
+     "text": "Compared to that, look at\nthe model student! Wonderful!"
     },
     {
      "start": 2850.67,
      "end": 2855.01,
-     "text": "Leave it to me! It was right here\nall through the Creator Stage, yep."
+     "text": "Leave it to me!"
     },
     {
      "start": 2855.01,
@@ -955,12 +960,12 @@
     {
      "start": 2925.13,
      "end": 2926.23,
-     "text": "Boo, boo!"
+     "text": "So cute!"
     },
     {
      "start": 2926.23,
      "end": 2934.07,
-     "text": "Come on! Alright, points! Yaaay!"
+     "text": "So much personality! Alright,\ngive us your highlights!"
     },
     {
      "start": 2934.07,
@@ -975,7 +980,7 @@
     {
      "start": 2945.23,
      "end": 2947.45,
-     "text": "Boo, boo!"
+     "text": "So nice!"
     },
     {
      "start": 2947.45,
@@ -1565,7 +1570,7 @@
     {
      "start": 3483.77,
      "end": 3490.38,
-     "text": "That was fun! How were everyone's\nlove-filled voices and the glow sticks?"
+     "text": "That was fun! How were the crowd's\nvoices and the glow of their lights?"
     },
     {
      "start": 3490.62,
@@ -1606,6 +1611,16 @@
      "start": 3524.16,
      "end": 3528.32,
      "text": "I almost cried. Huh?\nAbout to cry. I get that."
+    },
+    {
+     "start": 3528.4,
+     "end": 3530.9,
+     "text": "We all felt the same!"
+    },
+    {
+     "start": 3531.0,
+     "end": 3535.0,
+     "text": "It was right before the\nwings, so we locked eyes."
     },
     {
      "start": 3537.64,
@@ -1715,7 +1730,7 @@
     {
      "start": 3626.64,
      "end": 3630.04,
-     "text": "Yeah, yeah, yeah."
+     "text": "The hand mics are decorated\ntoo, you know. Yeah, yeah."
     },
     {
      "start": 3630.04,
@@ -2175,12 +2190,12 @@
     {
      "start": 4041.13,
      "end": 4046.61,
-     "text": "Boo! Also, in Hissatsu Mai-Mai Mode,"
+     "text": "Also, in Hissatsu Mai-Mai Mode,"
     },
     {
      "start": 4046.61,
      "end": 4053.07,
-     "text": "in the intro, it's like,\nah, it opens up..."
+     "text": "in the intro, I really hyped up the crowd!"
     },
     {
      "start": 4058.01,
@@ -2220,7 +2235,7 @@
     {
      "start": 4083.54,
      "end": 4089.04,
-     "text": "Yes, and so... I'm glad."
+     "text": "I'm so happy everyone in\nthe comments got hyped too!"
     },
     {
      "start": 4089.04,
@@ -2236,6 +2251,11 @@
      "start": 4101.16,
      "end": 4106.72,
      "text": "Yes, so next up is... OK, Seri-chan!"
+    },
+    {
+     "start": 4107.6,
+     "end": 4110.6,
+     "text": "I'll read the one for Akira-chan."
     },
     {
      "start": 4112.08,
@@ -3215,7 +3235,7 @@
     {
      "start": 4990.27,
      "end": 4993.07,
-     "text": "Happy End..."
+     "text": "And then, Futari wa Itsudemo Happy End..."
     },
     {
      "start": 4993.07,
@@ -3985,7 +4005,7 @@
     {
      "start": 5758.52,
      "end": 5760.26,
-     "text": "I did it too, it's a favorite!"
+     "text": "I'm just recreating it!"
     },
     {
      "start": 5760.26,
@@ -4315,12 +4335,12 @@
     {
      "start": 6081.12,
      "end": 6084.0,
-     "text": "Shall we move on? ...Nority!"
+     "text": "Shall we move on? Next, Mi×Nori=Tea!"
     },
     {
      "start": 6084.04,
      "end": 6088.74,
-     "text": "I knew it. Here we go."
+     "text": "Here we go."
     },
     {
      "start": 6088.78,
@@ -5080,7 +5100,7 @@
     {
      "start": 6797.8,
      "end": 6801.0,
-     "text": "we made such a fuss.\n\"It's Love Live!\" We..."
+     "text": "we went, \"It's Love Live! It's Love Live!\""
     },
     {
      "start": 6801.04,
@@ -5090,7 +5110,7 @@
     {
      "start": 6804.06,
      "end": 6810.32,
-     "text": "I was so moved, and the animation came\nout too, so as for favorite points,"
+     "text": "I was so moved, and the animated MV\ncame out too, so as for favorite points,"
     },
     {
      "start": 6810.32,
@@ -5328,6 +5348,11 @@
      "text": "That's the name, apparently.\nBird's Reflection. So cool."
     },
     {
+     "start": 7008.7,
+     "end": 7011.8,
+     "text": "Bluebird's Reflection!"
+    },
+    {
      "start": 7014.17,
      "end": 7015.95,
      "text": "Oh, that's a nice name."
@@ -5405,7 +5430,7 @@
     {
      "start": 7066.75,
      "end": 7069.57,
-     "text": "These take forever to\nwrite. Amazing, right?"
+     "text": "Polka-san spent ages on\nthis. Amazing, right?"
     },
     {
      "start": 7069.57,
@@ -6160,7 +6185,7 @@
     {
      "start": 7809.8,
      "end": 7813.02,
-     "text": "Oh, we're together, together!"
+     "text": "Together! Let's do it together!"
     },
     {
      "start": 7813.06,
@@ -7121,7 +7146,7 @@
     {
      "start": 2536.74,
      "end": 2541.2,
-     "text": "今ご利用してきてくださいよろしくお願いします"
+     "text": "今投票してきてください。よろしくお願いします"
     },
     {
      "start": 2545.56,
@@ -7326,7 +7351,7 @@
     {
      "start": 2709.34,
      "end": 2713.84,
-     "text": "サバはい。サバさんから頂きました。"
+     "text": "はい。うーさんから頂きました。"
     },
     {
      "start": 2713.88,
@@ -7386,7 +7411,7 @@
     {
      "start": 2755.25,
      "end": 2759.71,
-     "text": "あ、ちょっとずつよろしくお願いしますよいしょよ"
+     "text": "失礼します。失礼します。"
     },
     {
      "start": 2759.71,
@@ -7401,7 +7426,7 @@
     {
      "start": 2763.63,
      "end": 2768.28,
-     "text": "気合いあるようん。あ、来た来たわー。あ、来た、来た。"
+     "text": "あ、来た、来た。"
     },
     {
      "start": 2768.51,
@@ -7444,6 +7469,11 @@
      "text": "せーの、くるくるくるくるくる。くるくる。"
     },
     {
+     "start": 2802.4,
+     "end": 2804.2,
+     "text": "じゃーん！"
+    },
+    {
      "start": 2805.4,
      "end": 2806.77,
      "text": "いいね。いいね。"
@@ -7451,7 +7481,7 @@
     {
      "start": 2806.77,
      "end": 2811.07,
-     "text": "梅田組、来る皆さん、推しポイントとかありますか?"
+     "text": "梅田組のプルミナさん、推しポイントとかありますか？"
     },
     {
      "start": 2811.11,
@@ -7491,17 +7521,17 @@
     {
      "start": 2840.81,
      "end": 2843.07,
-     "text": "だからちゃうね崩してます"
+     "text": "ローラだからちょっとね、着崩してます。"
     },
     {
      "start": 2843.07,
      "end": 2850.0,
-     "text": "いいいい比べてはっはっはっはっはっはっは嬉しい。"
+     "text": "それに比べて、あの優等生、素晴らしい。"
     },
     {
      "start": 2850.67,
      "end": 2855.01,
-     "text": "任せてくださいずっとクリエイターステージで\nここにあるんですはいはい"
+     "text": "任せてください。"
     },
     {
      "start": 2855.01,
@@ -7591,12 +7621,12 @@
     {
      "start": 2925.13,
      "end": 2926.23,
-     "text": "ブーブー"
+     "text": "可愛い。"
     },
     {
      "start": 2926.23,
      "end": 2934.07,
-     "text": "いいいいくださいよーしポイントやったーーー"
+     "text": "すごい個性がね。よーし、ポイントくださいよ。"
     },
     {
      "start": 2934.07,
@@ -7611,7 +7641,7 @@
     {
      "start": 2945.23,
      "end": 2947.45,
-     "text": "ブーブーいいいい"
+     "text": "いいですね。"
     },
     {
      "start": 2947.45,
@@ -8201,7 +8231,7 @@
     {
      "start": 3483.77,
      "end": 3490.38,
-     "text": "こっち楽しかったなー愛情のみんなの\n声とかブレードの光とかどうだった?"
+     "text": "楽しかったなー。会場のみんなの\n声とかブレードの光とかどうだった？"
     },
     {
      "start": 3490.62,
@@ -8242,6 +8272,16 @@
      "start": 3524.16,
      "end": 3528.32,
      "text": "泣きそうだ。あれ?あれ?泣きそう。わかります。"
+    },
+    {
+     "start": 3528.4,
+     "end": 3530.9,
+     "text": "みんな一緒だった。"
+    },
+    {
+     "start": 3531.0,
+     "end": 3535.0,
+     "text": "つばさの前だから、目を合わせたの。"
     },
     {
      "start": 3537.64,
@@ -8351,7 +8391,7 @@
     {
      "start": 3626.64,
      "end": 3630.04,
-     "text": "ハマイク読んであれ。\nうんうんうんうんうんうんうんうん。"
+     "text": "ハンドマイクもアクセサリーされてるんだよ。うんうん。"
     },
     {
      "start": 3630.04,
@@ -8811,12 +8851,12 @@
     {
      "start": 4041.13,
      "end": 4046.61,
-     "text": "ブーブー言っあとね必殺マイマイモードでは"
+     "text": "あとね、必殺マイマイモードでは"
     },
     {
      "start": 4046.61,
      "end": 4053.07,
-     "text": "イントロでねあっあいちゃうさあ\n何それぞれが追っちゃいました"
+     "text": "イントロでね、煽っちゃいました。"
     },
     {
      "start": 4058.01,
@@ -8856,7 +8896,7 @@
     {
      "start": 4083.54,
      "end": 4089.04,
-     "text": "はい、ということで続がって嬉しい。意してた。"
+     "text": "コメントの皆さんも盛り上がってくれて嬉しい。"
     },
     {
      "start": 4089.04,
@@ -8872,6 +8912,11 @@
      "start": 4101.16,
      "end": 4106.72,
      "text": "はい。ということで続いて\nはじゃあセリちゃんきまセリちゃん"
+    },
+    {
+     "start": 4107.6,
+     "end": 4110.6,
+     "text": "あきらちゃんのやつを読みます。"
     },
     {
      "start": 4112.08,
@@ -9851,7 +9896,7 @@
     {
      "start": 4990.27,
      "end": 4993.07,
-     "text": "ハッピーエンド"
+     "text": "そしてまた、二人はいつでもHappy End"
     },
     {
      "start": 4993.07,
@@ -10621,7 +10666,7 @@
     {
      "start": 5758.52,
      "end": 5760.26,
-     "text": "再現してお気に"
+     "text": "再現してるだけです。"
     },
     {
      "start": 5760.26,
@@ -10951,12 +10996,12 @@
     {
      "start": 6081.12,
      "end": 6084.0,
-     "text": "次行きましょうかノリティ"
+     "text": "次行きましょうか。続いてマイノリティ"
     },
     {
      "start": 6084.04,
      "end": 6088.74,
-     "text": "知行かせていただきます。った成しあら、"
+     "text": "行かせていただきます。"
     },
     {
      "start": 6088.78,
@@ -11716,7 +11761,7 @@
     {
      "start": 6797.8,
      "end": 6801.0,
-     "text": "ブーブー言っラブライブだ。私たちタ"
+     "text": "ラブライブだ、ラブライブだ。"
     },
     {
      "start": 6801.04,
@@ -11726,7 +11771,7 @@
     {
      "start": 6804.06,
      "end": 6810.32,
-     "text": "めちゃめちゃ感動したしアニメーション部位もね公開されましたけど\n推しポイントなんて"
+     "text": "めちゃめちゃ感動したし、\nアニメーションMVもね公開されましたけど推しポイントなんて"
     },
     {
      "start": 6810.32,
@@ -11964,6 +12009,11 @@
      "text": "ンという名前がついているらしい。\nバーズリフレクションね。かっこいい。"
     },
     {
+     "start": 7008.7,
+     "end": 7011.8,
+     "text": "ブルーバーズリフレクション！"
+    },
+    {
      "start": 7014.17,
      "end": 7015.95,
      "text": "いや、いい名前だね。"
@@ -12041,7 +12091,7 @@
     {
      "start": 7066.75,
      "end": 7069.57,
-     "text": "めちゃくちゃ時間かかるすごいよね"
+     "text": "ポルカさん、めちゃくちゃ時間かけてる。すごいよね。"
     },
     {
      "start": 7069.57,
@@ -12796,7 +12846,7 @@
     {
      "start": 7809.8,
      "end": 7813.02,
-     "text": "もう一緒に一緒に一緒に一緒になるお、"
+     "text": "一緒に、一緒に。"
     },
     {
      "start": 7813.06,
