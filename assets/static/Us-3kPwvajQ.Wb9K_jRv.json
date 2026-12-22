@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T16:48:05Z",
+ "reviewedAt": "2026-12-22T19:03:12Z",
  "tracks": [
   {
    "language": "en",
@@ -395,12 +395,12 @@
     {
      "start": 2506.12,
      "end": 2507.9,
-     "text": "L High, Ikizulive!"
+     "text": "Like, our goals for today?"
     },
     {
      "start": 2507.9,
      "end": 2515.8,
-     "text": "Polka, Mai, Akira, Hanabi, Yukuri,\nAurora, Midori. Yes, please!"
+     "text": "Goals for today? Okay,\ncan I go first? Yes, please do!"
     },
     {
      "start": 2515.8,
@@ -4396,12 +4396,12 @@
     {
      "start": 2506.12,
      "end": 2507.9,
-     "text": "L高イキヅライブ"
+     "text": "なんか意気込みとかね。"
     },
     {
      "start": 2507.9,
      "end": 2515.8,
-     "text": "ポルカ、麻衣、玲、花火、ゆくり、\nオーロラ、真緑。はい。お願いします。"
+     "text": "意気込みですか？はい。じゃあちょっと\nいいですか？はい。お願いします。"
     },
     {
      "start": 2515.8,
