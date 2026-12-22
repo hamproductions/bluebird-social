@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T16:33:49Z",
+ "reviewedAt": "2026-12-22T20:48:00Z",
  "tracks": [
   {
    "language": "en",
@@ -785,7 +785,7 @@
     {
      "start": 2203.39,
      "end": 2211.64,
-     "text": "L High! Are you ready? Are you ready?"
+     "text": "LOVELIVE! BLUEBIRD!\nAre you ready? Are you ready?"
     },
     {
      "start": 2211.64,
@@ -1140,7 +1140,7 @@
     {
      "start": 2636.34,
      "end": 2644.88,
-     "text": "Musicra Fes 2026! From Ikizulive,\nHonon Ayasaki as Polka Takahashi,"
+     "text": "Kimchi-kura Fes 2026! From Ikizulive,\nHonon Ayasaki as Polka Takahashi,"
     },
     {
      "start": 2644.9,
@@ -1175,7 +1175,7 @@
     {
      "start": 2668.28,
      "end": 2673.25,
-     "text": "\"Great work performing at\nMusicra Fes 2026 in Korea."
+     "text": "\"Great work performing at\nKimchi-kura Fes 2026 in Korea."
     },
     {
      "start": 2673.25,
@@ -1205,7 +1205,7 @@
     {
      "start": 2694.3,
      "end": 2701.26,
-     "text": "Thank you! \"I went to Musicra Fes 26."
+     "text": "Thank you! \"I went to Kimchi-kura Fes 26."
     },
     {
      "start": 2701.26,
@@ -1468,6 +1468,11 @@
      "text": "And some people might not\nhave seen it yet. May I?"
     },
     {
+     "start": 2927.6,
+     "end": 2931.05,
+     "text": "Okay, everyone, please close your eyes."
+    },
+    {
      "start": 2931.05,
      "end": 2934.81,
      "text": "Please do close your eyes! Here I go."
@@ -1496,6 +1501,11 @@
      "start": 2958.76,
      "end": 2963.21,
      "text": "The voice isn't really \"min-min,\"\nthough. Yeah, not very cicada."
+    },
+    {
+     "start": 2963.4,
+     "end": 2967.7,
+     "text": "Do that and it'd get even wilder."
     },
     {
      "start": 2967.9,
@@ -2538,14 +2548,19 @@
      "text": "The noise cancelling on my new\nheadphones works so well, I'm in bliss."
     },
     {
+     "start": 4108.0,
+     "end": 4113.8,
+     "text": "I might end up getting expelled. Huh?!"
+    },
+    {
      "start": 4113.92,
      "end": 4117.14,
-     "text": "There's no way that's happiness!"
+     "text": "There's no way that'd happen!"
     },
     {
      "start": 4117.18,
      "end": 4120.54,
-     "text": "Listen, I can't tell at all\nif you actually mean it!"
+     "text": "I mean, I seriously have no\nidea what you are saying!"
     },
     {
      "start": 4120.58,
@@ -5126,7 +5141,7 @@
     {
      "start": 2203.39,
      "end": 2211.64,
-     "text": "L高。準備はいいかい？準備はいいか？"
+     "text": "ラブライブ！ BLUEBIRD。\n準備はいいかい？準備はいいか？"
     },
     {
      "start": 2211.64,
@@ -5481,7 +5496,7 @@
     {
      "start": 2636.34,
      "end": 2644.88,
-     "text": "ミュージクラフェス2026にイキヅライブから\n高橋ポルカ役、綾咲穂音と調布のりこ役"
+     "text": "キムチクラフェス2026にイキヅライブから\n高橋ポルカ役、綾咲穂音と調布のりこ役"
     },
     {
      "start": 2644.9,
@@ -5516,7 +5531,7 @@
     {
      "start": 2668.28,
      "end": 2673.25,
-     "text": "韓国で開催されたミュージクラフェス2026出演お疲れ"
+     "text": "韓国で開催されたキムチクラフェス2026出演お疲れ"
     },
     {
      "start": 2673.25,
@@ -5546,7 +5561,7 @@
     {
      "start": 2694.3,
      "end": 2701.26,
-     "text": "ありがとうございます。\nミュージクラフェス26参加しました"
+     "text": "ありがとうございます。\nキムチクラフェス26参加しました"
     },
     {
      "start": 2701.26,
@@ -5809,6 +5824,11 @@
      "text": "見たことないまだ、まだ見たことない\n人もいるかも。いいんですか？"
     },
     {
+     "start": 2927.6,
+     "end": 2931.05,
+     "text": "では皆さん、目をつぶっていただいて。"
+    },
+    {
      "start": 2931.05,
      "end": 2934.81,
      "text": "作っていただき、ぜひ目をつぶって、まいります"
@@ -5837,6 +5857,11 @@
      "start": 2958.76,
      "end": 2963.21,
      "text": "なんか声全然ミンじゃないんだよな。\nないんだ。確かにセミ系じゃなか"
+    },
+    {
+     "start": 2963.4,
+     "end": 2967.7,
+     "text": "やったら、もっとすごいことになる。"
     },
     {
      "start": 2967.9,
@@ -6879,14 +6904,19 @@
      "text": "新しいヘッドホンのノイキャンが効きすぎて幸せ。"
     },
     {
+     "start": 4108.0,
+     "end": 4113.8,
+     "text": "私、もう退学になっちゃうかもしれない。は？"
+    },
+    {
      "start": 4113.92,
      "end": 4117.14,
-     "text": "そんなの幸せわけないでしょ"
+     "text": "そんなのなるわけないでしょ"
     },
     {
      "start": 4117.18,
      "end": 4120.54,
-     "text": "いいかもう本当に言ってるか全然わからない"
+     "text": "ていうか、もう本当に何言ってるか全然わからない"
     },
     {
      "start": 4120.58,
