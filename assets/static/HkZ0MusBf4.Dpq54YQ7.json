@@ -1,0 +1,6459 @@
+{
+ "status": "approved",
+ "reviewedAt": "2026-12-22T13:08:04Z",
+ "tracks": [
+  {
+   "language": "en",
+   "label": "English",
+   "machineTranslated": true,
+   "cues": [
+    {
+     "start": 2112.92,
+     "end": 2114.98,
+     "text": "Let's do the introductions."
+    },
+    {
+     "start": 2118.29,
+     "end": 2120.91,
+     "text": "Even if each of us only\nhas a little power,"
+    },
+    {
+     "start": 2121.56,
+     "end": 2127.2,
+     "text": "I believe we can protect Earth's greenery.\nLittle Green, Midori Yamada!"
+    },
+    {
+     "start": 2127.4,
+     "end": 2129.44,
+     "text": "To save this world,"
+    },
+    {
+     "start": 2130.29,
+     "end": 2132.03,
+     "text": "from me to you,"
+    },
+    {
+     "start": 2132.47,
+     "end": 2133.67,
+     "text": "a book"
+    },
+    {
+     "start": 2162.19,
+     "end": 2167.69,
+     "text": "I bestow. Your Beauty Apocalypse,\nAurora Konohana. Love is"
+    },
+    {
+     "start": 2169.61,
+     "end": 2171.67,
+     "text": "justice! Here we go,"
+    },
+    {
+     "start": 2173.76,
+     "end": 2175.02,
+     "text": "everyone!"
+    },
+    {
+     "start": 2175.53,
+     "end": 2179.61,
+     "text": "I'm Akane Amasawa, playing Aurora.\nIt's our second livestream,"
+    },
+    {
+     "start": 2179.61,
+     "end": 2182.27,
+     "text": "and I was really looking\nforward to it too."
+    },
+    {
+     "start": 2182.27,
+     "end": 2186.05,
+     "text": "I hope we can make a fun\ntime together. Thanks"
+    },
+    {
+     "start": 2190.71,
+     "end": 2193.37,
+     "text": "for having me! Anytime,\nanywhere, pure and clear,"
+    },
+    {
+     "start": 2193.37,
+     "end": 2199.24,
+     "text": "beautiful energy, like ripples\non a spring deep in the forest,"
+    },
+    {
+     "start": 2199.44,
+     "end": 2205.2,
+     "text": "someday I want to be a star like\nthat too. I'm Yukuri Harumiya!"
+    },
+    {
+     "start": 2205.28,
+     "end": 2209.6,
+     "text": "Hello, everyone! I'm Yuki Okumura,\nplaying Yukuri. Call me Oyuki!"
+    },
+    {
+     "start": 2209.6,
+     "end": 2212.76,
+     "text": "Thank you for joining our second stream!"
+    },
+    {
+     "start": 2212.76,
+     "end": 2218.44,
+     "text": "So we can all have fun to the very\nend, do your best, man! Go go!"
+    },
+    {
+     "start": 2221.37,
+     "end": 2242.84,
+     "text": "To calm your mind, squats!\nTo pump yourself up, lat pulldowns!"
+    },
+    {
+     "start": 2242.88,
+     "end": 2248.74,
+     "text": "I want to find sights I've never seen,\ntogether with you. I'm Akira Goto!"
+    },
+    {
+     "start": 2249.46,
+     "end": 2250.78,
+     "text": "Everyone,"
+    },
+    {
+     "start": 2251.37,
+     "end": 2254.35,
+     "text": "I'm Seri Miyano, playing\nAkira! This is our second"
+    },
+    {
+     "start": 2254.35,
+     "end": 2258.63,
+     "text": "livestream, so even more than\nthe first time, I hope we can"
+    },
+    {
+     "start": 2258.63,
+     "end": 2261.95,
+     "text": "learn about Ikizulive together. Thanks"
+    },
+    {
+     "start": 2264.63,
+     "end": 2265.83,
+     "text": "for having me! Next up!"
+    },
+    {
+     "start": 2266.1,
+     "end": 2270.32,
+     "text": "Low girl power, no two faces.\nI love beautiful code,"
+    },
+    {
+     "start": 2270.32,
+     "end": 2274.21,
+     "text": "logical thinking, and my PC. I'm Mai-Mai,"
+    },
+    {
+     "start": 2274.25,
+     "end": 2278.38,
+     "text": "Mai Azabu. Nice to meet you! Good"
+    },
+    {
+     "start": 2279.8,
+     "end": 2283.22,
+     "text": "evening! I'm Rina Endo, playing Mai Azabu."
+    },
+    {
+     "start": 2283.35,
+     "end": 2286.87,
+     "text": "Yes, it's our second livestream,\nand it's thanks to"
+    },
+    {
+     "start": 2286.87,
+     "end": 2289.39,
+     "text": "getting so hyped for the\nfirst one. Thank you!"
+    },
+    {
+     "start": 2289.39,
+     "end": 2292.97,
+     "text": "For this livestream too,\ntogether with all of you,"
+    },
+    {
+     "start": 2292.97,
+     "end": 2296.51,
+     "text": "I'd love to learn lots\nand lots about Ikizulive,"
+    },
+    {
+     "start": 2296.51,
+     "end": 2301.78,
+     "text": "so please stick with us to the end. Next!"
+    },
+    {
+     "start": 2333.53,
+     "end": 2338.58,
+     "text": "Standing, a peony. Sitting,\na tree peony. Walking, a lily"
+    },
+    {
+     "start": 2339.4,
+     "end": 2341.96,
+     "text": "flower. The kimono idol\nof Asakusa's Nakamise,"
+    },
+    {
+     "start": 2342.13,
+     "end": 2346.06,
+     "text": "Hanabi Komagata! A good day to you all."
+    },
+    {
+     "start": 2347.51,
+     "end": 2349.63,
+     "text": "Yes! Good evening, everyone!"
+    },
+    {
+     "start": 2349.67,
+     "end": 2353.83,
+     "text": "I'm Kokoro Fujino, playing\nHanabi. Getting a second"
+    },
+    {
+     "start": 2353.83,
+     "end": 2358.23,
+     "text": "livestream makes me so,\nso happy. I hope you'll all"
+    },
+    {
+     "start": 2358.23,
+     "end": 2363.09,
+     "text": "enjoy today together with us. Thank you!"
+    },
+    {
+     "start": 2367.93,
+     "end": 2371.49,
+     "text": "From the shores of longing and\nyearning, I think of you forever."
+    },
+    {
+     "start": 2371.77,
+     "end": 2378.05,
+     "text": "I'm Shion. On rainy days I wanna stay\nhome. If I'll be late, I'd rather skip."
+    },
+    {
+     "start": 2378.75,
+     "end": 2380.13,
+     "text": "I bet you all"
+    },
+    {
+     "start": 2380.9,
+     "end": 2383.26,
+     "text": "feel the same, right? Love you! Good"
+    },
+    {
+     "start": 2384.2,
+     "end": 2387.82,
+     "text": "evening, everyone! I'm Aoi\nSuzunose, playing Shion Sasaki."
+    },
+    {
+     "start": 2387.86,
+     "end": 2391.88,
+     "text": "Thank you so much for watching\nthe second Ikizulive stream."
+    },
+    {
+     "start": 2391.88,
+     "end": 2397.5,
+     "text": "I'll do my very best to bring\nyou a fun time. Thank you!"
+    },
+    {
+     "start": 2402.07,
+     "end": 2405.26,
+     "text": "Average grades, average looks,"
+    },
+    {
+     "start": 2406.41,
+     "end": 2409.63,
+     "text": "so average. Even a slightly\ndisappointing girl like me"
+    },
+    {
+     "start": 2409.82,
+     "end": 2415.39,
+     "text": "is working hard to be a voice\nactress! I'm Noriko Chofu!"
+    },
+    {
+     "start": 2417.41,
+     "end": 2419.23,
+     "text": "Good"
+    },
+    {
+     "start": 2421.2,
+     "end": 2426.0,
+     "text": "evening, everyone! I'm Ria Seko,\nplaying Noriko. Everyone"
+    },
+    {
+     "start": 2426.0,
+     "end": 2431.1,
+     "text": "calls me Ria Seko, and that\nmakes me really happy. Last time"
+    },
+    {
+     "start": 2431.1,
+     "end": 2435.32,
+     "text": "I was nervous to an unbelievable degree,"
+    },
+    {
+     "start": 2435.32,
+     "end": 2438.12,
+     "text": "but I had such a great time"
+    },
+    {
+     "start": 2438.12,
+     "end": 2441.02,
+     "text": "that today I was way more\nexcited than anything."
+    },
+    {
+     "start": 2441.02,
+     "end": 2444.26,
+     "text": "Thank you! I look forward to today too."
+    },
+    {
+     "start": 2449.65,
+     "end": 2453.34,
+     "text": "Bonjour, salut! Written\n\"miracle\" and read Miracle!"
+    },
+    {
+     "start": 2453.38,
+     "end": 2458.79,
+     "text": "Super pâtissière Miracle Kanazawa!\nPlease enjoy my smile!"
+    },
+    {
+     "start": 2459.5,
+     "end": 2463.63,
+     "text": "Good evening, everyone! I'm"
+    },
+    {
+     "start": 2463.67,
+     "end": 2466.53,
+     "text": "Aiha Sakano, playing Miracle!"
+    },
+    {
+     "start": 2466.57,
+     "end": 2470.47,
+     "text": "Shake-na baby! You can call\nme Shake-chan for short!"
+    },
+    {
+     "start": 2473.36,
+     "end": 2477.42,
+     "text": "Whether this is your second time or\nyou know me well, have fun to the end!"
+    },
+    {
+     "start": 2477.42,
+     "end": 2481.56,
+     "text": "I hope we all have a\ngreat time. Thank you!"
+    },
+    {
+     "start": 2484.82,
+     "end": 2490.3,
+     "text": "This is Ikizulive's second\nlivestream. So many of you"
+    },
+    {
+     "start": 2490.3,
+     "end": 2495.54,
+     "text": "watched the first one that we\ngot to do a second. Thank you"
+    },
+    {
+     "start": 2498.93,
+     "end": 2501.65,
+     "text": "so much! So, yeah, it's our second time,"
+    },
+    {
+     "start": 2501.65,
+     "end": 2505.85,
+     "text": "how's everyone doing?\nLess nervous than the first time?"
+    },
+    {
+     "start": 2509.27,
+     "end": 2510.75,
+     "text": "So much, so much!"
+    },
+    {
+     "start": 2515.02,
+     "end": 2519.02,
+     "text": "What are you aiming for today? Yes!"
+    },
+    {
+     "start": 2522.81,
+     "end": 2526.81,
+     "text": "Last time I was more\nnervous than I could ever"
+    },
+    {
+     "start": 2526.81,
+     "end": 2531.19,
+     "text": "have imagined. Of course I'm\nreally nervous this time too,"
+    },
+    {
+     "start": 2531.19,
+     "end": 2535.91,
+     "text": "but even so, I want to show\nyou all that I can tell you"
+    },
+    {
+     "start": 2535.91,
+     "end": 2539.79,
+     "text": "about Ikizulive!"
+    },
+    {
+     "start": 2545.73,
+     "end": 2549.37,
+     "text": "I'll do my best! I mentioned\nit a bit at the start,"
+    },
+    {
+     "start": 2549.37,
+     "end": 2553.39,
+     "text": "but last time,\nthe comments were so amazing."
+    },
+    {
+     "start": 2553.39,
+     "end": 2557.75,
+     "text": "You all hyped things up,\nand we got to enjoy it together,"
+    },
+    {
+     "start": 2557.75,
+     "end": 2562.89,
+     "text": "so I really hope we can make\nanother fun time together."
+    },
+    {
+     "start": 2562.89,
+     "end": 2565.83,
+     "text": "Thank you!"
+    },
+    {
+     "start": 2565.83,
+     "end": 2570.04,
+     "text": "May I say something too?"
+    },
+    {
+     "start": 2570.08,
+     "end": 2573.32,
+     "text": "Go ahead! It's the second time, so by now"
+    },
+    {
+     "start": 2573.32,
+     "end": 2577.8,
+     "text": "I think you've all relaxed\na little, just a little bit."
+    },
+    {
+     "start": 2577.8,
+     "end": 2582.24,
+     "text": "Last time it seems we made\nyou viewers nervous too,"
+    },
+    {
+     "start": 2582.24,
+     "end": 2585.92,
+     "text": "so this time, if even a little,"
+    },
+    {
+     "start": 2585.92,
+     "end": 2589.2,
+     "text": "you can think, \"Oh,\nthe girls aren't that nervous,\""
+    },
+    {
+     "start": 2589.2,
+     "end": 2594.5,
+     "text": "and cheer along with us, we'd be happy.\nThank you! We'll do our best!"
+    },
+    {
+     "start": 2596.99,
+     "end": 2601.09,
+     "text": "Today, besides the latest Ikizulive\nnews, we want to talk about"
+    },
+    {
+     "start": 2601.09,
+     "end": 2604.17,
+     "text": "LisAni! LIVE 2025 Summer Vacation,\nwhich we performed at,"
+    },
+    {
+     "start": 2604.17,
+     "end": 2608.67,
+     "text": "our release event, and more."
+    },
+    {
+     "start": 2608.67,
+     "end": 2613.13,
+     "text": "Please stay with us to the end. Thank you!"
+    },
+    {
+     "start": 2616.79,
+     "end": 2622.85,
+     "text": "Also, some of you have already\nnoticed in the comments,"
+    },
+    {
+     "start": 2622.85,
+     "end": 2627.61,
+     "text": "but these T-shirts we're wearing\nare from Ikizulive's four..."
+    },
+    {
+     "start": 2627.61,
+     "end": 2632.61,
+     "text": "One of the \"Hajimaritai\" goods:\nthe full graphic T-shirt!"
+    },
+    {
+     "start": 2699.95,
+     "end": 2702.73,
+     "text": "Ikizulive! By the way, the \"Hajimaritai\""
+    },
+    {
+     "start": 2702.73,
+     "end": 2707.09,
+     "text": "goods, including this full\ngraphic T-shirt, plus the ones"
+    },
+    {
+     "start": 2707.09,
+     "end": 2711.67,
+     "text": "displayed here, like the acrylic\nstands and can badges behind us,"
+    },
+    {
+     "start": 2711.67,
+     "end": 2716.17,
+     "text": "come in six types in all!\nPlease check them out. Thank you!"
+    },
+    {
+     "start": 2716.17,
+     "end": 2721.27,
+     "text": "Now, we have a favor to ask you all again."
+    },
+    {
+     "start": 2721.27,
+     "end": 2727.44,
+     "text": "Besides comments, please use\nthe hashtag IkizuLIVEstream on X"
+    },
+    {
+     "start": 2727.48,
+     "end": 2732.8,
+     "text": "to post live reactions and messages,\nand help us liven up the show!"
+    },
+    {
+     "start": 2732.8,
+     "end": 2734.48,
+     "text": "Please do! Please!"
+    },
+    {
+     "start": 2734.48,
+     "end": 2739.54,
+     "text": "Posts are already coming in,"
+    },
+    {
+     "start": 2739.54,
+     "end": 2744.01,
+     "text": "so let's read some! Takumi-san, thank you!"
+    },
+    {
+     "start": 2744.01,
+     "end": 2748.93,
+     "text": "\"So excited for the\nsecond stream!\" Thank you!"
+    },
+    {
+     "start": 2748.97,
+     "end": 2755.45,
+     "text": "This one's from Goron-san:\n\"Gonna enjoy this!\""
+    },
+    {
+     "start": 2763.84,
+     "end": 2765.8,
+     "text": "And from Negitoro-san:"
+    },
+    {
+     "start": 2765.8,
+     "end": 2773.11,
+     "text": "\"Everyone's in the full\ngraphic T-shirt, so cute!\""
+    },
+    {
+     "start": 2774.4,
+     "end": 2776.72,
+     "text": "\"Are your goods"
+    },
+    {
+     "start": 2780.16,
+     "end": 2785.11,
+     "text": "matching?\" Thank you! Everyone,"
+    },
+    {
+     "start": 2785.18,
+     "end": 2791.04,
+     "text": "keep posting with the\nhashtag IkizuLIVEstream!"
+    },
+    {
+     "start": 2800.63,
+     "end": 2802.25,
+     "text": "Let's get started!"
+    },
+    {
+     "start": 2815.12,
+     "end": 2817.73,
+     "text": "\"There's nothing, so let's all"
+    },
+    {
+     "start": 2840.55,
+     "end": 2844.83,
+     "text": "make it!\" First, the lives\nwe've performed at up to today,"
+    },
+    {
+     "start": 2844.83,
+     "end": 2850.11,
+     "text": "the events we've held,\nand all of Ikizulive's activities"
+    },
+    {
+     "start": 2850.11,
+     "end": 2855.41,
+     "text": "since the last livestream.\nHere's our report! First, July 12th"
+    },
+    {
+     "start": 2855.45,
+     "end": 2861.57,
+     "text": "and 13th, at Pacifico Yokohama:\nLisAni! LIVE 2025 Summer Vacation!"
+    },
+    {
+     "start": 2861.57,
+     "end": 2865.51,
+     "text": "Ikizulive performed\nthere as the opening act!"
+    },
+    {
+     "start": 2865.51,
+     "end": 2868.33,
+     "text": "To everyone who came,"
+    },
+    {
+     "start": 2868.66,
+     "end": 2870.92,
+     "text": "thank you so much! And now,"
+    },
+    {
+     "start": 2871.63,
+     "end": 2874.69,
+     "text": "we've received letters\nwith your thoughts on it,"
+    },
+    {
+     "start": 2874.69,
+     "end": 2877.51,
+     "text": "so let us share them. Thank you!"
+    },
+    {
+     "start": 2877.51,
+     "end": 2883.45,
+     "text": "This one's from Yosuke-san. Thank you!"
+    },
+    {
+     "start": 2883.45,
+     "end": 2888.71,
+     "text": "Thank you! \"Your first\nperformance at LisAni! LIVE 2025"
+    },
+    {
+     "start": 2888.71,
+     "end": 2893.39,
+     "text": "Summer Vacation was amazing!\nFirst, the moment I saw silhouettes"
+    },
+    {
+     "start": 2893.39,
+     "end": 2899.13,
+     "text": "lined up before a screen split\ninto ten colors, I went, 'So cool!'"
+    },
+    {
+     "start": 2899.3,
+     "end": 2903.22,
+     "text": "In What is my LIFE?, all ten were\nperfectly in sync, right down"
+    },
+    {
+     "start": 2903.22,
+     "end": 2908.36,
+     "text": "to the arm angles. I forgot it\nwas a performance and had a blast!"
+    },
+    {
+     "start": 2908.36,
+     "end": 2913.6,
+     "text": "Doing the calls out loud\nwith everyone was fun too!\""
+    },
+    {
+     "start": 2915.76,
+     "end": 2918.2,
+     "text": "Thank you! Perfect down to the arm angles!"
+    },
+    {
+     "start": 2920.82,
+     "end": 2924.52,
+     "text": "Next, this is from DayDayDayOne-san."
+    },
+    {
+     "start": 2924.52,
+     "end": 2929.94,
+     "text": "Thank you! \"LisAni!\nLIVE 2025 Summer Vacation,"
+    },
+    {
+     "start": 2929.98,
+     "end": 2933.24,
+     "text": "I watched your opening\nact! What is my LIFE?"
+    },
+    {
+     "start": 2933.28,
+     "end": 2938.36,
+     "text": "has such cute singing and dancing,\nespecially the part where you line"
+    },
+    {
+     "start": 2938.36,
+     "end": 2944.94,
+     "text": "up like a train. I love it! Your cover\nof μ's' Natsuiro Egao de 1,2,Jump!"
+    },
+    {
+     "start": 2944.98,
+     "end": 2949.38,
+     "text": "showed so much respect and love in\nthe choreography and performance.\""
+    },
+    {
+     "start": 2952.52,
+     "end": 2958.52,
+     "text": "This is from Popcorn That\nWanted to Pop-san. Thank you!"
+    },
+    {
+     "start": 2960.32,
+     "end": 2965.42,
+     "text": "\"I saw your opening act at LisAni!\nLIVE 2025 Summer Vacation, Day 1."
+    },
+    {
+     "start": 2965.42,
+     "end": 2969.42,
+     "text": "Seeing What is my LIFE? live for\nthe first time was breathtaking."
+    },
+    {
+     "start": 2969.42,
+     "end": 2974.54,
+     "text": "I could really feel how much you\nput into this stage. And your"
+    },
+    {
+     "start": 2974.54,
+     "end": 2979.99,
+     "text": "cover of μ's' Natsuiro Egao de\n1,2,Jump! made me so happy too!\""
+    },
+    {
+     "start": 2983.5,
+     "end": 2990.58,
+     "text": "Thank you! We're so happy!\nWe worked really, really hard on it!"
+    },
+    {
+     "start": 2997.31,
+     "end": 3002.87,
+     "text": "Thank you all for your letters! So,"
+    },
+    {
+     "start": 3003.01,
+     "end": 3006.81,
+     "text": "we performed two songs"
+    },
+    {
+     "start": 3006.81,
+     "end": 3012.2,
+     "text": "as the opening act. The first\nwas Ikizulive's first single,"
+    },
+    {
+     "start": 3012.2,
+     "end": 3018.14,
+     "text": "What is my LIFE?, and the\nsecond was a cover of μ's'"
+    },
+    {
+     "start": 3019.6,
+     "end": 3023.2,
+     "text": "Natsuiro Egao de 1,2,Jump!"
+    },
+    {
+     "start": 3025.69,
+     "end": 3028.63,
+     "text": "Thank you! First,\nour first single, What is my"
+    },
+    {
+     "start": 3028.63,
+     "end": 3034.83,
+     "text": "LIFE? Our first time performing it\nin front of you all. How was it?"
+    },
+    {
+     "start": 3035.9,
+     "end": 3039.06,
+     "text": "We were nervous, huh? Since there"
+    },
+    {
+     "start": 3040.64,
+     "end": 3043.44,
+     "text": "were that many people at the live,"
+    },
+    {
+     "start": 3043.44,
+     "end": 3048.46,
+     "text": "we were all super\nnervous backstage, right?"
+    },
+    {
+     "start": 3057.49,
+     "end": 3062.43,
+     "text": "We were nervous, but the\nmoment we stepped out,"
+    },
+    {
+     "start": 3062.47,
+     "end": 3065.95,
+     "text": "we could see all your really gentle"
+    },
+    {
+     "start": 3065.95,
+     "end": 3070.38,
+     "text": "expressions, and"
+    },
+    {
+     "start": 3070.42,
+     "end": 3073.51,
+     "text": "we felt like you were watching over us,"
+    },
+    {
+     "start": 3073.51,
+     "end": 3077.57,
+     "text": "which eased our nerves a bit, and we all"
+    },
+    {
+     "start": 3077.57,
+     "end": 3081.91,
+     "text": "got to perform with bright, happy smiles!"
+    },
+    {
+     "start": 3084.54,
+     "end": 3085.22,
+     "text": "Thanks. First"
+    },
+    {
+     "start": 3085.22,
+     "end": 3090.94,
+     "text": "performance, and there were favorite bits"
+    },
+    {
+     "start": 3092.88,
+     "end": 3096.22,
+     "text": "we each had... thank you! Yes!"
+    },
+    {
+     "start": 3096.5,
+     "end": 3099.94,
+     "text": "We had the same timing, though."
+    },
+    {
+     "start": 3109.28,
+     "end": 3114.34,
+     "text": "What is my LIFE?\nis a catchy song, for sure,"
+    },
+    {
+     "start": 3114.34,
+     "end": 3119.3,
+     "text": "but the dance is super catchy,\npoppy and cute too, especially"
+    },
+    {
+     "start": 3119.3,
+     "end": 3125.06,
+     "text": "the chorus, where everyone can copy it,"
+    },
+    {
+     "start": 3125.2,
+     "end": 3129.96,
+     "text": "and it's fun for us.\nActually, this is a W."
+    },
+    {
+     "start": 3129.96,
+     "end": 3133.92,
+     "text": "The W of Y2, and Y2's"
+    },
+    {
+     "start": 3133.92,
+     "end": 3139.58,
+     "text": "L, with these fingers too.\nIt expresses the song."
+    },
+    {
+     "start": 3139.62,
+     "end": 3145.16,
+     "text": "It's wonderful choreo, so please\nkeep an eye on it from now on."
+    },
+    {
+     "start": 3145.16,
+     "end": 3150.8,
+     "text": "Watch it to the very end!\nKoto-chan's about ready to say something."
+    },
+    {
+     "start": 3155.61,
+     "end": 3160.73,
+     "text": "About What is my LIFE?, I have"
+    },
+    {
+     "start": 3160.77,
+     "end": 3165.59,
+     "text": "one point. When we get to verse 2"
+    },
+    {
+     "start": 3165.59,
+     "end": 3170.29,
+     "text": "and everyone sings their solo\nparts in turn, there's a part"
+    },
+    {
+     "start": 3170.33,
+     "end": 3174.91,
+     "text": "that goes Shion, Mai-Mai, Midori,"
+    },
+    {
+     "start": 3174.91,
+     "end": 3177.83,
+     "text": "and when we act it out in the dance,"
+    },
+    {
+     "start": 3177.83,
+     "end": 3183.93,
+     "text": "only Mai-Mai is facing\nbackward. Where is it?"
+    },
+    {
+     "start": 3262.27,
+     "end": 3265.53,
+     "text": "My favorite point in the What\nis my LIFE? performance is"
+    },
+    {
+     "start": 3267.32,
+     "end": 3270.46,
+     "text": "the part where we line up side by side"
+    },
+    {
+     "start": 3276.25,
+     "end": 3282.11,
+     "text": "and start walking. You can really\nfeel everyone's bond there,"
+    },
+    {
+     "start": 3282.15,
+     "end": 3284.23,
+     "text": "so it's a part I love."
+    },
+    {
+     "start": 3284.27,
+     "end": 3288.67,
+     "text": "The part after that where we\nall pose is really good too."
+    },
+    {
+     "start": 3288.71,
+     "end": 3293.26,
+     "text": "That's actually from our\nvery first character art."
+    },
+    {
+     "start": 3293.3,
+     "end": 3296.98,
+     "text": "Everyone's striking those poses."
+    },
+    {
+     "start": 3312.49,
+     "end": 3314.35,
+     "text": "What's your favorite point?"
+    },
+    {
+     "start": 3336.15,
+     "end": 3337.49,
+     "text": "μ's'"
+    },
+    {
+     "start": 3340.21,
+     "end": 3343.13,
+     "text": "Natsuiro Egao de 1,2,Jump!"
+    },
+    {
+     "start": 3373.25,
+     "end": 3376.23,
+     "text": "For μ's, and for the people who love μ's,"
+    },
+    {
+     "start": 3376.23,
+     "end": 3380.17,
+     "text": "we practiced really hard\nbefore showing it to you."
+    },
+    {
+     "start": 3381.94,
+     "end": 3387.7,
+     "text": "We thought very carefully about how\nto express and perform this song,"
+    },
+    {
+     "start": 3387.74,
+     "end": 3390.52,
+     "text": "so our respect and our love,"
+    },
+    {
+     "start": 3390.52,
+     "end": 3394.5,
+     "text": "if we got those across\nto everyone watching,"
+    },
+    {
+     "start": 3394.5,
+     "end": 3400.89,
+     "text": "we'd be really happy. We practiced"
+    },
+    {
+     "start": 3407.76,
+     "end": 3411.82,
+     "text": "a lot, huh? Here,\nwe figured maybe everyone"
+    },
+    {
+     "start": 3411.82,
+     "end": 3416.58,
+     "text": "would be happier this way.\nA lot went on, we talked it over,"
+    },
+    {
+     "start": 3416.62,
+     "end": 3420.04,
+     "text": "everyone shared their ideas, and everyone"
+    },
+    {
+     "start": 3420.08,
+     "end": 3424.34,
+     "text": "really worked so hard.\nIt's not quite Japan, but"
+    },
+    {
+     "start": 3424.38,
+     "end": 3429.64,
+     "text": "we gave it our all,\nputting our souls into it. So,"
+    },
+    {
+     "start": 3429.68,
+     "end": 3433.89,
+     "text": "honestly, when we first heard about it,"
+    },
+    {
+     "start": 3434.1,
+     "end": 3437.92,
+     "text": "we were like, \"Is it really\nokay?\" and really, like,"
+    },
+    {
+     "start": 3437.92,
+     "end": 3441.94,
+     "text": "bracing ourselves, feeling\nwe truly had to do our best,"
+    },
+    {
+     "start": 3441.94,
+     "end": 3446.12,
+     "text": "that's what filled our heads.\nWe practiced for a really long time,"
+    },
+    {
+     "start": 3446.12,
+     "end": 3450.62,
+     "text": "huh? We got to spend quite\na lot of time practicing,"
+    },
+    {
+     "start": 3450.62,
+     "end": 3453.52,
+     "text": "so I think we managed\nthe very best performance"
+    },
+    {
+     "start": 3453.52,
+     "end": 3458.84,
+     "text": "Ikizulive can give right now.\nHow was it? How was it?"
+    },
+    {
+     "start": 3461.73,
+     "end": 3464.43,
+     "text": "I wondered if you were all"
+    },
+    {
+     "start": 3476.55,
+     "end": 3479.85,
+     "text": "getting into it.\nμ's are nine, and we're ten,"
+    },
+    {
+     "start": 3479.85,
+     "end": 3484.05,
+     "text": "so our choreo teacher adjusted it for ten."
+    },
+    {
+     "start": 3484.05,
+     "end": 3487.71,
+     "text": "And within that, lots of"
+    },
+    {
+     "start": 3487.71,
+     "end": 3491.59,
+     "text": "us watched the music videos and lives,"
+    },
+    {
+     "start": 3491.59,
+     "end": 3494.83,
+     "text": "and there are bits where we paid homage."
+    },
+    {
+     "start": 3494.83,
+     "end": 3500.19,
+     "text": "I think we got to present a lovely cover"
+    },
+    {
+     "start": 3500.19,
+     "end": 3504.79,
+     "text": "that was packed full of our love."
+    },
+    {
+     "start": 3517.94,
+     "end": 3520.02,
+     "text": "LisAni! LIVE 2025"
+    },
+    {
+     "start": 3531.16,
+     "end": 3536.9,
+     "text": "Summer Vacation: thank you so much\nfor watching over us so warmly!"
+    },
+    {
+     "start": 3542.49,
+     "end": 3547.79,
+     "text": "And on July 18th, at the Ikebukuro\nSunshine City Fountain Plaza,"
+    },
+    {
+     "start": 3547.79,
+     "end": 3550.89,
+     "text": "we held the release event\nfor What is my LIFE?"
+    },
+    {
+     "start": 3550.89,
+     "end": 3555.03,
+     "text": "Thank you so much to everyone who came!"
+    },
+    {
+     "start": 3558.95,
+     "end": 3563.99,
+     "text": "We got letters about this too,\nso let us share them."
+    },
+    {
+     "start": 3567.57,
+     "end": 3572.61,
+     "text": "This one's from Deadlifts\nSealed the Deal-san. Thank you!"
+    },
+    {
+     "start": 3574.43,
+     "end": 3578.51,
+     "text": "\"At Ikebukuro Sunshine\nCity Fountain Plaza,"
+    },
+    {
+     "start": 3578.51,
+     "end": 3580.91,
+     "text": "for Ikizulive's first single, What is my"
+    },
+    {
+     "start": 3580.91,
+     "end": 3584.71,
+     "text": "LIFE?, I joined the free release event.\""
+    },
+    {
+     "start": 3584.71,
+     "end": 3586.81,
+     "text": "Thank you! \"What is my"
+    },
+    {
+     "start": 3586.81,
+     "end": 3589.91,
+     "text": "LIFE? has such sharp singing and dancing,"
+    },
+    {
+     "start": 3589.91,
+     "end": 3594.99,
+     "text": "yet it's cute too. It totally\ngrabbed my heart!\" We grabbed it!"
+    },
+    {
+     "start": 3596.67,
+     "end": 3599.45,
+     "text": "Thank you! So fast!\nThat speed just now! Yes!"
+    },
+    {
+     "start": 3599.45,
+     "end": 3603.25,
+     "text": "Let's read another. From Chimi-san."
+    },
+    {
+     "start": 3603.25,
+     "end": 3606.87,
+     "text": "Thank you! Thank you!\n\"I joined the free event for"
+    },
+    {
+     "start": 3606.87,
+     "end": 3611.24,
+     "text": "the release of What is my LIFE?"
+    },
+    {
+     "start": 3611.28,
+     "end": 3615.3,
+     "text": "The coupling song debuted there,\nHimitsu Michi, with exciting lyrics"
+    },
+    {
+     "start": 3615.3,
+     "end": 3619.18,
+     "text": "and a slightly nostalgic tune,\nwon me over right away."
+    },
+    {
+     "start": 3619.18,
+     "end": 3625.44,
+     "text": "The part where everyone waves side\nto side is fun and my favorite.\""
+    },
+    {
+     "start": 3628.26,
+     "end": 3630.5,
+     "text": "Thank you! Yes, let's read one more."
+    },
+    {
+     "start": 3630.54,
+     "end": 3634.12,
+     "text": "This is from Yuimaro-san. Thank you!"
+    },
+    {
+     "start": 3635.6,
+     "end": 3641.04,
+     "text": "\"I also went to the What is my LIFE?\nrelease event and handover."
+    },
+    {
+     "start": 3641.08,
+     "end": 3644.84,
+     "text": "When I had you all in front of me,\nthe Ikizulive girls who sing"
+    },
+    {
+     "start": 3644.84,
+     "end": 3648.44,
+     "text": "What is my LIFE? right before\nmy eyes, I got so happy"
+    },
+    {
+     "start": 3648.48,
+     "end": 3652.38,
+     "text": "that my mind went totally blank,\nbut I somehow managed to say"
+    },
+    {
+     "start": 3652.38,
+     "end": 3655.74,
+     "text": "'Do your best!' and I\nwas glad.\" Thank you!"
+    },
+    {
+     "start": 3657.95,
+     "end": 3663.39,
+     "text": "Words like that made us\nreally happy too, huh?"
+    },
+    {
+     "start": 3664.24,
+     "end": 3669.64,
+     "text": "We loved getting to hear it\nstraight from your own voices."
+    },
+    {
+     "start": 3670.92,
+     "end": 3672.12,
+     "text": "Thank you!"
+    },
+    {
+     "start": 3675.6,
+     "end": 3676.8,
+     "text": "So,"
+    },
+    {
+     "start": 3678.7,
+     "end": 3681.64,
+     "text": "at that release event,\nwe did our 1st single, What is"
+    },
+    {
+     "start": 3681.64,
+     "end": 3684.42,
+     "text": "my LIFE?, and for the first\ntime, the coupling song,"
+    },
+    {
+     "start": 3684.46,
+     "end": 3687.6,
+     "text": "Himitsu Michi."
+    },
+    {
+     "start": 3687.96,
+     "end": 3690.9,
+     "text": "How was performing at the release event?"
+    },
+    {
+     "start": 3692.26,
+     "end": 3697.3,
+     "text": "Personal..."
+    },
+    {
+     "start": 3697.6,
+     "end": 3701.18,
+     "text": "since we got to do that, even so, like,"
+    },
+    {
+     "start": 3701.22,
+     "end": 3706.36,
+     "text": "we heard, like, no way we were\ndoing it, so \"Let's hide it,\""
+    },
+    {
+     "start": 3706.36,
+     "end": 3710.02,
+     "text": "we decided, so it was a secret."
+    },
+    {
+     "start": 3711.4,
+     "end": 3714.13,
+     "text": "So we went in totally cold, huh?"
+    },
+    {
+     "start": 3716.93,
+     "end": 3722.73,
+     "text": "It was new for everyone that\nday, and new for us too."
+    },
+    {
+     "start": 3722.77,
+     "end": 3726.71,
+     "text": "That sense of unity, I can\nstill remember it even now."
+    },
+    {
+     "start": 3727.57,
+     "end": 3729.71,
+     "text": "The unity was amazing!"
+    },
+    {
+     "start": 3737.85,
+     "end": 3742.65,
+     "text": "Unlike LisAni,\nthe venue was really bright."
+    },
+    {
+     "start": 3744.57,
+     "end": 3748.41,
+     "text": "And we were closer to the audience too,"
+    },
+    {
+     "start": 3748.41,
+     "end": 3751.27,
+     "text": "so we could see their faces super clearly."
+    },
+    {
+     "start": 3751.27,
+     "end": 3755.01,
+     "text": "There was something that made me so happy."
+    },
+    {
+     "start": 3755.01,
+     "end": 3760.67,
+     "text": "I made eye contact with\nsomeone in the crowd, and"
+    },
+    {
+     "start": 3769.45,
+     "end": 3771.77,
+     "text": "when I was really nervous, in the end"
+    },
+    {
+     "start": 3773.69,
+     "end": 3779.49,
+     "text": "I relaxed and had so much fun performing.\nThat made me really happy."
+    },
+    {
+     "start": 3779.53,
+     "end": 3784.39,
+     "text": "But hey, whether our eyes met\nor not, we were all really,"
+    },
+    {
+     "start": 3784.43,
+     "end": 3788.53,
+     "text": "like, sorry, so you can see."
+    },
+    {
+     "start": 3789.04,
+     "end": 3790.24,
+     "text": "Thank you!"
+    },
+    {
+     "start": 3794.02,
+     "end": 3795.22,
+     "text": "Thank you!"
+    },
+    {
+     "start": 3795.74,
+     "end": 3799.56,
+     "text": "I still wanna hear more. Can we? Together."
+    },
+    {
+     "start": 3808.52,
+     "end": 3813.3,
+     "text": "What is my LIFE? felt like\nit was from us to all of you,"
+    },
+    {
+     "start": 3813.34,
+     "end": 3818.18,
+     "text": "but Himitsu Michi is like\nfrom me to you, so I think"
+    },
+    {
+     "start": 3818.18,
+     "end": 3821.82,
+     "text": "it's become a song that\nstays closer by your side."
+    },
+    {
+     "start": 3821.82,
+     "end": 3826.36,
+     "text": "I'd be so happy if we\ncould be there for you all."
+    },
+    {
+     "start": 3826.4,
+     "end": 3830.94,
+     "text": "There's a part I kind of like\nwhere, for everyone, like this,"
+    },
+    {
+     "start": 3830.94,
+     "end": 3834.7,
+     "text": "there's the \"tabi\" part where\nwe reach forward. When we do"
+    },
+    {
+     "start": 3834.7,
+     "end": 3837.63,
+     "text": "that to everyone, nothing... spot... aaah!"
+    },
+    {
+     "start": 3845.91,
+     "end": 3850.21,
+     "text": "That made us happy! We did it\nto all kinds of people. It was"
+    },
+    {
+     "start": 3850.21,
+     "end": 3853.55,
+     "text": "really great that so many people came,"
+    },
+    {
+     "start": 3853.55,
+     "end": 3858.29,
+     "text": "and some were even doing the calls,"
+    },
+    {
+     "start": 3858.29,
+     "end": 3860.35,
+     "text": "and that made me so, so happy."
+    },
+    {
+     "start": 3860.35,
+     "end": 3865.37,
+     "text": "There were people cheering\non this beginning of ours,"
+    },
+    {
+     "start": 3865.37,
+     "end": 3868.71,
+     "text": "and we'll keep that in our\nhearts from now on too."
+    },
+    {
+     "start": 3890.32,
+     "end": 3895.22,
+     "text": "To everyone who came to the release event,"
+    },
+    {
+     "start": 3901.94,
+     "end": 3906.1,
+     "text": "thank you so much! Yes!\nAnd next in Ikizulive's recent news,"
+    },
+    {
+     "start": 3906.1,
+     "end": 3910.14,
+     "text": "each member's solo song is being\nreleased one after another!"
+    },
+    {
+     "start": 3910.14,
+     "end": 3913.24,
+     "text": "Out so far are, yes,"
+    },
+    {
+     "start": 3913.28,
+     "end": 3917.91,
+     "text": "Polka Takahashi, Asakusa\nGuilty Girl no Uta! Yes!"
+    },
+    {
+     "start": 3917.95,
+     "end": 3921.12,
+     "text": "Mai Azabu, Public Style! Yes!"
+    },
+    {
+     "start": 3921.16,
+     "end": 3923.97,
+     "text": "Akira Goto, Itsuka Ao!"
+    },
+    {
+     "start": 3924.01,
+     "end": 3927.03,
+     "text": "Yes! Hanabi Komagata, HIBANA!"
+    },
+    {
+     "start": 3927.85,
+     "end": 3930.75,
+     "text": "Yukuri Harumiya, Pray for love!"
+    },
+    {
+     "start": 3956.96,
+     "end": 3960.86,
+     "text": "We talked about their favorite points"
+    },
+    {
+     "start": 3960.86,
+     "end": 3964.0,
+     "text": "in last stream's archive,\nso please check that out too!"
+    },
+    {
+     "start": 3964.0,
+     "end": 3969.9,
+     "text": "This time, we'd like to\nintroduce each solo song"
+    },
+    {
+     "start": 3969.9,
+     "end": 3975.92,
+     "text": "released since the last livestream.\nFirst up, this one:"
+    },
+    {
+     "start": 3975.96,
+     "end": 3979.22,
+     "text": "Mai Azabu's Public Style! We've received"
+    },
+    {
+     "start": 3985.09,
+     "end": 3987.57,
+     "text": "a letter, so I'll read it."
+    },
+    {
+     "start": 3987.57,
+     "end": 3991.75,
+     "text": "This is from Suudon-san. Thank you!"
+    },
+    {
+     "start": 3993.72,
+     "end": 3997.76,
+     "text": "\"Mai-chan's solo song Public\nStyle has a cool sound,"
+    },
+    {
+     "start": 3997.76,
+     "end": 4002.2,
+     "text": "with keyboard typing noises\nand programming terms mixed in."
+    },
+    {
+     "start": 4002.2,
+     "end": 4006.46,
+     "text": "It's Mai-chan all the way and I\nlove it! The lyrics in Public Style"
+    },
+    {
+     "start": 4006.46,
+     "end": 4010.06,
+     "text": "make you think positively\nabout being yourself,"
+    },
+    {
+     "start": 4010.06,
+     "end": 4013.96,
+     "text": "and about who you are when\nyou're alone.\" Thank you!"
+    },
+    {
+     "start": 4018.26,
+     "end": 4023.44,
+     "text": "My favorite point is that\noverall it's not a Mai-Mai"
+    },
+    {
+     "start": 4023.44,
+     "end": 4027.9,
+     "text": "or Mai-chan song, it's a Mai Azabu song."
+    },
+    {
+     "start": 4027.9,
+     "end": 4031.84,
+     "text": "I think it really puts Mai\nAzabu front and center."
+    },
+    {
+     "start": 4031.84,
+     "end": 4035.92,
+     "text": "Words used in things like\nher very first intro video"
+    },
+    {
+     "start": 4035.92,
+     "end": 4039.96,
+     "text": "are scattered all over the lyrics,"
+    },
+    {
+     "start": 4039.96,
+     "end": 4043.7,
+     "text": "and I think that's where the\nMai Azabu-ness comes through."
+    },
+    {
+     "start": 4043.7,
+     "end": 4046.68,
+     "text": "But even within that, there's"
+    },
+    {
+     "start": 4046.72,
+     "end": 4050.86,
+     "text": "Mai-Mai Mode popping out,\nwhere she can act all innocent."
+    },
+    {
+     "start": 4050.86,
+     "end": 4054.94,
+     "text": "That part says \"putting\non an act,\" after all,"
+    },
+    {
+     "start": 4054.94,
+     "end": 4058.3,
+     "text": "so I wanted to sing it putting on an act,"
+    },
+    {
+     "start": 4058.3,
+     "end": 4061.26,
+     "text": "and I recorded it that\nway, and it got used!"
+    },
+    {
+     "start": 4061.26,
+     "end": 4064.46,
+     "text": "That's my favorite point."
+    },
+    {
+     "start": 4064.46,
+     "end": 4068.1,
+     "text": "For me, Mai-Mai, I've kind of"
+    },
+    {
+     "start": 4068.1,
+     "end": 4073.34,
+     "text": "gotten totally hooked on\none word: \"Platina Donki.\""
+    },
+    {
+     "start": 4073.38,
+     "end": 4076.04,
+     "text": "Pla..."
+    },
+    {
+     "start": 4077.69,
+     "end": 4078.93,
+     "text": "tina Donki!"
+    },
+    {
+     "start": 4094.6,
+     "end": 4098.7,
+     "text": "It feels like peeking into Mai-Mai's"
+    },
+    {
+     "start": 4098.7,
+     "end": 4102.74,
+     "text": "huge vocabulary. That's Mai Azabu for you."
+    },
+    {
+     "start": 4103.36,
+     "end": 4109.02,
+     "text": "She's a smart girl, and it seeps\nout of the song too, so I love it."
+    },
+    {
+     "start": 4121.64,
+     "end": 4125.48,
+     "text": "Mai-Mai basically, like,\nalways uses difficult"
+    },
+    {
+     "start": 4125.48,
+     "end": 4129.36,
+     "text": "foreign words, right? The first time,"
+    },
+    {
+     "start": 4129.36,
+     "end": 4133.6,
+     "text": "I was watching live, like,\n\"What is she even saying?\""
+    },
+    {
+     "start": 4139.81,
+     "end": 4142.19,
+     "text": "I was like, \"What else\nis she going on about?\""
+    },
+    {
+     "start": 4142.19,
+     "end": 4144.65,
+     "text": "And then that Platina Donki"
+    },
+    {
+     "start": 4144.69,
+     "end": 4147.87,
+     "text": "popped up out of nowhere,\nand I didn't know what that was,"
+    },
+    {
+     "start": 4147.91,
+     "end": 4153.47,
+     "text": "so I figured it's some kind of\nfancy Don Quijote, and really,"
+    },
+    {
+     "start": 4153.67,
+     "end": 4160.55,
+     "text": "Yep, and it turned out I was right.\nThen, after learning that,"
+    },
+    {
+     "start": 4160.55,
+     "end": 4164.21,
+     "text": "I looked at the post and\nstuff and thought, Mai-Mai is"
+    },
+    {
+     "start": 4164.21,
+     "end": 4170.19,
+     "text": "seriously a funny girl. She's\nhilarious. And among all those"
+    },
+    {
+     "start": 4170.23,
+     "end": 4174.43,
+     "text": "tricky words like thesaurus and whatnot,"
+    },
+    {
+     "start": 4174.43,
+     "end": 4178.45,
+     "text": "this Platinum Donki just has\nso much Mai-Mai packed into it."
+    },
+    {
+     "start": 4178.45,
+     "end": 4183.11,
+     "text": "So yeah, that's really my favorite point!"
+    },
+    {
+     "start": 4183.11,
+     "end": 4188.49,
+     "text": "Thank you, both of you.\nThank you! Alright then,"
+    },
+    {
+     "start": 4190.32,
+     "end": 4193.36,
+     "text": "next up is Akira Goto, \"Itsuka Ao.\""
+    },
+    {
+     "start": 4210.28,
+     "end": 4214.62,
+     "text": "Akira-chan's solo song \"Itsuka\nAo.\" Just like she said on X"
+    },
+    {
+     "start": 4214.62,
+     "end": 4219.42,
+     "text": "that she likes simple songs with\na sense of speed, it's simple"
+    },
+    {
+     "start": 4219.42,
+     "end": 4224.41,
+     "text": "and a song that sings her own\nfeelings head-on. Lyrics where you"
+    },
+    {
+     "start": 4224.41,
+     "end": 4229.97,
+     "text": "hear waves and feel the sea:\nthe clear sea and sky of home in Numazu,"
+    },
+    {
+     "start": 4230.01,
+     "end": 4233.35,
+     "text": "and Akira-chan's purity. Thank you!"
+    },
+    {
+     "start": 4233.55,
+     "end": 4234.75,
+     "text": "Thank you so much."
+    },
+    {
+     "start": 4235.21,
+     "end": 4238.97,
+     "text": "Really, like Nao-san said,\nI felt it's a song that"
+    },
+    {
+     "start": 4238.97,
+     "end": 4243.63,
+     "text": "really makes you feel the sea\nand summer. And in the lyrics,"
+    },
+    {
+     "start": 4243.63,
+     "end": 4248.17,
+     "text": "maybe Akira-chan's past and\nfeelings we haven't seen yet"
+    },
+    {
+     "start": 4248.17,
+     "end": 4252.25,
+     "text": "are in there. I had fun\ntheorizing on my own."
+    },
+    {
+     "start": 4252.29,
+     "end": 4255.11,
+     "text": "So please pay attention to the lyrics too,"
+    },
+    {
+     "start": 4255.11,
+     "end": 4258.11,
+     "text": "and give it another listen.\nI'd be happy if you did."
+    },
+    {
+     "start": 4260.19,
+     "end": 4261.39,
+     "text": "Thank you."
+    },
+    {
+     "start": 4262.46,
+     "end": 4265.74,
+     "text": "We'd love for you to listen,\nso once this stream is over,"
+    },
+    {
+     "start": 4265.74,
+     "end": 4269.97,
+     "text": "please go and hear it again. Alright then,"
+    },
+    {
+     "start": 4270.01,
+     "end": 4277.15,
+     "text": "next up, here we go:\nHanabi Komagata, \"HIBANA.\""
+    },
+    {
+     "start": 4278.15,
+     "end": 4280.63,
+     "text": "For this one too,"
+    },
+    {
+     "start": 4281.7,
+     "end": 4285.2,
+     "text": "we were lucky enough to get\nan email with impressions,"
+    },
+    {
+     "start": 4285.2,
+     "end": 4289.02,
+     "text": "so I'll read it. It's from Rika-san."
+    },
+    {
+     "start": 4289.02,
+     "end": 4292.64,
+     "text": "Thank you! Thank you so much. Yes."
+    },
+    {
+     "start": 4293.43,
+     "end": 4298.79,
+     "text": "\"I figured kimono idol Hanabi-chan's\nsolo song would surely be"
+    },
+    {
+     "start": 4298.79,
+     "end": 4304.99,
+     "text": "a graceful Japanese-style one,\nand then out came cool rock: HIBANA!"
+    },
+    {
+     "start": 4305.03,
+     "end": 4309.48,
+     "text": "So cool, so cool! Plus the lyrics\nhave tabane-noshi and other"
+    },
+    {
+     "start": 4309.48,
+     "end": 4315.3,
+     "text": "kimono patterns sprinkled in,\nso you can feel her love of kimono.\""
+    },
+    {
+     "start": 4315.3,
+     "end": 4319.16,
+     "text": "Thank you so much. This"
+    },
+    {
+     "start": 4319.21,
+     "end": 4324.55,
+     "text": "song, when I first heard it too,"
+    },
+    {
+     "start": 4341.3,
+     "end": 4351.24,
+     "text": "it writes \"fireworks\" but reads it \"hope,\"\nwrites \"night sky\" but reads \"future.\""
+    },
+    {
+     "start": 4351.8,
+     "end": 4353.78,
+     "text": "Wow, really stylish"
+    },
+    {
+     "start": 4356.32,
+     "end": 4359.96,
+     "text": "lyrics. It's truly packed with"
+    },
+    {
+     "start": 4359.96,
+     "end": 4363.64,
+     "text": "so much charm, this song. You can feel"
+    },
+    {
+     "start": 4363.64,
+     "end": 4368.1,
+     "text": "a new side of Hanabi-chan,\nso we'd love you to listen lots."
+    },
+    {
+     "start": 4368.1,
+     "end": 4374.06,
+     "text": "Thank you. Next up is"
+    },
+    {
+     "start": 4374.06,
+     "end": 4377.82,
+     "text": "Yukuri Harumiya, \"Pray for love.\""
+    },
+    {
+     "start": 4381.85,
+     "end": 4387.67,
+     "text": "So cool! We were lucky to get\na letter about this one too,"
+    },
+    {
+     "start": 4387.67,
+     "end": 4391.31,
+     "text": "so I'll read it. It's from Waramin-san."
+    },
+    {
+     "start": 4391.31,
+     "end": 4393.85,
+     "text": "Thank you. Thank you so much."
+    },
+    {
+     "start": 4394.97,
+     "end": 4399.47,
+     "text": "\"Yukuri-chan's solo song Pray\nfor love is musical-like, with a"
+    },
+    {
+     "start": 4399.47,
+     "end": 4404.35,
+     "text": "mysterious, intense feel,\nand on top of it, her voice, so"
+    },
+    {
+     "start": 4404.35,
+     "end": 4407.73,
+     "text": "free and soaring yet full of passion."
+    },
+    {
+     "start": 4407.73,
+     "end": 4412.33,
+     "text": "I was so absorbed I forgot\nto breathe.\" Thank you!"
+    },
+    {
+     "start": 4416.02,
+     "end": 4420.24,
+     "text": "When I heard this song too,\nit was very gothic rock,"
+    },
+    {
+     "start": 4420.24,
+     "end": 4424.86,
+     "text": "I guess? While wearing the\nair of a musical or an opera,"
+    },
+    {
+     "start": 4424.86,
+     "end": 4429.42,
+     "text": "it lets you feel a bit of darkness,\nyet somehow wraps you up"
+    },
+    {
+     "start": 4429.42,
+     "end": 4433.7,
+     "text": "in a gentle...\nit's hard to put into words,"
+    },
+    {
+     "start": 4433.7,
+     "end": 4437.18,
+     "text": "but it's a style packed\nwith all sorts of charm."
+    },
+    {
+     "start": 4437.18,
+     "end": 4440.8,
+     "text": "And the lyrics too:"
+    },
+    {
+     "start": 4440.84,
+     "end": 4446.04,
+     "text": "there are so many lines\nyou'd never imagine from"
+    },
+    {
+     "start": 4446.04,
+     "end": 4452.06,
+     "text": "Yukuri-chan's usual tweets.\nIt felt like I got to know"
+    },
+    {
+     "start": 4452.06,
+     "end": 4456.5,
+     "text": "a new Yukuri-chan,\nand that made me kind of happy."
+    },
+    {
+     "start": 4461.1,
+     "end": 4465.7,
+     "text": "We've shared our favorite points\nof the solo songs out so far,"
+    },
+    {
+     "start": 4465.7,
+     "end": 4470.62,
+     "text": "but what about members whose\nsolo songs aren't out yet?"
+    },
+    {
+     "start": 4518.55,
+     "end": 4522.59,
+     "text": "As this stream's title says,\n\"If there's nothing, let's all make it,\""
+    },
+    {
+     "start": 4522.59,
+     "end": 4528.85,
+     "text": "Ikizulive is full of things not\ndecided yet. If they're not decided,"
+    },
+    {
+     "start": 4528.85,
+     "end": 4533.81,
+     "text": "let's make them from now! So lots of\nfan participation projects are on."
+    },
+    {
+     "start": 4533.85,
+     "end": 4537.81,
+     "text": "And yes, so yesterday, July 23rd,"
+    },
+    {
+     "start": 4537.81,
+     "end": 4542.53,
+     "text": "the fan project video calling for\nIkizulive uniform ideas went up!"
+    },
+    {
+     "start": 4543.11,
+     "end": 4545.87,
+     "text": "You all saw it, right? We did!"
+    },
+    {
+     "start": 4549.67,
+     "end": 4553.25,
+     "text": "Not \"my uniform\" but a uniform\nfor Ikizulive as a whole."
+    },
+    {
+     "start": 4553.25,
+     "end": 4557.13,
+     "text": "That felt so very Ikizulive,\nI thought while watching."
+    },
+    {
+     "start": 4557.13,
+     "end": 4559.81,
+     "text": "It's like we're getting a"
+    },
+    {
+     "start": 4561.43,
+     "end": 4563.89,
+     "text": "team uniform now, right?\nLike a team uniform!"
+    },
+    {
+     "start": 4586.74,
+     "end": 4590.46,
+     "text": "There are already ideas\nin the video's comments,"
+    },
+    {
+     "start": 4591.33,
+     "end": 4593.79,
+     "text": "so let's share a few of them!"
+    },
+    {
+     "start": 4598.13,
+     "end": 4601.51,
+     "text": "\"Make each school emblem\nin that member's color.\""
+    },
+    {
+     "start": 4609.22,
+     "end": 4612.48,
+     "text": "\"I want them to wear school knit vests.\""
+    },
+    {
+     "start": 4619.79,
+     "end": 4622.31,
+     "text": "\"Everyone has the same uniform design, but"
+    },
+    {
+     "start": 4622.35,
+     "end": 4627.27,
+     "text": "adding one different detail\nper satellite could be nice.\""
+    },
+    {
+     "start": 4630.39,
+     "end": 4633.79,
+     "text": "That one's fun! \"A check\npattern would be good.\""
+    },
+    {
+     "start": 4641.73,
+     "end": 4650.91,
+     "text": "If you've come up with a wonderful idea,"
+    },
+    {
+     "start": 4650.91,
+     "end": 4654.89,
+     "text": "please write it in the comments\nof the uniform idea video!"
+    },
+    {
+     "start": 4654.89,
+     "end": 4658.09,
+     "text": "And"
+    },
+    {
+     "start": 4660.22,
+     "end": 4664.78,
+     "text": "this time, we wanted to join this\nproject together with all of you,"
+    },
+    {
+     "start": 4664.78,
+     "end": 4669.46,
+     "text": "so we came up with ideas too!"
+    },
+    {
+     "start": 4669.75,
+     "end": 4672.19,
+     "text": "We'd like to present them one by one."
+    },
+    {
+     "start": 4672.19,
+     "end": 4677.64,
+     "text": "First up, Kotomori-san! Kotomori-san!"
+    },
+    {
+     "start": 4682.58,
+     "end": 4688.03,
+     "text": "The sketchbook, I mean,\nthe uniform idea I came up with"
+    },
+    {
+     "start": 4688.03,
+     "end": 4690.81,
+     "text": "is this! Can you see it?"
+    },
+    {
+     "start": 4690.85,
+     "end": 4693.67,
+     "text": "Wishes, it's full of"
+    },
+    {
+     "start": 4698.9,
+     "end": 4703.02,
+     "text": "my wishes! Like in that\nemail earlier, wanting"
+    },
+    {
+     "start": 4703.02,
+     "end": 4707.02,
+     "text": "one matching point per satellite,\nI totally agree. I'd be"
+    },
+    {
+     "start": 4707.02,
+     "end": 4711.98,
+     "text": "so happy to have something\nmatching, that team feeling."
+    },
+    {
+     "start": 4711.98,
+     "end": 4715.82,
+     "text": "And jumper skirts, boleros\nand such. My wish to see"
+    },
+    {
+     "start": 4715.82,
+     "end": 4720.42,
+     "text": "a slightly retro Midori-chan\nis all gathered here."
+    },
+    {
+     "start": 4720.42,
+     "end": 4722.32,
+     "text": "It's my wishes."
+    },
+    {
+     "start": 4722.32,
+     "end": 4728.92,
+     "text": "Thank you! Okay, next, mine is"
+    },
+    {
+     "start": 4729.12,
+     "end": 4733.04,
+     "text": "this one! Oh, can you see?\nOh, water, thanks. So,"
+    },
+    {
+     "start": 4733.04,
+     "end": 4736.82,
+     "text": "I wrote here and here too, I wrote tons,"
+    },
+    {
+     "start": 4736.86,
+     "end": 4740.6,
+     "text": "and I'll just pick some, but Rora"
+    },
+    {
+     "start": 4740.6,
+     "end": 4744.96,
+     "text": "posted on X about white-beige,\nlike, going bold with"
+    },
+    {
+     "start": 4744.96,
+     "end": 4748.3,
+     "text": "white or beige could work,"
+    },
+    {
+     "start": 4748.3,
+     "end": 4751.74,
+     "text": "and I thought that was really great. Also,"
+    },
+    {
+     "start": 4751.74,
+     "end": 4755.16,
+     "text": "me, Hanabi-chan's kimono-style uniform,"
+    },
+    {
+     "start": 4755.62,
+     "end": 4758.14,
+     "text": "yeah, like a hakama style,"
+    },
+    {
+     "start": 4758.16,
+     "end": 4762.78,
+     "text": "I thought that was amazing. And also this,"
+    },
+    {
+     "start": 4776.08,
+     "end": 4777.54,
+     "text": "is what I think."
+    },
+    {
+     "start": 4780.2,
+     "end": 4787.36,
+     "text": "What I came up with is a\ndress-style uniform. You can"
+    },
+    {
+     "start": 4787.36,
+     "end": 4792.3,
+     "text": "choose a ribbon or tie,\nin your member color. And a"
+    },
+    {
+     "start": 4792.3,
+     "end": 4796.58,
+     "text": "thicker belt at the waist\nmakes your waist look slim,"
+    },
+    {
+     "start": 4796.58,
+     "end": 4801.3,
+     "text": "a point that flatters\nyour figure. The jacket is"
+    },
+    {
+     "start": 4802.93,
+     "end": 4806.07,
+     "text": "short length, to change up the vibe."
+    },
+    {
+     "start": 4827.25,
+     "end": 4832.25,
+     "text": "I also wanted marks for each\nsatellite, so satellite marks"
+    },
+    {
+     "start": 4832.25,
+     "end": 4835.99,
+     "text": "I just added them in. That's\nmy hope. And I wanted wings,"
+    },
+    {
+     "start": 4835.99,
+     "end": 4841.21,
+     "text": "so these are wings, but they came\nout kind of like naruto swirls."
+    },
+    {
+     "start": 4869.34,
+     "end": 4875.28,
+     "text": "We're BLUEBIRD,\nso a bluebird mark or illustration"
+    },
+    {
+     "start": 4876.3,
+     "end": 4878.82,
+     "text": "on the pocket or something"
+    },
+    {
+     "start": 4878.82,
+     "end": 4882.96,
+     "text": "would be cute, I personally\nthink. And with each season"
+    },
+    {
+     "start": 4883.0,
+     "end": 4886.76,
+     "text": "you could change the\nvibe too. In summer a bit"
+    },
+    {
+     "start": 4886.76,
+     "end": 4891.3,
+     "text": "sailor-like, in winter a bit blazer-like,\nso many ways to wear it."
+    },
+    {
+     "start": 4891.3,
+     "end": 4895.4,
+     "text": "If it can be worn like that,\nI'd be super happy, so if possible."
+    },
+    {
+     "start": 4895.4,
+     "end": 4899.12,
+     "text": "So that's my idea. What bird is this?"
+    },
+    {
+     "start": 4899.18,
+     "end": 4903.56,
+     "text": "What could it be?\nWhat does it look like to you?"
+    },
+    {
+     "start": 4908.45,
+     "end": 4909.71,
+     "text": "A bird..."
+    },
+    {
+     "start": 4920.45,
+     "end": 4924.15,
+     "text": "The image is, um, hoodies,"
+    },
+    {
+     "start": 4927.43,
+     "end": 4932.21,
+     "text": "ribbons or ties to show\nindividuality, and I drew it with"
+    },
+    {
+     "start": 4932.21,
+     "end": 4935.89,
+     "text": "the feeling that some could\nwear skirts or trousers."
+    },
+    {
+     "start": 4935.89,
+     "end": 4940.03,
+     "text": "It's just a rough image,"
+    },
+    {
+     "start": 4940.03,
+     "end": 4944.29,
+     "text": "but it's birds, feathers,\nBLUEBIRD, so I'd like those"
+    },
+    {
+     "start": 4944.29,
+     "end": 4948.87,
+     "text": "in there. And in about 10 seconds now..."
+    },
+    {
+     "start": 4960.52,
+     "end": 4963.82,
+     "text": "First, I split it into two themes."
+    },
+    {
+     "start": 4963.82,
+     "end": 4969.9,
+     "text": "Number one is \"team.\" Like\nwas just said, you can choose"
+    },
+    {
+     "start": 4969.9,
+     "end": 4974.14,
+     "text": "a skirt or trousers, but on\ntop of that, the length too"
+    },
+    {
+     "start": 4974.23,
+     "end": 4978.89,
+     "text": "could change to suit\neach member. And this is"
+    },
+    {
+     "start": 4978.89,
+     "end": 4983.47,
+     "text": "my personal desire,\nbut girls in uniforms with ribbons"
+    },
+    {
+     "start": 4983.47,
+     "end": 4988.09,
+     "text": "are so cute, I admire that, so"
+    },
+    {
+     "start": 4988.09,
+     "end": 4991.83,
+     "text": "a uniform with a ribbon, and also"
+    },
+    {
+     "start": 4991.83,
+     "end": 4995.57,
+     "text": "member colors. And for Hanabi-chan,"
+    },
+    {
+     "start": 4995.57,
+     "end": 5000.81,
+     "text": "the sleeves a bit like this, like so,"
+    },
+    {
+     "start": 5010.97,
+     "end": 5014.05,
+     "text": "that's the feel. Yes, yes."
+    },
+    {
+     "start": 5014.96,
+     "end": 5019.9,
+     "text": "Mine, in a word,\nis subculture style. I want to see"
+    },
+    {
+     "start": 5019.9,
+     "end": 5024.3,
+     "text": "everyone in baggy looks too,\nand since it's subculture,"
+    },
+    {
+     "start": 5024.3,
+     "end": 5028.54,
+     "text": "big silhouettes would be\nthe shared point, while each"
+    },
+    {
+     "start": 5028.54,
+     "end": 5032.24,
+     "text": "person's individuality can show.\nI thought that could work,"
+    },
+    {
+     "start": 5032.24,
+     "end": 5036.26,
+     "text": "so that's my proposal.\nNice, very internet-y"
+    },
+    {
+     "start": 5036.26,
+     "end": 5039.22,
+     "text": "vibes. Shion thought about it!"
+    },
+    {
+     "start": 5039.22,
+     "end": 5044.46,
+     "text": "Shion said \"think it over well\nand submit,\" so I thought hard."
+    },
+    {
+     "start": 5058.38,
+     "end": 5061.3,
+     "text": "Bluebird-motif"
+    },
+    {
+     "start": 5071.77,
+     "end": 5075.93,
+     "text": "sleeves. It's an online school,\nso custom looks free from rules."
+    },
+    {
+     "start": 5075.93,
+     "end": 5079.89,
+     "text": "For Polka-chan, something easy\nto move in, culottes like this"
+    },
+    {
+     "start": 5079.93,
+     "end": 5085.17,
+     "text": "would suit her, I think.\nAnd the classic miniskirt too,"
+    },
+    {
+     "start": 5085.17,
+     "end": 5088.39,
+     "text": "I really want to see that."
+    },
+    {
+     "start": 5088.39,
+     "end": 5092.95,
+     "text": "And Noriko-chan, I think a\nlong skirt would suit her."
+    },
+    {
+     "start": 5093.69,
+     "end": 5096.77,
+     "text": "And"
+    },
+    {
+     "start": 5105.27,
+     "end": 5107.85,
+     "text": "here you go. Yes!"
+    },
+    {
+     "start": 5109.12,
+     "end": 5111.18,
+     "text": "In a word: individuality and unity."
+    },
+    {
+     "start": 5111.18,
+     "end": 5115.12,
+     "text": "What I want to push:\nfor individuality, Miracle could"
+    },
+    {
+     "start": 5115.12,
+     "end": 5120.74,
+     "text": "try wearing sweets pin badges,\nor some might want"
+    },
+    {
+     "start": 5120.74,
+     "end": 5125.24,
+     "text": "to grow cat ears, maybe.\nFor the unity part,"
+    },
+    {
+     "start": 5125.24,
+     "end": 5130.24,
+     "text": "I want the basic shape\nto match, and also I want"
+    },
+    {
+     "start": 5130.28,
+     "end": 5133.2,
+     "text": "a school emblem. I also"
+    },
+    {
+     "start": 5140.02,
+     "end": 5142.42,
+     "text": "drew a picture, I drew\nMiracle, Miracle-san."
+    },
+    {
+     "start": 5142.46,
+     "end": 5144.84,
+     "text": "It's like this. Here you go."
+    },
+    {
+     "start": 5150.8,
+     "end": 5153.36,
+     "text": "So we've presented them.\nWe'll submit our ideas"
+    },
+    {
+     "start": 5153.36,
+     "end": 5158.08,
+     "text": "as just one opinion,\nthe same as all of yours."
+    },
+    {
+     "start": 5158.08,
+     "end": 5164.64,
+     "text": "Whether they get picked,\nshiranran! Once again,"
+    },
+    {
+     "start": 5164.64,
+     "end": 5167.84,
+     "text": "ideas are only accepted\nin the comments of the"
+    },
+    {
+     "start": 5167.84,
+     "end": 5170.92,
+     "text": "Ikizulive uniform idea video."
+    },
+    {
+     "start": 5170.92,
+     "end": 5176.88,
+     "text": "The deadline is July 31st at 11:59 pm."
+    },
+    {
+     "start": 5176.92,
+     "end": 5182.08,
+     "text": "Comments on this stream and posts\non X don't count, so take care."
+    },
+    {
+     "start": 5182.08,
+     "end": 5186.0,
+     "text": "We're still waiting for your ideas,"
+    },
+    {
+     "start": 5186.0,
+     "end": 5189.9,
+     "text": "so please send them in!\nThank you! That was"
+    },
+    {
+     "start": 5190.66,
+     "end": 5194.76,
+     "text": "the Ikizulive uniform idea meeting. Yes,"
+    },
+    {
+     "start": 5194.8,
+     "end": 5197.98,
+     "text": "thank you, thank you! Now then,"
+    },
+    {
+     "start": 5197.98,
+     "end": 5203.93,
+     "text": "next is this corner!\nReady, go: Ikizulive News!"
+    },
+    {
+     "start": 5206.3,
+     "end": 5209.32,
+     "text": "We've got the latest news about Ikizulive,"
+    },
+    {
+     "start": 5209.32,
+     "end": 5213.06,
+     "text": "so let's check it together. Okay,"
+    },
+    {
+     "start": 5213.32,
+     "end": 5218.28,
+     "text": "first, event appearances.\nAs announced the other day,"
+    },
+    {
+     "start": 5218.28,
+     "end": 5225.0,
+     "text": "at Expo 2025 Osaka,\nKansai, on August 14th, at"
+    },
+    {
+     "start": 5225.0,
+     "end": 5231.74,
+     "text": "U-NEXT MUSIC FES Love Live!\nSeries Expo 2025 Stage, Ikizulive"
+    },
+    {
+     "start": 5231.74,
+     "end": 5233.76,
+     "text": "as the opening act!"
+    },
+    {
+     "start": 5261.82,
+     "end": 5267.3,
+     "text": "As the opening act, Ikizulive will\ndo our best to hype up the show!"
+    },
+    {
+     "start": 5267.74,
+     "end": 5270.33,
+     "text": "We'll do our best! For details, please"
+    },
+    {
+     "start": 5270.37,
+     "end": 5274.35,
+     "text": "check the official Ikizulive website."
+    },
+    {
+     "start": 5274.92,
+     "end": 5276.4,
+     "text": "Thank you."
+    },
+    {
+     "start": 5276.76,
+     "end": 5280.1,
+     "text": "Next, release information."
+    },
+    {
+     "start": 5280.14,
+     "end": 5282.48,
+     "text": "The 1st Ikizulive single,\n\"What is my LIFE?\","
+    },
+    {
+     "start": 5282.48,
+     "end": 5286.9,
+     "text": "will be released in 6 days, on July 30th!"
+    },
+    {
+     "start": 5286.94,
+     "end": 5291.9,
+     "text": "The CD has the title track and\nthe B-side \"Himitsu Michi,\""
+    },
+    {
+     "start": 5291.94,
+     "end": 5295.3,
+     "text": "plus off-vocal versions of each."
+    },
+    {
+     "start": 5295.51,
+     "end": 5301.09,
+     "text": "It comes in two versions,\nfirst press limited and regular, and"
+    },
+    {
+     "start": 5301.09,
+     "end": 5305.91,
+     "text": "both include, as a first press bonus,"
+    },
+    {
+     "start": 5305.91,
+     "end": 5311.94,
+     "text": "one random Ikizulive\nmember card out of 10."
+    },
+    {
+     "start": 5311.98,
+     "end": 5319.09,
+     "text": "And this time, a CD sample\nof \"What is my LIFE?\""
+    },
+    {
+     "start": 5319.67,
+     "end": 5320.87,
+     "text": "Thank you!"
+    },
+    {
+     "start": 5322.52,
+     "end": 5326.8,
+     "text": "We haven't seen what's inside yet either,"
+    },
+    {
+     "start": 5326.8,
+     "end": 5329.56,
+     "text": "so let's open it together."
+    },
+    {
+     "start": 5406.51,
+     "end": 5408.45,
+     "text": "Yukuri-chan! Look what came out!"
+    },
+    {
+     "start": 5441.29,
+     "end": 5446.45,
+     "text": "The limited edition has a\njacket art acrylic stand,"
+    },
+    {
+     "start": 5451.3,
+     "end": 5460.7,
+     "text": "a size you can put on display,\nit's cute! The CD"
+    },
+    {
+     "start": 5463.02,
+     "end": 5471.58,
+     "text": "Ahead of the release,\nthe title track \"What"
+    },
+    {
+     "start": 5471.58,
+     "end": 5476.18,
+     "text": "is my LIFE?\" is already out on music\nstreaming services. Check it out!"
+    },
+    {
+     "start": 5479.48,
+     "end": 5482.8,
+     "text": "On Friday, August 15th, in Osaka,"
+    },
+    {
+     "start": 5482.8,
+     "end": 5486.2,
+     "text": "we'll hold a release event\nfor \"What is my LIFE?\""
+    },
+    {
+     "start": 5488.93,
+     "end": 5494.14,
+     "text": "It's at Abeno Q's Mall,\n3F Sky Court. The event is"
+    },
+    {
+     "start": 5494.14,
+     "end": 5496.39,
+     "text": "a free live and bonus hand-out session."
+    },
+    {
+     "start": 5496.39,
+     "end": 5501.03,
+     "text": "We've got that planned,\nso please check it out!"
+    },
+    {
+     "start": 5502.73,
+     "end": 5505.82,
+     "text": "And now, about our first solo singles."
+    },
+    {
+     "start": 5506.25,
+     "end": 5510.09,
+     "text": "Starting August 27th with\nPolka Takahashi and Mai Azabu,"
+    },
+    {
+     "start": 5510.09,
+     "end": 5514.11,
+     "text": "through October 29th with\nMidori Yamada and Shion Sasaki,"
+    },
+    {
+     "start": 5514.11,
+     "end": 5517.97,
+     "text": "each of our first solo singles\nwill be released in order."
+    },
+    {
+     "start": 5517.97,
+     "end": 5522.05,
+     "text": "Thank you. This time we have Polka-chan's"
+    },
+    {
+     "start": 5522.05,
+     "end": 5525.83,
+     "text": "\"Asakusa Guilty Girl no\nUta,\" Mai Azabu-chan's"
+    },
+    {
+     "start": 5525.83,
+     "end": 5529.57,
+     "text": "\"Public Style,\" Akira-chan's\n\"Itsuka Ao,\" and"
+    },
+    {
+     "start": 5529.57,
+     "end": 5535.85,
+     "text": "Hanabi-chan's \"HIBANA\" jacket\nacrylic stand samples, ready for you."
+    },
+    {
+     "start": 5553.0,
+     "end": 5566.94,
+     "text": "The jackets are cute! About the free\nrelease events: from summer to fall,"
+    },
+    {
+     "start": 5566.98,
+     "end": 5570.74,
+     "text": "at free spaces in 10 places\nnationwide, we Ikizulive"
+    },
+    {
+     "start": 5570.74,
+     "end": 5575.0,
+     "text": "members will each, one at a time,\nhold a free live and bonus"
+    },
+    {
+     "start": 5575.84,
+     "end": 5578.04,
+     "text": "session."
+    },
+    {
+     "start": 5581.69,
+     "end": 5585.91,
+     "text": "As for venues and dates,\ncurrently planned are Okayama,"
+    },
+    {
+     "start": 5585.95,
+     "end": 5588.97,
+     "text": "Kagawa and Nara,\nbut there's more news on this"
+    },
+    {
+     "start": 5588.97,
+     "end": 5593.35,
+     "text": "that's come in. Let's check it out!"
+    },
+    {
+     "start": 5594.55,
+     "end": 5599.39,
+     "text": "Venues and dates for 4 of the\n10 places have been decided."
+    },
+    {
+     "start": 5602.77,
+     "end": 5609.65,
+     "text": "Saturday, August 30th, Nagano,\nAEON Style Ueda 2F event space:"
+    },
+    {
+     "start": 5609.79,
+     "end": 5613.52,
+     "text": "Honon Ayasaki, who plays\nPolka Takahashi, will appear."
+    },
+    {
+     "start": 5613.56,
+     "end": 5620.9,
+     "text": "Then Sunday, August 31st, Saitama,\nArio Kawaguchi 1F Center Court:"
+    },
+    {
+     "start": 5620.92,
+     "end": 5623.39,
+     "text": "Rina Endo, who plays\nMai Azabu, will appear."
+    },
+    {
+     "start": 5623.43,
+     "end": 5628.13,
+     "text": "And Saturday, September 13th,\nKanagawa, Ario Hashimoto 1F"
+    },
+    {
+     "start": 5628.15,
+     "end": 5632.71,
+     "text": "outdoor event space: Seri Miyano,\nwho plays Akira Goto."
+    },
+    {
+     "start": 5632.71,
+     "end": 5637.79,
+     "text": "And Sunday, September 14th,\nGifu, Morera Gifu 1F"
+    },
+    {
+     "start": 5637.81,
+     "end": 5642.93,
+     "text": "Gold Plaza: Kokoro Fujino,\nwho plays Hanabi Komagata."
+    },
+    {
+     "start": 5648.77,
+     "end": 5654.95,
+     "text": "Thank you! Once the events start,\nyou know, it flies by. So fast!"
+    },
+    {
+     "start": 5656.57,
+     "end": 5660.31,
+     "text": "Right, please check the\nofficial site for details."
+    },
+    {
+     "start": 5660.31,
+     "end": 5663.99,
+     "text": "Also as first solo single"
+    },
+    {
+     "start": 5663.99,
+     "end": 5667.97,
+     "text": "release events, we'll hold\nlottery-entry events too."
+    },
+    {
+     "start": 5667.97,
+     "end": 5672.51,
+     "text": "In three places, Tokyo,\nOsaka and Miyagi, we'll hold"
+    },
+    {
+     "start": 5672.51,
+     "end": 5675.94,
+     "text": "mini lives and hand-out\nsessions. For each venue's"
+    },
+    {
+     "start": 5675.94,
+     "end": 5680.14,
+     "text": "dates and performers:\nsomewhere in Tokyo, the date is"
+    },
+    {
+     "start": 5680.14,
+     "end": 5686.44,
+     "text": "Saturday, November 15th,\nwith Honon Ayasaki as Polka Takahashi,"
+    },
+    {
+     "start": 5686.49,
+     "end": 5689.77,
+     "text": "Rina Endo as Mai Azabu, as Akira Goto"
+    },
+    {
+     "start": 5689.81,
+     "end": 5695.14,
+     "text": "Seri Miyano, and Kokoro Fujino\nas Hanabi Komagata. Next, Osaka,"
+    },
+    {
+     "start": 5695.14,
+     "end": 5700.36,
+     "text": "somewhere in Osaka City,\nSaturday, November 22nd, featuring"
+    },
+    {
+     "start": 5700.36,
+     "end": 5704.28,
+     "text": "Yuki Okumura as Yukuri Harumiya, Konohana"
+    },
+    {
+     "start": 5704.32,
+     "end": 5710.14,
+     "text": "Aurora's Akane Amasawa, and Honoka\nKotomori as Midori Yamada. And"
+    },
+    {
+     "start": 5710.4,
+     "end": 5715.48,
+     "text": "somewhere in Sendai, Miyagi,\nthe date is November 24th,"
+    },
+    {
+     "start": 5715.52,
+     "end": 5718.68,
+     "text": "a Monday holiday, featuring, yes,"
+    },
+    {
+     "start": 5718.72,
+     "end": 5722.36,
+     "text": "Aiha Sakano as Miracle\nKanazawa, as Noriko Chofu"
+    },
+    {
+     "start": 5722.38,
+     "end": 5726.96,
+     "text": "Ria Seko, and Aoi Suzunose\nas Shion Sasaki. Yes."
+    },
+    {
+     "start": 5727.0,
+     "end": 5731.88,
+     "text": "How to take part is on the\nofficial site, so please check it"
+    },
+    {
+     "start": 5731.88,
+     "end": 5735.78,
+     "text": "out. Thank you! Next up"
+    },
+    {
+     "start": 5735.78,
+     "end": 5740.04,
+     "text": "is the fan participation\nprojects in progress. Various"
+    },
+    {
+     "start": 5740.04,
+     "end": 5744.9,
+     "text": "projects are running side by side,\nso let's check them together."
+    },
+    {
+     "start": 5745.41,
+     "end": 5748.91,
+     "text": "First, as we mentioned\nearlier, the Ikizulive"
+    },
+    {
+     "start": 5748.95,
+     "end": 5753.16,
+     "text": "uniform idea call.\nPlease post in the comments"
+    },
+    {
+     "start": 5753.16,
+     "end": 5757.88,
+     "text": "of the idea call video! Thank you!"
+    },
+    {
+     "start": 5758.54,
+     "end": 5761.18,
+     "text": "And, and, the member icon idea call"
+    },
+    {
+     "start": 5761.18,
+     "end": 5765.16,
+     "text": "is underway. The official\nIkizulive X account is now"
+    },
+    {
+     "start": 5765.16,
+     "end": 5769.3,
+     "text": "taking ideas for member icons,\nthe marks that represent each member."
+    },
+    {
+     "start": 5769.3,
+     "end": 5774.86,
+     "text": "The member icons will be used\nwidely going forward, on goods,"
+    },
+    {
+     "start": 5774.86,
+     "end": 5779.94,
+     "text": "the website and more. So far the final\nvotes up to Polka-chan and Mai-chan"
+    },
+    {
+     "start": 5779.94,
+     "end": 5784.28,
+     "text": "were held, and thanks to your votes,\nboth icon ideas are decided!"
+    },
+    {
+     "start": 5785.39,
+     "end": 5789.63,
+     "text": "Polka Takahashi-chan's\nicon idea is a lion!"
+    },
+    {
+     "start": 5789.63,
+     "end": 5796.77,
+     "text": "And Mai Azabu-chan's icon idea is a PC!"
+    },
+    {
+     "start": 5801.69,
+     "end": 5803.85,
+     "text": "So many of you took part,"
+    },
+    {
+     "start": 5804.83,
+     "end": 5806.03,
+     "text": "thank you so much!"
+    },
+    {
+     "start": 5807.96,
+     "end": 5811.72,
+     "text": "Based on the ideas we got from\nyou all, each member's icon"
+    },
+    {
+     "start": 5811.72,
+     "end": 5815.64,
+     "text": "will be designed.\nWhat will they look like?"
+    },
+    {
+     "start": 5815.64,
+     "end": 5820.84,
+     "text": "So exciting, right?\nAnd right now, the final vote for"
+    },
+    {
+     "start": 5820.84,
+     "end": 5826.54,
+     "text": "Akira-chan's icon idea is on,\nso please take part!"
+    },
+    {
+     "start": 5826.54,
+     "end": 5831.78,
+     "text": "Thank you! Next, on the\nofficial Ikizulive YouTube,"
+    },
+    {
+     "start": 5831.78,
+     "end": 5835.44,
+     "text": "we ran a call for song cover requests."
+    },
+    {
+     "start": 5835.7,
+     "end": 5838.72,
+     "text": "Requests have already closed,"
+    },
+    {
+     "start": 5838.74,
+     "end": 5841.16,
+     "text": "but thank you to everyone who took part!"
+    },
+    {
+     "start": 5860.63,
+     "end": 5864.19,
+     "text": "Yes, based on your requests,\nwe plan to post cover videos"
+    },
+    {
+     "start": 5864.19,
+     "end": 5868.19,
+     "text": "by each satellite. So please\nsubscribe to the official"
+    },
+    {
+     "start": 5868.19,
+     "end": 5871.79,
+     "text": "Ikizulive YouTube channel\nand wait for them!"
+    },
+    {
+     "start": 5874.35,
+     "end": 5876.79,
+     "text": "Thank you! Next, news from the"
+    },
+    {
+     "start": 5876.79,
+     "end": 5881.51,
+     "text": "Love Live! Days editorial team:\nthey've decided to open"
+    },
+    {
+     "start": 5881.51,
+     "end": 5886.59,
+     "text": "an X account dedicated to Ikizulive\nfan participation projects,"
+    },
+    {
+     "start": 5889.45,
+     "end": 5891.73,
+     "text": "run by them. It's called \"Everyone's"
+    },
+    {
+     "start": 5891.73,
+     "end": 5900.09,
+     "text": "Ikizulive Fan Project Account:\nGather, L High Students.\" On it,"
+    },
+    {
+     "start": 5900.36,
+     "end": 5904.84,
+     "text": "lots of info on fan projects\nwhere we decide all sorts of"
+    },
+    {
+     "start": 5904.84,
+     "end": 5909.62,
+     "text": "things about Ikizulive together\nwill be posted. Follow it and join"
+    },
+    {
+     "start": 5909.62,
+     "end": 5914.6,
+     "text": "this new story we make come\ntrue together! Thank you!"
+    },
+    {
+     "start": 5916.45,
+     "end": 5921.13,
+     "text": "And in Love Live!\nDays September issue, out July 30th,"
+    },
+    {
+     "start": 5921.13,
+     "end": 5927.12,
+     "text": "Ikizulive is on the cover\nand the opening feature!"
+    },
+    {
+     "start": 5929.14,
+     "end": 5931.46,
+     "text": "It's packed with\nexclusive articles you can"
+    },
+    {
+     "start": 5931.46,
+     "end": 5934.36,
+     "text": "only read here, new illustrations,\nstories and more."
+    },
+    {
+     "start": 5934.36,
+     "end": 5938.06,
+     "text": "And today, would you believe,"
+    },
+    {
+     "start": 5938.69,
+     "end": 5946.42,
+     "text": "we're revealing the Love Live! Days\nSeptember issue cover for the first time!"
+    },
+    {
+     "start": 5993.36,
+     "end": 6003.41,
+     "text": "Ikizulive is running fan participation\nprojects all over. Ikizulive"
+    },
+    {
+     "start": 6003.41,
+     "end": 6006.87,
+     "text": "has only just begun,\nand so much isn't decided yet,"
+    },
+    {
+     "start": 6006.87,
+     "end": 6011.11,
+     "text": "so we hope to decide things\none by one together with you."
+    },
+    {
+     "start": 6011.6,
+     "end": 6015.5,
+     "text": "Anytime, anywhere,\nstart wherever you like."
+    },
+    {
+     "start": 6015.5,
+     "end": 6021.52,
+     "text": "We're waiting for you to\njoin in! Thank you! Yes,"
+    },
+    {
+     "start": 6021.62,
+     "end": 6024.82,
+     "text": "for details on today's news,"
+    },
+    {
+     "start": 6024.82,
+     "end": 6029.24,
+     "text": "please check the official\nIkizulive site and official X."
+    },
+    {
+     "start": 6029.24,
+     "end": 6032.2,
+     "text": "That was Ikizulive News!"
+    },
+    {
+     "start": 6048.48,
+     "end": 6052.86,
+     "text": "We've brought you the 2nd Ikizulive!\nLOVELIVE! BLUEBIRD stream,"
+    },
+    {
+     "start": 6053.08,
+     "end": 6055.0,
+     "text": "and it's almost time to say goodbye."
+    },
+    {
+     "start": 6068.28,
+     "end": 6070.9,
+     "text": "We're still"
+    },
+    {
+     "start": 6070.9,
+     "end": 6074.88,
+     "text": "going \"wah, wah, wah,\" and\nI think lots of you watching"
+    },
+    {
+     "start": 6074.88,
+     "end": 6079.7,
+     "text": "are feeling that too,\nso take your time, slowly, at your"
+    },
+    {
+     "start": 6079.7,
+     "end": 6081.84,
+     "text": "own pace, that's totally fine, so please"
+    },
+    {
+     "start": 6082.39,
+     "end": 6085.87,
+     "text": "look forward to it.\nThis time again, we brought you"
+    },
+    {
+     "start": 6085.87,
+     "end": 6089.41,
+     "text": "all sorts of news, but there's\nstill so much we don't know."
+    },
+    {
+     "start": 6089.41,
+     "end": 6092.61,
+     "text": "Ikizulive's future is a\ncompletely blank page."
+    },
+    {
+     "start": 6092.61,
+     "end": 6096.89,
+     "text": "So that we can keep filling\nIkizulive's future with lots of fun"
+    },
+    {
+     "start": 6096.89,
+     "end": 6101.19,
+     "text": "together with you, we'll work hard\nat our school idol activities,"
+    },
+    {
+     "start": 6101.19,
+     "end": 6106.1,
+     "text": "so please keep supporting Ikizulive!"
+    },
+    {
+     "start": 6112.9,
+     "end": 6116.46,
+     "text": "And with that, today's Ikizulive\nstream, \"If there's nothing,"
+    },
+    {
+     "start": 6116.46,
+     "end": 6120.3,
+     "text": "let's all make it,\" ends\nhere. Your hosts were"
+    },
+    {
+     "start": 6120.87,
+     "end": 6124.31,
+     "text": "Honoka Kotomori as Midori Yamada,"
+    },
+    {
+     "start": 6124.91,
+     "end": 6131.02,
+     "text": "Akane Amasawa as Aurora Konohana,\nYuki Okumura as Yukuri Harumiya,"
+    },
+    {
+     "start": 6131.06,
+     "end": 6134.58,
+     "text": "Seri Miyano as Akira Goto,"
+    },
+    {
+     "start": 6134.62,
+     "end": 6138.56,
+     "text": "Rina Endo as Mai Azabu,"
+    },
+    {
+     "start": 6138.6,
+     "end": 6142.37,
+     "text": "Honon Ayasaki as Polka Takahashi,"
+    },
+    {
+     "start": 6142.41,
+     "end": 6146.28,
+     "text": "Kokoro Fujino as Hanabi\nKomagata, as Shion Sasaki"
+    },
+    {
+     "start": 6146.32,
+     "end": 6151.06,
+     "text": "Aoi Suzunose, Ria Seko as Noriko Chofu,"
+    },
+    {
+     "start": 6151.57,
+     "end": 6154.83,
+     "text": "and yes, Aiha Sakano as Miracle Kanazawa."
+    },
+    {
+     "start": 6155.34,
+     "end": 6158.61,
+     "text": "See you again!"
+    }
+   ]
+  },
+  {
+   "language": "ja",
+   "label": "日本語",
+   "cues": [
+    {
+     "start": 2112.92,
+     "end": 2114.98,
+     "text": "紹介をしていきましょう"
+    },
+    {
+     "start": 2118.29,
+     "end": 2120.91,
+     "text": "一人一人の力は小さくても"
+    },
+    {
+     "start": 2121.56,
+     "end": 2127.2,
+     "text": "地球の緑を守ると\n信じてる　リトルグリーン　山田真緑です"
+    },
+    {
+     "start": 2127.4,
+     "end": 2129.44,
+     "text": "この世界を救うため"
+    },
+    {
+     "start": 2130.29,
+     "end": 2132.03,
+     "text": "私から"
+    },
+    {
+     "start": 2132.47,
+     "end": 2133.67,
+     "text": "本を"
+    },
+    {
+     "start": 2162.19,
+     "end": 2167.69,
+     "text": "贈りますあなたの\nビューティー　アポカリプス　此花輝夜よ　愛は"
+    },
+    {
+     "start": 2169.61,
+     "end": 2171.67,
+     "text": "正義　いくよ"
+    },
+    {
+     "start": 2173.76,
+     "end": 2175.02,
+     "text": "皆さん"
+    },
+    {
+     "start": 2175.53,
+     "end": 2179.61,
+     "text": "此花輝夜役　天沢朱音です2回目の生放送ということで"
+    },
+    {
+     "start": 2179.61,
+     "end": 2182.27,
+     "text": "すごく楽しみに私もしていました"
+    },
+    {
+     "start": 2182.27,
+     "end": 2186.05,
+     "text": "一緒に楽しい時間を作っていけたら嬉しいです　よろしく"
+    },
+    {
+     "start": 2190.71,
+     "end": 2193.37,
+     "text": "お願いしますいつでもどこでも　純粋で澄んだ"
+    },
+    {
+     "start": 2193.37,
+     "end": 2199.24,
+     "text": "美しいエネルギーはまるで深い森の\n奥の泉の水面を揺らすように"
+    },
+    {
+     "start": 2199.44,
+     "end": 2205.2,
+     "text": "いつか私もそんな星になりたい　春宮ゆくりです皆さん"
+    },
+    {
+     "start": 2205.28,
+     "end": 2209.6,
+     "text": "こんにちは　春宮ゆくり役　奥村優季です\nおゆきって呼んでください"
+    },
+    {
+     "start": 2209.6,
+     "end": 2212.76,
+     "text": "本日は2回目の配信　ありがとうございます"
+    },
+    {
+     "start": 2212.76,
+     "end": 2218.44,
+     "text": "最後まで皆さんと一緒に\n楽しめるよう　頑張れマン　ゴーゴー心"
+    },
+    {
+     "start": 2221.37,
+     "end": 2242.84,
+     "text": "を落ち着けるならスクワット　テンションを\n上げるならラットプル"
+    },
+    {
+     "start": 2242.88,
+     "end": 2248.74,
+     "text": "まだ見たことのない景色に君と\n一緒に出会いたい　五桐玲です　はい"
+    },
+    {
+     "start": 2249.46,
+     "end": 2250.78,
+     "text": "みなさん"
+    },
+    {
+     "start": 2251.37,
+     "end": 2254.35,
+     "text": "五桐玲役　宮野芹ですはい2回目の"
+    },
+    {
+     "start": 2254.35,
+     "end": 2258.63,
+     "text": "生放送ということでですね1回目よりも\nもっともっとイキヅライブのことを"
+    },
+    {
+     "start": 2258.63,
+     "end": 2261.95,
+     "text": "皆さんと一緒に知っていけたらなと思いますよろしく"
+    },
+    {
+     "start": 2264.63,
+     "end": 2265.83,
+     "text": "お願いします続いて"
+    },
+    {
+     "start": 2266.1,
+     "end": 2270.32,
+     "text": "女子力低め　表裏なし　美しいプログラムと"
+    },
+    {
+     "start": 2270.32,
+     "end": 2274.21,
+     "text": "論理的思考トロのPCを愛するマイマイこと"
+    },
+    {
+     "start": 2274.25,
+     "end": 2278.38,
+     "text": "麻布麻衣ですよろしくね　こん"
+    },
+    {
+     "start": 2279.8,
+     "end": 2283.22,
+     "text": "ばんは　麻布麻衣役　遠藤璃菜です"
+    },
+    {
+     "start": 2283.35,
+     "end": 2286.87,
+     "text": "はい2回目の生放送ということで1回目皆さんが"
+    },
+    {
+     "start": 2286.87,
+     "end": 2289.39,
+     "text": "たくさん盛り上げてくださった\nおかげです本当にありがとうございます"
+    },
+    {
+     "start": 2289.39,
+     "end": 2292.97,
+     "text": "今回の生放送もですね皆さんと一緒に"
+    },
+    {
+     "start": 2292.97,
+     "end": 2296.51,
+     "text": "イキヅライブのことをたくさんたくさん\n知っていこうかなと思いますので"
+    },
+    {
+     "start": 2296.51,
+     "end": 2301.78,
+     "text": "最後までよろしくお願いします続いて"
+    },
+    {
+     "start": 2333.53,
+     "end": 2338.58,
+     "text": "立てば芍薬　座れば牡丹　歩く姿は百合の"
+    },
+    {
+     "start": 2339.4,
+     "end": 2341.96,
+     "text": "花浅草仲見世のお着物アイドル"
+    },
+    {
+     "start": 2342.13,
+     "end": 2346.06,
+     "text": "駒形花火よ皆様ごきげんよう"
+    },
+    {
+     "start": 2347.51,
+     "end": 2349.63,
+     "text": "はい　皆さんこんばんは"
+    },
+    {
+     "start": 2349.67,
+     "end": 2353.83,
+     "text": "駒形花火役の藤野こころです2回目の生配信の"
+    },
+    {
+     "start": 2353.83,
+     "end": 2358.23,
+     "text": "機会をいただけて本当にすごく嬉しいです今日は皆さん"
+    },
+    {
+     "start": 2358.23,
+     "end": 2363.09,
+     "text": "私たちと一緒に楽しんでいただけると\n嬉しいですよろしくお願いします"
+    },
+    {
+     "start": 2367.93,
+     "end": 2371.49,
+     "text": "悲願と志願の岸辺から永遠に君を思う"
+    },
+    {
+     "start": 2371.77,
+     "end": 2378.05,
+     "text": "翔音です　雨が降る日は家に\nいたいし　遅刻するなら休みたい"
+    },
+    {
+     "start": 2378.75,
+     "end": 2380.13,
+     "text": "きっとみんなも"
+    },
+    {
+     "start": 2380.9,
+     "end": 2383.26,
+     "text": "そうだよね　大好きだよ　皆"
+    },
+    {
+     "start": 2384.2,
+     "end": 2387.82,
+     "text": "さんこんばんは　佐々木翔音役　涼ノ瀬葵音です"
+    },
+    {
+     "start": 2387.86,
+     "end": 2391.88,
+     "text": "第2回イキヅライブ配信を\nご覧いただき本当にありがとうございます"
+    },
+    {
+     "start": 2391.88,
+     "end": 2397.5,
+     "text": "楽しい時間をお届けできるように精一杯\n頑張ります　よろしくお願いいたします"
+    },
+    {
+     "start": 2402.07,
+     "end": 2405.26,
+     "text": "成績普通　見た目も"
+    },
+    {
+     "start": 2406.41,
+     "end": 2409.63,
+     "text": "普通　しょっぴり残念なリオさん方の私でも"
+    },
+    {
+     "start": 2409.82,
+     "end": 2415.39,
+     "text": "声優目指して頑張り中の調布のりこ　よろしく!"
+    },
+    {
+     "start": 2417.41,
+     "end": 2419.23,
+     "text": "みな"
+    },
+    {
+     "start": 2421.2,
+     "end": 2426.0,
+     "text": "さんこんばんは調布のりこ役　瀬古梨愛です　みんなから"
+    },
+    {
+     "start": 2426.0,
+     "end": 2431.1,
+     "text": "みなさんから瀬古梨愛と呼ばれて\nおります　とても嬉しいです前回は"
+    },
+    {
+     "start": 2431.1,
+     "end": 2435.32,
+     "text": "すごくとんでもないくらい緊張していたんですけれども"
+    },
+    {
+     "start": 2435.32,
+     "end": 2438.12,
+     "text": "すごい楽しい時間が過ごせましたので"
+    },
+    {
+     "start": 2438.12,
+     "end": 2441.02,
+     "text": "今回は楽しみの気持ちがとてもかっておりました"
+    },
+    {
+     "start": 2441.02,
+     "end": 2444.26,
+     "text": "ありがとうございました本日もよろしくお願いいたします"
+    },
+    {
+     "start": 2449.65,
+     "end": 2453.34,
+     "text": "ボンジュー　サボリュー　と書いてミラクルと読む"
+    },
+    {
+     "start": 2453.38,
+     "end": 2458.79,
+     "text": "スーパーパティシエ　金澤奇跡　ミーの笑\n顔　召し上がれはい"
+    },
+    {
+     "start": 2459.5,
+     "end": 2463.63,
+     "text": "みなさん　こんばんは　ミ"
+    },
+    {
+     "start": 2463.67,
+     "end": 2466.53,
+     "text": "ラクル役　坂野愛羽です坂野の"
+    },
+    {
+     "start": 2466.57,
+     "end": 2470.47,
+     "text": "シャケなベイベー　縮めて\nシャケちゃんって呼んでくださま"
+    },
+    {
+     "start": 2473.36,
+     "end": 2477.42,
+     "text": "二度目ましての方もおなじみの\n方も　最後まで楽しんでいって"
+    },
+    {
+     "start": 2477.42,
+     "end": 2481.56,
+     "text": "楽しんでいけたらなと思って\nおります　よろしくお願いします"
+    },
+    {
+     "start": 2484.82,
+     "end": 2490.3,
+     "text": "イキヅライブの2回目の生放送ですたくさんの\n皆さんが1回目の生放送を"
+    },
+    {
+     "start": 2490.3,
+     "end": 2495.54,
+     "text": "見てくださったおかげで2回目の\n生放送をすることができました本当に"
+    },
+    {
+     "start": 2498.93,
+     "end": 2501.65,
+     "text": "ありがとうございますはいという\nことで2回目っていうことだけど"
+    },
+    {
+     "start": 2501.65,
+     "end": 2505.85,
+     "text": "みんなどうですか1回目より緊張はしてない?"
+    },
+    {
+     "start": 2509.27,
+     "end": 2510.75,
+     "text": "すごいしすごいし"
+    },
+    {
+     "start": 2515.02,
+     "end": 2519.02,
+     "text": "今日の意気込みどうですか?はい"
+    },
+    {
+     "start": 2522.81,
+     "end": 2526.81,
+     "text": "前回は自分でも全く想像ができないくらい"
+    },
+    {
+     "start": 2526.81,
+     "end": 2531.19,
+     "text": "緊張してもちろん今回もすごくしてるんですけど"
+    },
+    {
+     "start": 2531.19,
+     "end": 2535.91,
+     "text": "その中でも皆さんにキヅライブに\nついて伝えることできるんだ"
+    },
+    {
+     "start": 2535.91,
+     "end": 2539.79,
+     "text": "ぞっていうのを見せれたらなと思っています"
+    },
+    {
+     "start": 2545.73,
+     "end": 2549.37,
+     "text": "頑張ります!冒頭でもちょっと\nお話させていただいたんですけれども"
+    },
+    {
+     "start": 2549.37,
+     "end": 2553.39,
+     "text": "前回もすごくコメント欄とかでもすごい"
+    },
+    {
+     "start": 2553.39,
+     "end": 2557.75,
+     "text": "皆さん盛り上げてくださって一緒に楽しめたので"
+    },
+    {
+     "start": 2557.75,
+     "end": 2562.89,
+     "text": "本当に今回も楽しい時間一緒に作っていけたらなと思って"
+    },
+    {
+     "start": 2562.89,
+     "end": 2565.83,
+     "text": "おりますよろしくお願いいたします"
+    },
+    {
+     "start": 2565.83,
+     "end": 2570.04,
+     "text": "私からもよろしいですか?"
+    },
+    {
+     "start": 2570.08,
+     "end": 2573.32,
+     "text": "どうぞ2回目ということでですねもう"
+    },
+    {
+     "start": 2573.32,
+     "end": 2577.8,
+     "text": "皆さんちょっとだけちょっとぐらいは\n緊張ほぐれてるかなと思いますので"
+    },
+    {
+     "start": 2577.8,
+     "end": 2582.24,
+     "text": "見ている皆さんに緊張を前回は\n与えてしまっていたみたいなので"
+    },
+    {
+     "start": 2582.24,
+     "end": 2585.92,
+     "text": "今回は少しでもこの"
+    },
+    {
+     "start": 2585.92,
+     "end": 2589.2,
+     "text": "子たちは緊張あんまりしてないのかなって\n思っていただければ"
+    },
+    {
+     "start": 2589.2,
+     "end": 2594.5,
+     "text": "一緒に盛り上げてくださると\n嬉しいですよろしくお願いします頑張ります"
+    },
+    {
+     "start": 2596.99,
+     "end": 2601.09,
+     "text": "今日はイキヅライブの最新情報を\nお届けする他に出演させていただいた"
+    },
+    {
+     "start": 2601.09,
+     "end": 2604.17,
+     "text": "リスアニ！LIVE 2025夏休みの"
+    },
+    {
+     "start": 2604.17,
+     "end": 2608.67,
+     "text": "お話リリースイベントのお話などを\nさせていただきたいと思っております"
+    },
+    {
+     "start": 2608.67,
+     "end": 2613.13,
+     "text": "最後までお付き合いよろしく\nお願いしますよろしくお願いします"
+    },
+    {
+     "start": 2616.79,
+     "end": 2622.85,
+     "text": "そしてコメントなどでも既に\n気づいてくださっている方もいるようですが今"
+    },
+    {
+     "start": 2622.85,
+     "end": 2627.61,
+     "text": "私たちが着ているこちらのTシャツはイキヅライの4つの"
+    },
+    {
+     "start": 2627.61,
+     "end": 2632.61,
+     "text": "グッズとなる始まりたいグッズの\n1つフルグラフィックTシャツです"
+    },
+    {
+     "start": 2699.95,
+     "end": 2702.73,
+     "text": "行きづらいちなみに始まりたい"
+    },
+    {
+     "start": 2702.73,
+     "end": 2707.09,
+     "text": "グッズはこのフルグラフィックTシャツを\n含めてこちらに飾ってある"
+    },
+    {
+     "start": 2707.09,
+     "end": 2711.67,
+     "text": "アクスタや後ろに飾ってある缶バッジなどを含めて"
+    },
+    {
+     "start": 2711.67,
+     "end": 2716.17,
+     "text": "全部で\n6種類ありますぜひチェックしてみてくださいよろしく"
+    },
+    {
+     "start": 2716.17,
+     "end": 2721.27,
+     "text": "お願いしますさて今回も皆さんにお願いが"
+    },
+    {
+     "start": 2721.27,
+     "end": 2727.44,
+     "text": "ありますコメントの他にもぜひXで\nハッシュタグイキヅライブ配信をつけて"
+    },
+    {
+     "start": 2727.48,
+     "end": 2732.8,
+     "text": "番組の実況や私たちのメッセージを\nポストして一緒に番組を盛り上げてください"
+    },
+    {
+     "start": 2732.8,
+     "end": 2734.48,
+     "text": "お願いしますお願いします"
+    },
+    {
+     "start": 2734.48,
+     "end": 2739.54,
+     "text": "早速ポストが届いていますので"
+    },
+    {
+     "start": 2739.54,
+     "end": 2744.01,
+     "text": "ご紹介しましょうたくみさんありがとうございます"
+    },
+    {
+     "start": 2744.01,
+     "end": 2748.93,
+     "text": "2回目の配信楽しみありがとうございます"
+    },
+    {
+     "start": 2748.97,
+     "end": 2755.45,
+     "text": "ゴロンさんからいただきました楽しんでいくぞ"
+    },
+    {
+     "start": 2763.84,
+     "end": 2765.8,
+     "text": "ネギトロさんから来ております"
+    },
+    {
+     "start": 2765.8,
+     "end": 2773.11,
+     "text": "全員フルグラフィックTシャツ着ているかわいい"
+    },
+    {
+     "start": 2774.4,
+     "end": 2776.72,
+     "text": "おたさん　グッズが"
+    },
+    {
+     "start": 2780.16,
+     "end": 2785.11,
+     "text": "お揃いですかねありがとうございます皆さん"
+    },
+    {
+     "start": 2785.18,
+     "end": 2791.04,
+     "text": "引き続きハッシュタグイキヅライブ配信を\nつけたポストをよろしくお願いします"
+    },
+    {
+     "start": 2800.63,
+     "end": 2802.25,
+     "text": "始めましょう"
+    },
+    {
+     "start": 2815.12,
+     "end": 2817.73,
+     "text": "何もないからみんなで"
+    },
+    {
+     "start": 2840.55,
+     "end": 2844.83,
+     "text": "作ろう!まずは今日までに出演させていただいたライブや"
+    },
+    {
+     "start": 2844.83,
+     "end": 2850.11,
+     "text": "開催させていただいたイベントなど\n前回の生放送以降のイキヅライブの"
+    },
+    {
+     "start": 2850.11,
+     "end": 2855.41,
+     "text": "活動をご報告させていただきますまずは7月12日、"
+    },
+    {
+     "start": 2855.45,
+     "end": 2861.57,
+     "text": "13日にパシフィコ横浜で開催された\nリサニーライブ2025夏休みが"
+    },
+    {
+     "start": 2861.57,
+     "end": 2865.51,
+     "text": "夏休みでイキヅライブがオープニングアクトを\n務めさせていただきました"
+    },
+    {
+     "start": 2865.51,
+     "end": 2868.33,
+     "text": "参加してくださった皆様本当に"
+    },
+    {
+     "start": 2868.66,
+     "end": 2870.92,
+     "text": "ありがとうございますでは"
+    },
+    {
+     "start": 2871.63,
+     "end": 2874.69,
+     "text": "こちらに関して感想メールも届いていますので"
+    },
+    {
+     "start": 2874.69,
+     "end": 2877.51,
+     "text": "ご紹介させていただきましょうありがとうございます"
+    },
+    {
+     "start": 2877.51,
+     "end": 2883.45,
+     "text": "お名前　陽介さんから\nいただきましたありがとうございます"
+    },
+    {
+     "start": 2883.45,
+     "end": 2888.71,
+     "text": "ありがとうございますリスアニライブ2025夏休みでの"
+    },
+    {
+     "start": 2888.71,
+     "end": 2893.39,
+     "text": "初パフォーマンス最高でした最初に10色に色分けされた"
+    },
+    {
+     "start": 2893.39,
+     "end": 2899.13,
+     "text": "スクリーンの前に並ぶシルエットを見た\n瞬間かっこいいと声が出ちゃいました"
+    },
+    {
+     "start": 2899.3,
+     "end": 2903.22,
+     "text": "What's My Lifeは\n10人の息がぴったり腕の角度まで"
+    },
+    {
+     "start": 2903.22,
+     "end": 2908.36,
+     "text": "ぴったりでパフォーマンスなんてこと\n忘れてめちゃくちゃ楽しんじゃいました"
+    },
+    {
+     "start": 2908.36,
+     "end": 2913.6,
+     "text": "大きな声でみんなでコールを\nしたのも楽しかったといただきました"
+    },
+    {
+     "start": 2915.76,
+     "end": 2918.2,
+     "text": "ありがとうございます腕の角度までぴったり"
+    },
+    {
+     "start": 2920.82,
+     "end": 2924.52,
+     "text": "続きましてお名前 DayDayDayOneさんから\n頂きました"
+    },
+    {
+     "start": 2924.52,
+     "end": 2929.94,
+     "text": "ありがとうございますイズアニライブ2025夏休み"
+    },
+    {
+     "start": 2929.98,
+     "end": 2933.24,
+     "text": "オープニングアクトを見届けました\nWhat's My Life"
+    },
+    {
+     "start": 2933.28,
+     "end": 2938.36,
+     "text": "歌もダンスも可愛くて好きなんですけど\n特に電車みたいに並ぶところが"
+    },
+    {
+     "start": 2938.36,
+     "end": 2944.94,
+     "text": "可愛くて大好きですMuseの夏色笑\n顔でワンツージャンプのカバーも"
+    },
+    {
+     "start": 2944.98,
+     "end": 2949.38,
+     "text": "振り付けやパフォーマンスから、\nリスペクトと大好きを感じました。"
+    },
+    {
+     "start": 2952.52,
+     "end": 2958.52,
+     "text": "はじけたかったポップコーンさんから\nいただきました。ありがとうございます。"
+    },
+    {
+     "start": 2960.32,
+     "end": 2965.42,
+     "text": "リスアニ！\nLIVE 2025夏休みDay1 オープニングアクトを拝見しました"
+    },
+    {
+     "start": 2965.42,
+     "end": 2969.42,
+     "text": "初めての生でのWhat's My Lifeは\n本当に圧巻でした"
+    },
+    {
+     "start": 2969.42,
+     "end": 2974.54,
+     "text": "このステージにどれだけの思いを\n込めてくださったのかが伝わってきましたさらに"
+    },
+    {
+     "start": 2974.54,
+     "end": 2979.99,
+     "text": "ニューズの夏色笑顔でワンツージャンプの\nカバーも嬉しすぎましたおことです"
+    },
+    {
+     "start": 2983.5,
+     "end": 2990.58,
+     "text": "ありがとうございます嬉しいね嬉しい\nとっても一生懸命頑張ったから"
+    },
+    {
+     "start": 2997.31,
+     "end": 3002.87,
+     "text": "みなさん感想メールありがとうございますということで"
+    },
+    {
+     "start": 3003.01,
+     "end": 3006.81,
+     "text": "オープニングアクトとして\nパフォーマンスさせていただいたのは"
+    },
+    {
+     "start": 3006.81,
+     "end": 3012.2,
+     "text": "2曲1曲目は\nイキヅライブファーストシングルWhat's"
+    },
+    {
+     "start": 3012.2,
+     "end": 3018.14,
+     "text": "My Lifeそして2曲目はミューズさんの夏色笑"
+    },
+    {
+     "start": 3019.6,
+     "end": 3023.2,
+     "text": "顔でワンツージャンプをカバーさせていただきました"
+    },
+    {
+     "start": 3025.69,
+     "end": 3028.63,
+     "text": "ありがとうございますまずはイキヅライブの\nファーストシングルWhat's My"
+    },
+    {
+     "start": 3028.63,
+     "end": 3034.83,
+     "text": "Life 皆様の前で初の\nパフォーマンスでしたがみんなどうでしたか?"
+    },
+    {
+     "start": 3035.9,
+     "end": 3039.06,
+     "text": "緊張したよねライ"
+    },
+    {
+     "start": 3040.64,
+     "end": 3043.44,
+     "text": "ブがあんなにたくさんの方がいらっしゃった"
+    },
+    {
+     "start": 3043.44,
+     "end": 3048.46,
+     "text": "中でってなったからめちゃくちゃみんな\n裏でも緊張してたよね"
+    },
+    {
+     "start": 3057.49,
+     "end": 3062.43,
+     "text": "緊張してたのもあるんだけどでもやっぱり出てた"
+    },
+    {
+     "start": 3062.47,
+     "end": 3065.95,
+     "text": "瞬間に皆様のすごい柔らかい"
+    },
+    {
+     "start": 3065.95,
+     "end": 3070.38,
+     "text": "表情が見えてですね見"
+    },
+    {
+     "start": 3070.42,
+     "end": 3073.51,
+     "text": "守っていただけているんだなっていう"
+    },
+    {
+     "start": 3073.51,
+     "end": 3077.57,
+     "text": "気持ちになれてちょっと緊張をこぼれてみんな"
+    },
+    {
+     "start": 3077.57,
+     "end": 3081.91,
+     "text": "楽しく生き生きとした笑顔で\nパフォーマンスさせていただきました"
+    },
+    {
+     "start": 3084.54,
+     "end": 3085.22,
+     "text": "ありがとうございます年初の"
+    },
+    {
+     "start": 3085.22,
+     "end": 3090.94,
+     "text": "パフォーマンスさせていただいたと\nいうことでねお気に入りっぽいのが"
+    },
+    {
+     "start": 3092.88,
+     "end": 3096.22,
+     "text": "あったありがたーキョッシュ!はい!"
+    },
+    {
+     "start": 3096.5,
+     "end": 3099.94,
+     "text": "タイミングは一緒だったんだけど"
+    },
+    {
+     "start": 3109.28,
+     "end": 3114.34,
+     "text": "What's My Lifeは曲が\nキャッチーなのはそうなんですけど"
+    },
+    {
+     "start": 3114.34,
+     "end": 3119.3,
+     "text": "ダンスもすごくキャッチーでポップで\n可愛らしく仕上がってて特にサビとか"
+    },
+    {
+     "start": 3119.3,
+     "end": 3125.06,
+     "text": "みんなも真似できるし"
+    },
+    {
+     "start": 3125.2,
+     "end": 3129.96,
+     "text": "私たちも楽しいし　実はこれ Wなんだよね"
+    },
+    {
+     "start": 3129.96,
+     "end": 3133.92,
+     "text": "Y2のW Y2の"
+    },
+    {
+     "start": 3133.92,
+     "end": 3139.58,
+     "text": "Lこの指でもね　曲を表現してるっていう"
+    },
+    {
+     "start": 3139.62,
+     "end": 3145.16,
+     "text": "素晴らしいコレオさんのねこれからも\nどうぞ注目してほしいなと思ってます"
+    },
+    {
+     "start": 3145.16,
+     "end": 3150.8,
+     "text": "最後まで見ていただきたいですねちょっと\nそろそろことっちゃんがしゃべりたし"
+    },
+    {
+     "start": 3155.61,
+     "end": 3160.73,
+     "text": "私のワッツマイの私のポ"
+    },
+    {
+     "start": 3160.77,
+     "end": 3165.59,
+     "text": "イントが一つありまして2番に"
+    },
+    {
+     "start": 3165.59,
+     "end": 3170.29,
+     "text": "入ってみんながソロパートを\n順番に歌ってるときにシオン、"
+    },
+    {
+     "start": 3170.33,
+     "end": 3174.91,
+     "text": "マイマイ、みどりの順番のパートがあるんだけど"
+    },
+    {
+     "start": 3174.91,
+     "end": 3177.83,
+     "text": "そこをダンスで表現したときに"
+    },
+    {
+     "start": 3177.83,
+     "end": 3183.93,
+     "text": "マイマイだけ後ろ向いてるんだよねどこだ?"
+    },
+    {
+     "start": 3262.27,
+     "end": 3265.53,
+     "text": "スマイライフのパフォーマンスの　推しポイントは"
+    },
+    {
+     "start": 3267.32,
+     "end": 3270.46,
+     "text": "カートに横一列になって"
+    },
+    {
+     "start": 3276.25,
+     "end": 3282.11,
+     "text": "歩き出すところがあるんですけど、\nそこは本当にみんなの絆を肌に感じられて、"
+    },
+    {
+     "start": 3282.15,
+     "end": 3284.23,
+     "text": "とても好きなポイントですね。"
+    },
+    {
+     "start": 3284.27,
+     "end": 3288.67,
+     "text": "その後のみんなでポーズとっていく\nところとかもすごくいいよね。"
+    },
+    {
+     "start": 3288.71,
+     "end": 3293.26,
+     "text": "あれ実はね、最初の立ち絵だからね。"
+    },
+    {
+     "start": 3293.3,
+     "end": 3296.98,
+     "text": "みんなそのポーズをしてるのもね。"
+    },
+    {
+     "start": 3312.49,
+     "end": 3314.35,
+     "text": "お気に入りポイントは?"
+    },
+    {
+     "start": 3336.15,
+     "end": 3337.49,
+     "text": "Muse"
+    },
+    {
+     "start": 3340.21,
+     "end": 3343.13,
+     "text": "夏色笑顔でワンツージャンプ"
+    },
+    {
+     "start": 3373.25,
+     "end": 3376.23,
+     "text": "ミューズさんやミューズさんのことが好きな方々の"
+    },
+    {
+     "start": 3376.23,
+     "end": 3380.17,
+     "text": "ために一生懸命練習して披露させていただきました。"
+    },
+    {
+     "start": 3381.94,
+     "end": 3387.7,
+     "text": "この楽曲を表現してパフォーマンスする\nべきかっていうのをすごく慎重に考えたので"
+    },
+    {
+     "start": 3387.74,
+     "end": 3390.52,
+     "text": "リスペクトの気持ちだったり愛を"
+    },
+    {
+     "start": 3390.52,
+     "end": 3394.5,
+     "text": "見てくださったお客様にお伝えできていたら"
+    },
+    {
+     "start": 3394.5,
+     "end": 3400.89,
+     "text": "嬉しいなと思いますたくさん練習した"
+    },
+    {
+     "start": 3407.76,
+     "end": 3411.82,
+     "text": "もんねここは多分、昨日がこっちの方がやっぱりみんな"
+    },
+    {
+     "start": 3411.82,
+     "end": 3416.58,
+     "text": "嬉しいんじゃないかなみたいなね、\n色々あってね相談してみんなともね、"
+    },
+    {
+     "start": 3416.62,
+     "end": 3420.04,
+     "text": "共有してくれてみんなもね、"
+    },
+    {
+     "start": 3420.08,
+     "end": 3424.34,
+     "text": "本当に頑張ったね一応日本じゃないですけど、"
+    },
+    {
+     "start": 3424.38,
+     "end": 3429.64,
+     "text": "本当に魂を込める勢いで\n頑張らせていただきましたじゃあ、"
+    },
+    {
+     "start": 3429.68,
+     "end": 3433.89,
+     "text": "もう本当に最初聞いた"
+    },
+    {
+     "start": 3434.1,
+     "end": 3437.92,
+     "text": "時もういいんですか?っていう\n気持ちと本当にこうなんだろう"
+    },
+    {
+     "start": 3437.92,
+     "end": 3441.94,
+     "text": "気が引き締まるような本当に\n頑張らなきゃいけないなっていう気持ちで"
+    },
+    {
+     "start": 3441.94,
+     "end": 3446.12,
+     "text": "いっぱいだったんですけども本当に\n結構長い間ねずっと練習してきたんだ"
+    },
+    {
+     "start": 3446.12,
+     "end": 3450.62,
+     "text": "よね結構たくさんの期間を\nかけて練習させていただいたので"
+    },
+    {
+     "start": 3450.62,
+     "end": 3453.52,
+     "text": "イキヅライブができる今の精一杯のパフォーマンスが"
+    },
+    {
+     "start": 3453.52,
+     "end": 3458.84,
+     "text": "できたんじゃないかなと\n思いますどうでしたでしょうか?どうでしたでしょうか?"
+    },
+    {
+     "start": 3461.73,
+     "end": 3464.43,
+     "text": "盛り上がってくれてたかなって"
+    },
+    {
+     "start": 3476.55,
+     "end": 3479.85,
+     "text": "思いましたミューズさん9人で私たち10人だから"
+    },
+    {
+     "start": 3479.85,
+     "end": 3484.05,
+     "text": "10人用にこのコレオの先生が変えてくださって"
+    },
+    {
+     "start": 3484.05,
+     "end": 3487.71,
+     "text": "その中でもたくさん"
+    },
+    {
+     "start": 3487.71,
+     "end": 3491.59,
+     "text": "みんなで\nそれぞれミュージックビデオ見たりライブ見たりして"
+    },
+    {
+     "start": 3491.59,
+     "end": 3494.83,
+     "text": "オマージュをしてるところもあったりとか"
+    },
+    {
+     "start": 3494.83,
+     "end": 3500.19,
+     "text": "私たちの愛もいっぱいいっぱい詰まったね素敵な"
+    },
+    {
+     "start": 3500.19,
+     "end": 3504.79,
+     "text": "カバーを披露できたんじゃないかなって"
+    },
+    {
+     "start": 3517.94,
+     "end": 3520.02,
+     "text": "リスアニーライブ20"
+    },
+    {
+     "start": 3531.16,
+     "end": 3536.9,
+     "text": "25夏休みにて温かく見守ってくださった\n皆さん本当にありがとうございました"
+    },
+    {
+     "start": 3542.49,
+     "end": 3547.79,
+     "text": "そして7月18日に\n池袋サンシャインシティ噴水広場にてWhat's"
+    },
+    {
+     "start": 3547.79,
+     "end": 3550.89,
+     "text": "My Lifeのリリースイベントを\n開催させていただきました"
+    },
+    {
+     "start": 3550.89,
+     "end": 3555.03,
+     "text": "参加してくださった皆さん本当にありがとうございました"
+    },
+    {
+     "start": 3558.95,
+     "end": 3563.99,
+     "text": "こちらも感想メールが届いていますので\nご紹介させていただきましょう"
+    },
+    {
+     "start": 3567.57,
+     "end": 3572.61,
+     "text": "ポイの決め手はデッドリフトさんから\nいただきましたありがとうございます"
+    },
+    {
+     "start": 3574.43,
+     "end": 3578.51,
+     "text": "池袋サンシャインシティ噴水広場での"
+    },
+    {
+     "start": 3578.51,
+     "end": 3580.91,
+     "text": "イキヅライブファーストシングルWhat's My"
+    },
+    {
+     "start": 3580.91,
+     "end": 3584.71,
+     "text": "Life発売記念フリーイベントに\n参加させていただきました"
+    },
+    {
+     "start": 3584.71,
+     "end": 3586.81,
+     "text": "ありがとうございますWhat's My"
+    },
+    {
+     "start": 3586.81,
+     "end": 3589.91,
+     "text": "Lifeは歌もダンスもとてもキレがあって"
+    },
+    {
+     "start": 3589.91,
+     "end": 3594.99,
+     "text": "それでいてキュートでもう心をがっちり\n掴まれましたがっちり掴んじゃいました"
+    },
+    {
+     "start": 3596.67,
+     "end": 3599.45,
+     "text": "ありがとうございますスピード感すごい\nすごかったな今のスピード感はい"
+    },
+    {
+     "start": 3599.45,
+     "end": 3603.25,
+     "text": "もう一通読ませていただきますちみさんから\nいただきました"
+    },
+    {
+     "start": 3603.25,
+     "end": 3606.87,
+     "text": "ありがとうございますありがとうございますWhat's"
+    },
+    {
+     "start": 3606.87,
+     "end": 3611.24,
+     "text": "My Life発売記念フリーイベントに\n参加させていただきました"
+    },
+    {
+     "start": 3611.28,
+     "end": 3615.3,
+     "text": "初披露されたカップリングの\nヒミツミチはワクワクするような歌詞と"
+    },
+    {
+     "start": 3615.3,
+     "end": 3619.18,
+     "text": "少しノスタルジックな曲調で早速好きになりました"
+    },
+    {
+     "start": 3619.18,
+     "end": 3625.44,
+     "text": "みんなで左右に手を振るところが楽しくて\nお気に入りポイントですということです"
+    },
+    {
+     "start": 3628.26,
+     "end": 3630.5,
+     "text": "ありがとうございますはい、\nもう1つ読ませていただきます。"
+    },
+    {
+     "start": 3630.54,
+     "end": 3634.12,
+     "text": "お名前、ゆいまろさんからいただきました。\nありがとうございます。"
+    },
+    {
+     "start": 3635.6,
+     "end": 3641.04,
+     "text": "What's My Life発売記念フリーイベントお渡し会にも\n参加しました。"
+    },
+    {
+     "start": 3641.08,
+     "end": 3644.84,
+     "text": "皆さんを目の前にしたときに\nWhat's My Lifeを歌っている"
+    },
+    {
+     "start": 3644.84,
+     "end": 3648.44,
+     "text": "イキヅライブのみんなが目の前にいると嬉しくなって、"
+    },
+    {
+     "start": 3648.48,
+     "end": 3652.38,
+     "text": "頭が真っ白になっちゃいましたけど、\nなんとか頑張ってくださいと"
+    },
+    {
+     "start": 3652.38,
+     "end": 3655.74,
+     "text": "伝えられて嬉しかったですという\nことです。ありがとうございます。"
+    },
+    {
+     "start": 3657.95,
+     "end": 3663.39,
+     "text": "そういう言葉で私たちもとても\n嬉しい気持ちになったよね。"
+    },
+    {
+     "start": 3664.24,
+     "end": 3669.64,
+     "text": "直接声に乗せて届けていただけたのが嬉しくて。"
+    },
+    {
+     "start": 3670.92,
+     "end": 3672.12,
+     "text": "ありがとうございました。"
+    },
+    {
+     "start": 3675.6,
+     "end": 3676.8,
+     "text": "ということで、"
+    },
+    {
+     "start": 3678.7,
+     "end": 3681.64,
+     "text": "こちらのリリースイベントでは、\nファーストシングルWhat's"
+    },
+    {
+     "start": 3681.64,
+     "end": 3684.42,
+     "text": "My Lifeと初披露となるカップリング曲、"
+    },
+    {
+     "start": 3684.46,
+     "end": 3687.6,
+     "text": "ヒミツミチを披露させていただきました"
+    },
+    {
+     "start": 3687.96,
+     "end": 3690.9,
+     "text": "リリースイベントのパフォーマンスどうだった?"
+    },
+    {
+     "start": 3692.26,
+     "end": 3697.3,
+     "text": "パーソナル"
+    },
+    {
+     "start": 3697.6,
+     "end": 3701.18,
+     "text": "をさせていただいたのでそれでもね、こう、"
+    },
+    {
+     "start": 3701.22,
+     "end": 3706.36,
+     "text": "かたくなにやらないってさ聞こえたねじゃあ隠そうって"
+    },
+    {
+     "start": 3706.36,
+     "end": 3710.02,
+     "text": "決めてたから秘密だったって"
+    },
+    {
+     "start": 3711.4,
+     "end": 3714.13,
+     "text": "ことはぶつけだったんだよね"
+    },
+    {
+     "start": 3716.93,
+     "end": 3722.73,
+     "text": "当日みなさんも初めてだし、私たちも初めてでね。"
+    },
+    {
+     "start": 3722.77,
+     "end": 3726.71,
+     "text": "その一体感、もう今でもせめに思い出せます。"
+    },
+    {
+     "start": 3727.57,
+     "end": 3729.71,
+     "text": "一体感すごかった。"
+    },
+    {
+     "start": 3737.85,
+     "end": 3742.65,
+     "text": "リスアニさんとはまた違って、会場がすごく明るかった。"
+    },
+    {
+     "start": 3744.57,
+     "end": 3748.41,
+     "text": "お客さんとの距離も近かったっていうのもあって"
+    },
+    {
+     "start": 3748.41,
+     "end": 3751.27,
+     "text": "表情がすごいはっきりと見えてて"
+    },
+    {
+     "start": 3751.27,
+     "end": 3755.01,
+     "text": "私すごく嬉しかったことがあって"
+    },
+    {
+     "start": 3755.01,
+     "end": 3760.67,
+     "text": "目あったお客さんにすごい"
+    },
+    {
+     "start": 3769.45,
+     "end": 3771.77,
+     "text": "緊張してたときに最後に"
+    },
+    {
+     "start": 3773.69,
+     "end": 3779.49,
+     "text": "安心してすごく楽しくパフォーマンスさせていただけたのが\n本当に嬉しかったです。"
+    },
+    {
+     "start": 3779.53,
+     "end": 3784.39,
+     "text": "もうでも、ね、目合っても\n合わなくてもね、みんなとすごい、"
+    },
+    {
+     "start": 3784.43,
+     "end": 3788.53,
+     "text": "なんかこう、ごめんなさいね。見えるように。"
+    },
+    {
+     "start": 3789.04,
+     "end": 3790.24,
+     "text": "ありがとうございます。"
+    },
+    {
+     "start": 3794.02,
+     "end": 3795.22,
+     "text": "ありがとうございます。"
+    },
+    {
+     "start": 3795.74,
+     "end": 3799.56,
+     "text": "まだ聞きたいね。いいですか?一緒に。"
+    },
+    {
+     "start": 3808.52,
+     "end": 3813.3,
+     "text": "マイライフの時は私たちからみんな\nへみたいな感じだったんですけど"
+    },
+    {
+     "start": 3813.34,
+     "end": 3818.18,
+     "text": "秘密道は私からあなたへみたいななのでより"
+    },
+    {
+     "start": 3818.18,
+     "end": 3821.82,
+     "text": "あなたに寄り添うような曲になったかなと思いますので"
+    },
+    {
+     "start": 3821.82,
+     "end": 3826.36,
+     "text": "皆さんに寄り添えて　たら嬉しいなーって思いますなぞっ"
+    },
+    {
+     "start": 3826.4,
+     "end": 3830.94,
+     "text": "私ちょっと好きなポイントがこの皆さんにねこうやって"
+    },
+    {
+     "start": 3830.94,
+     "end": 3834.7,
+     "text": "前に出す旅のところがあるんですけどここね皆さんに"
+    },
+    {
+     "start": 3834.7,
+     "end": 3837.63,
+     "text": "やると何もスポット　ああああああ"
+    },
+    {
+     "start": 3845.91,
+     "end": 3850.21,
+     "text": "嬉しかったねいろんな人たちにやりましたねたくさんの"
+    },
+    {
+     "start": 3850.21,
+     "end": 3853.55,
+     "text": "方々に来ていただいたこともすごく嬉しかったんですけど"
+    },
+    {
+     "start": 3853.55,
+     "end": 3858.29,
+     "text": "コールをもしてくださっている方もいらっしゃって"
+    },
+    {
+     "start": 3858.29,
+     "end": 3860.35,
+     "text": "それが本当にすごく嬉しかったです"
+    },
+    {
+     "start": 3860.35,
+     "end": 3865.37,
+     "text": "私たちのこの始まりを応援してくださった\n方々がいらっしゃったということ"
+    },
+    {
+     "start": 3865.37,
+     "end": 3868.71,
+     "text": "私たちもこれからも心に留めて"
+    },
+    {
+     "start": 3890.32,
+     "end": 3895.22,
+     "text": "リリースイベントに参加してくださった皆さん"
+    },
+    {
+     "start": 3901.94,
+     "end": 3906.1,
+     "text": "ありがとうございました!はい\nそして続いてのイキヅライブの近況ですが"
+    },
+    {
+     "start": 3906.1,
+     "end": 3910.14,
+     "text": "各メンバーのソロ楽曲が続々と公開されています"
+    },
+    {
+     "start": 3910.14,
+     "end": 3913.24,
+     "text": "現在公開されているのははい"
+    },
+    {
+     "start": 3913.28,
+     "end": 3917.91,
+     "text": "高橋ポルカ　浅草Guilty Girlの歌はい"
+    },
+    {
+     "start": 3917.95,
+     "end": 3921.12,
+     "text": "麻布麻衣 Public Style はい"
+    },
+    {
+     "start": 3921.16,
+     "end": 3923.97,
+     "text": "五桐玲　いつか碧"
+    },
+    {
+     "start": 3924.01,
+     "end": 3927.03,
+     "text": "はい　駒形花火 HIBANA"
+    },
+    {
+     "start": 3927.85,
+     "end": 3930.75,
+     "text": "春宮ゆくり Pray for love"
+    },
+    {
+     "start": 3956.96,
+     "end": 3960.86,
+     "text": "そんな推しポイントも前回の生放送のアーカイブで"
+    },
+    {
+     "start": 3960.86,
+     "end": 3964.0,
+     "text": "語らせてもらっているのでそちらも\nぜひチェックしてみてください"
+    },
+    {
+     "start": 3964.0,
+     "end": 3969.9,
+     "text": "今回は前回の生放送以降に公開されたソロ曲の"
+    },
+    {
+     "start": 3969.9,
+     "end": 3975.92,
+     "text": "紹介をそれぞれしていきたいと思いますまずはこの曲ア"
+    },
+    {
+     "start": 3975.96,
+     "end": 3979.22,
+     "text": "麻布麻衣 Public Style ですいただ"
+    },
+    {
+     "start": 3985.09,
+     "end": 3987.57,
+     "text": "いておりますので読んでいきたいと思います"
+    },
+    {
+     "start": 3987.57,
+     "end": 3991.75,
+     "text": "お名前すうどんさんから\nいただきましたありがとうございます"
+    },
+    {
+     "start": 3993.72,
+     "end": 3997.76,
+     "text": "麻布麻衣ちゃんの\nソロ曲Public Styleはかっこいい曲調の"
+    },
+    {
+     "start": 3997.76,
+     "end": 4002.2,
+     "text": "中にキーボードを打つ音が入っていたり\nプログラム用語が入っていたりと"
+    },
+    {
+     "start": 4002.2,
+     "end": 4006.46,
+     "text": "まいちゃんらしさが全開で\n大好きですパブリックスタイルでの"
+    },
+    {
+     "start": 4006.46,
+     "end": 4010.06,
+     "text": "自分と一人の時の自分らしさについても前向きに"
+    },
+    {
+     "start": 4010.06,
+     "end": 4013.96,
+     "text": "考えさせられる歌詞ですねという\nことですありがとうございます"
+    },
+    {
+     "start": 4018.26,
+     "end": 4023.44,
+     "text": "推しポイントというか好きなポイントは\nやっぱり全体的にマイマイとか"
+    },
+    {
+     "start": 4023.44,
+     "end": 4027.9,
+     "text": "麻衣ちゃんとしてじゃなく麻布麻衣としての楽曲だなと"
+    },
+    {
+     "start": 4027.9,
+     "end": 4031.84,
+     "text": "アザブマイが全面的に出ている楽曲だなと思っていて"
+    },
+    {
+     "start": 4031.84,
+     "end": 4035.92,
+     "text": "一番最初に上がった自己紹介の動画とかで使われてた"
+    },
+    {
+     "start": 4035.92,
+     "end": 4039.96,
+     "text": "単語だったり言葉がいっぱい歌詞に\n散らばっていたりとかもするので"
+    },
+    {
+     "start": 4039.96,
+     "end": 4043.7,
+     "text": "そこがアザブマイらしさが出ているかなと思うんですけど"
+    },
+    {
+     "start": 4043.7,
+     "end": 4046.68,
+     "text": "そんな中でもねマイちゃん"
+    },
+    {
+     "start": 4046.72,
+     "end": 4050.86,
+     "text": "マイマイモードが出ているのが猫かぶり使えちゃう"
+    },
+    {
+     "start": 4050.86,
+     "end": 4054.94,
+     "text": "そこはねやっぱり猫かぶりって"
+    },
+    {
+     "start": 4054.94,
+     "end": 4058.3,
+     "text": "言ってるから猫かぶって歌いたいと思って"
+    },
+    {
+     "start": 4058.3,
+     "end": 4061.26,
+     "text": "レコーディングさせていただきましてそれが使われました"
+    },
+    {
+     "start": 4061.26,
+     "end": 4064.46,
+     "text": "そこが推しポイントです"
+    },
+    {
+     "start": 4064.46,
+     "end": 4068.1,
+     "text": "私マイマイね私ちょっと"
+    },
+    {
+     "start": 4068.1,
+     "end": 4073.34,
+     "text": "なんかもうすごいハマってる\nワードがあってプラチナドンキプ"
+    },
+    {
+     "start": 4073.38,
+     "end": 4076.04,
+     "text": "ラ"
+    },
+    {
+     "start": 4077.69,
+     "end": 4078.93,
+     "text": "チナドンキ"
+    },
+    {
+     "start": 4094.6,
+     "end": 4098.7,
+     "text": "マイマイの豊富なボキャブラリーを"
+    },
+    {
+     "start": 4098.7,
+     "end": 4102.74,
+     "text": "のぞき見てるような感じがあって、麻布麻衣だもんね。"
+    },
+    {
+     "start": 4103.36,
+     "end": 4109.02,
+     "text": "賢い子なんで、そういうのも\n楽曲からにじみ出てるので大好きです。"
+    },
+    {
+     "start": 4121.64,
+     "end": 4125.48,
+     "text": "マイマイがさ基本的にさけん難しい"
+    },
+    {
+     "start": 4125.48,
+     "end": 4129.36,
+     "text": "横文字ばっか使うじゃん初めて"
+    },
+    {
+     "start": 4129.36,
+     "end": 4133.6,
+     "text": "私リアタイしてたんだけどマジ何言ってんの?"
+    },
+    {
+     "start": 4139.81,
+     "end": 4142.19,
+     "text": "その他何を言ってんだったらになってたんだけど"
+    },
+    {
+     "start": 4142.19,
+     "end": 4144.65,
+     "text": "それこそねプラスネプラズのドンキって"
+    },
+    {
+     "start": 4144.69,
+     "end": 4147.87,
+     "text": "急に出てきてそれも知らなかったんですけど"
+    },
+    {
+     "start": 4147.91,
+     "end": 4153.47,
+     "text": "だからなんかちょっと高級なドンキホーテの\nことやなーとか思ったら　本当に"
+    },
+    {
+     "start": 4153.67,
+     "end": 4160.55,
+     "text": "そうだよどうぞ\n後ろがであたりだったんだけどねそういうのを知って"
+    },
+    {
+     "start": 4160.55,
+     "end": 4164.21,
+     "text": "なんかポストラとかストとか見て\n見てと思て思ううけどマイマイって"
+    },
+    {
+     "start": 4164.21,
+     "end": 4170.19,
+     "text": "マジでおもろい女じゃんおもろい女だからなんかそのド"
+    },
+    {
+     "start": 4170.23,
+     "end": 4174.43,
+     "text": "ーナツソーラスとかさいろいろ難しい言葉がある中での"
+    },
+    {
+     "start": 4174.43,
+     "end": 4178.45,
+     "text": "このプラチナドンキになんかマイマイが詰まってるなって"
+    },
+    {
+     "start": 4178.45,
+     "end": 4183.11,
+     "text": "同じだけどそういうのが私のほんと推しポイントかな"
+    },
+    {
+     "start": 4183.11,
+     "end": 4188.49,
+     "text": "二人ともありがとうありがとうございますじゃあそれでは"
+    },
+    {
+     "start": 4190.32,
+     "end": 4193.36,
+     "text": "続いては五桐玲　いつか碧"
+    },
+    {
+     "start": 4210.28,
+     "end": 4214.62,
+     "text": "おう五桐玲ちゃんのソロ曲いつか碧は玲ちゃんがXで"
+    },
+    {
+     "start": 4214.62,
+     "end": 4219.42,
+     "text": "シンプルで疾走感のある曲も\n好きと言っていた通りシンプルに"
+    },
+    {
+     "start": 4219.42,
+     "end": 4224.41,
+     "text": "そしてストレートに自分の\n気持ちを歌った曲ですねさざ波の"
+    },
+    {
+     "start": 4224.41,
+     "end": 4229.97,
+     "text": "音や海を感じられる歌詞に故郷沼津の澄みきった海と空"
+    },
+    {
+     "start": 4230.01,
+     "end": 4233.35,
+     "text": "玲ちゃんの純粋さを感じました。ありがとうございます。"
+    },
+    {
+     "start": 4233.55,
+     "end": 4234.75,
+     "text": "ありがとうございます。"
+    },
+    {
+     "start": 4235.21,
+     "end": 4238.97,
+     "text": "本当に私もこのなおさんが\n言ってくださったみたいに海とか"
+    },
+    {
+     "start": 4238.97,
+     "end": 4243.63,
+     "text": "夏をすごく感じられる曲だなって思ったのと歌詞に"
+    },
+    {
+     "start": 4243.63,
+     "end": 4248.17,
+     "text": "まだ見えてない玲ちゃんの過去だったり気持ちだったりが"
+    },
+    {
+     "start": 4248.17,
+     "end": 4252.25,
+     "text": "載っているのかなと勝手に考察して楽しんでました。"
+    },
+    {
+     "start": 4252.29,
+     "end": 4255.11,
+     "text": "なのでぜひ歌詞にも注目してもう"
+    },
+    {
+     "start": 4255.11,
+     "end": 4258.11,
+     "text": "一度聴いていただけると嬉しいです。お願いします。"
+    },
+    {
+     "start": 4260.19,
+     "end": 4261.39,
+     "text": "ありがとうございます"
+    },
+    {
+     "start": 4262.46,
+     "end": 4265.74,
+     "text": "聞いていただけると嬉しいのでぜひこの生放送終わったら"
+    },
+    {
+     "start": 4265.74,
+     "end": 4269.97,
+     "text": "もう一度聞きに行ってくださいお願いしますじゃあ"
+    },
+    {
+     "start": 4270.01,
+     "end": 4277.15,
+     "text": "それでは続いてははい駒形花火　火花"
+    },
+    {
+     "start": 4278.15,
+     "end": 4280.63,
+     "text": "こちら"
+    },
+    {
+     "start": 4281.7,
+     "end": 4285.2,
+     "text": "もありがたいことに感想の\nメールをいただいておりますので"
+    },
+    {
+     "start": 4285.2,
+     "end": 4289.02,
+     "text": "読ませていただけますお名前りかさんがいただきました"
+    },
+    {
+     "start": 4289.02,
+     "end": 4292.64,
+     "text": "ありがとうございますありがとうございますはい"
+    },
+    {
+     "start": 4293.43,
+     "end": 4298.79,
+     "text": "お着物アイドル駒形花火ちゃんの\nソロ曲はきっと大和撫子な和風の曲が"
+    },
+    {
+     "start": 4298.79,
+     "end": 4304.99,
+     "text": "来るぞと思っていたところに\n公開されたのがかっこいいロックの火花か"
+    },
+    {
+     "start": 4305.03,
+     "end": 4309.48,
+     "text": "っこいい　かっこいいしかも歌詞には束ね熨斗とか"
+    },
+    {
+     "start": 4309.48,
+     "end": 4315.3,
+     "text": "お着物の柄なども散りばめられていて\nお着物への愛も感じますねいただきました"
+    },
+    {
+     "start": 4315.3,
+     "end": 4319.16,
+     "text": "ありがとうございますこの"
+    },
+    {
+     "start": 4319.21,
+     "end": 4324.55,
+     "text": "曲は私も初めて聴いた時に"
+    },
+    {
+     "start": 4341.3,
+     "end": 4351.24,
+     "text": "花火と書いて希望と読んだり　夜空と\n書いて未来と読んだり"
+    },
+    {
+     "start": 4351.8,
+     "end": 4353.78,
+     "text": "すごいとてもオシャレな"
+    },
+    {
+     "start": 4356.32,
+     "end": 4359.96,
+     "text": "歌詞なんです本当にたくさん"
+    },
+    {
+     "start": 4359.96,
+     "end": 4363.64,
+     "text": "魅力が詰まったこちらの曲花火ちゃんの新しい一面も"
+    },
+    {
+     "start": 4363.64,
+     "end": 4368.1,
+     "text": "感じられますしたくさん聴いていただけると嬉しいです"
+    },
+    {
+     "start": 4368.1,
+     "end": 4374.06,
+     "text": "ありがとうございます続いては"
+    },
+    {
+     "start": 4374.06,
+     "end": 4377.82,
+     "text": "春宮ゆくり Pray for love"
+    },
+    {
+     "start": 4381.85,
+     "end": 4387.67,
+     "text": "かっこいいこちらもありがたいことに\n感想のお便りをいただいておりますので"
+    },
+    {
+     "start": 4387.67,
+     "end": 4391.31,
+     "text": "読ませていただきますわらみんさんからいただきました"
+    },
+    {
+     "start": 4391.31,
+     "end": 4393.85,
+     "text": "ありがとうございますありがとうございます"
+    },
+    {
+     "start": 4394.97,
+     "end": 4399.47,
+     "text": "春宮ゆくりちゃんのソロ曲Pray for loveは\nミステリアスな雰囲気と"
+    },
+    {
+     "start": 4399.47,
+     "end": 4404.35,
+     "text": "激しさを感じられるミュージカル風の\n曲調にのびやかだけど"
+    },
+    {
+     "start": 4404.35,
+     "end": 4407.73,
+     "text": "熱い思いを感じられるゆくりちゃんの歌声が乗っていて"
+    },
+    {
+     "start": 4407.73,
+     "end": 4412.33,
+     "text": "息をするのも忘れるくらい聴き\n入っていましたありがとうございます"
+    },
+    {
+     "start": 4416.02,
+     "end": 4420.24,
+     "text": "私もこの曲を聴いたときにすごくゴシックロック"
+    },
+    {
+     "start": 4420.24,
+     "end": 4424.86,
+     "text": "調っていうんですかねミュージカルや\nオペラみたいな雰囲気をまといながらも"
+    },
+    {
+     "start": 4424.86,
+     "end": 4429.42,
+     "text": "闇をちょっと感じさせながらも\nどこか包み込んでくれるような"
+    },
+    {
+     "start": 4429.42,
+     "end": 4433.7,
+     "text": "優しい言葉にはあまり言い表せないんですけど"
+    },
+    {
+     "start": 4433.7,
+     "end": 4437.18,
+     "text": "いろんな魅力が詰まっていた曲調だなって"
+    },
+    {
+     "start": 4437.18,
+     "end": 4440.8,
+     "text": "思ってまして歌詞もそれこそ普段の"
+    },
+    {
+     "start": 4440.84,
+     "end": 4446.04,
+     "text": "ゆくりちゃんのツイートからだと\nあまり想像できない歌詞がたくさん"
+    },
+    {
+     "start": 4446.04,
+     "end": 4452.06,
+     "text": "散りばめられていて新しい"
+    },
+    {
+     "start": 4452.06,
+     "end": 4456.5,
+     "text": "ゆくりちゃんを知れたのかなと思って\nちょっと嬉しくなっちゃいました"
+    },
+    {
+     "start": 4461.1,
+     "end": 4465.7,
+     "text": "これまでに公開されたソロ曲の\n推しポイントをお話しさせていただきましたが"
+    },
+    {
+     "start": 4465.7,
+     "end": 4470.62,
+     "text": "まだソロ曲が公開されていないメンバーは?"
+    },
+    {
+     "start": 4518.55,
+     "end": 4522.59,
+     "text": "なんにもないならみんなで\n作ろうという今回の番組タイトルの"
+    },
+    {
+     "start": 4522.59,
+     "end": 4528.85,
+     "text": "通りイキヅライブは決まっていない\nことだらけです決まっていないならこれから"
+    },
+    {
+     "start": 4528.85,
+     "end": 4533.81,
+     "text": "作っていこうということでたくさんの\nユーザー参加企画を実施中です"
+    },
+    {
+     "start": 4533.85,
+     "end": 4537.81,
+     "text": "はい、ということで昨日7月23日にイキヅライブの"
+    },
+    {
+     "start": 4537.81,
+     "end": 4542.53,
+     "text": "制服アイディア募集のユーザー参加企\n画動画が公開されました。"
+    },
+    {
+     "start": 4543.11,
+     "end": 4545.87,
+     "text": "みんなもちろん見たよね?見ました。"
+    },
+    {
+     "start": 4549.67,
+     "end": 4553.25,
+     "text": "私の制服じゃなくてイキヅライブと\nしての制服っていうのがもう"
+    },
+    {
+     "start": 4553.25,
+     "end": 4557.13,
+     "text": "すっごいイキヅライブっぽいなーって\n思いながら動画見ました"
+    },
+    {
+     "start": 4557.13,
+     "end": 4559.81,
+     "text": "私たちももうユニフォームって"
+    },
+    {
+     "start": 4561.43,
+     "end": 4563.89,
+     "text": "感じだよねユニフォームみたいだね"
+    },
+    {
+     "start": 4586.74,
+     "end": 4590.46,
+     "text": "すでに動画のコメント欄にアイデアを"
+    },
+    {
+     "start": 4591.33,
+     "end": 4593.79,
+     "text": "いくつかご紹介しましょう!"
+    },
+    {
+     "start": 4598.13,
+     "end": 4601.51,
+     "text": "校章をそれぞれメンバーカラーにする"
+    },
+    {
+     "start": 4609.22,
+     "end": 4612.48,
+     "text": "スクールニットベスト着てほしい"
+    },
+    {
+     "start": 4619.79,
+     "end": 4622.31,
+     "text": "全員同じデザインの制服だけど"
+    },
+    {
+     "start": 4622.35,
+     "end": 4627.27,
+     "text": "サテライトごとに1ポイント違った\n部分を入れてみるのも良さそう"
+    },
+    {
+     "start": 4630.39,
+     "end": 4633.79,
+     "text": "これ面白いわ　チェック柄がいいな"
+    },
+    {
+     "start": 4641.73,
+     "end": 4650.91,
+     "text": "素敵なアイディアを　思いついた方は\nぜひイキヅライブの制服アイディア募集の"
+    },
+    {
+     "start": 4650.91,
+     "end": 4654.89,
+     "text": "動画のコメント欄にアイディアを\n書き込んでくださいよろしくお願いします"
+    },
+    {
+     "start": 4654.89,
+     "end": 4658.09,
+     "text": "そして"
+    },
+    {
+     "start": 4660.22,
+     "end": 4664.78,
+     "text": "今回は私たちも皆さんと一緒にこの企画に"
+    },
+    {
+     "start": 4664.78,
+     "end": 4669.46,
+     "text": "参加しようということでアイディアを考えてきました"
+    },
+    {
+     "start": 4669.75,
+     "end": 4672.19,
+     "text": "一人ずつ発表させていただきたいと思います"
+    },
+    {
+     "start": 4672.19,
+     "end": 4677.64,
+     "text": "それではまずはコトモリさんからコトモリさん"
+    },
+    {
+     "start": 4682.58,
+     "end": 4688.03,
+     "text": "私が考えてきたスケッチブックじゃないわ制服アイデアは"
+    },
+    {
+     "start": 4688.03,
+     "end": 4690.81,
+     "text": "こちらです見えるかな?"
+    },
+    {
+     "start": 4690.85,
+     "end": 4693.67,
+     "text": "願望私の願望が"
+    },
+    {
+     "start": 4698.9,
+     "end": 4703.02,
+     "text": "詰まってますなんかさっきのメールに\nいただいたそのサテライトごとに"
+    },
+    {
+     "start": 4703.02,
+     "end": 4707.02,
+     "text": "ワンポイントお揃いが欲しいって\nいうのは全く一緒なんですけどもやっぱり"
+    },
+    {
+     "start": 4707.02,
+     "end": 4711.98,
+     "text": "お揃いがあったら嬉しいなっていうチーム感があったら"
+    },
+    {
+     "start": 4711.98,
+     "end": 4715.82,
+     "text": "嬉しいなっていうのとジャンパースカートとかボレロとか"
+    },
+    {
+     "start": 4715.82,
+     "end": 4720.42,
+     "text": "ちょっとレトロなみどりちゃんが\n見たいっていう私の願望が集まっております"
+    },
+    {
+     "start": 4720.42,
+     "end": 4722.32,
+     "text": "私の願望です"
+    },
+    {
+     "start": 4722.32,
+     "end": 4728.92,
+     "text": "ありがとうございますはい続いては私は"
+    },
+    {
+     "start": 4729.12,
+     "end": 4733.04,
+     "text": "こちら　あっ　見えるかな? あっ\nお水　ありがとあのね"
+    },
+    {
+     "start": 4733.04,
+     "end": 4736.82,
+     "text": "こっちとこっちにも書いたのいっぱい書いたんだけど"
+    },
+    {
+     "start": 4736.86,
+     "end": 4740.6,
+     "text": "抜粋するけどでもなんかローリーが"
+    },
+    {
+     "start": 4740.6,
+     "end": 4744.96,
+     "text": "ポストで言ってたホワイトベージュホワイトとか"
+    },
+    {
+     "start": 4744.96,
+     "end": 4748.3,
+     "text": "ベージュにちょっと攻めるのは\nありみたいなの書いてたから"
+    },
+    {
+     "start": 4748.3,
+     "end": 4751.74,
+     "text": "それがすごいいいなって思ってで　あと"
+    },
+    {
+     "start": 4751.74,
+     "end": 4755.16,
+     "text": "私花火ちゃんのお着物風制服"
+    },
+    {
+     "start": 4755.62,
+     "end": 4758.14,
+     "text": "だからそう、袴風なさ、"
+    },
+    {
+     "start": 4758.16,
+     "end": 4762.78,
+     "text": "すごいなと思ってで、あとこれね"
+    },
+    {
+     "start": 4776.08,
+     "end": 4777.54,
+     "text": "思ってます"
+    },
+    {
+     "start": 4780.2,
+     "end": 4787.36,
+     "text": "私が考えてきたのはワンピース風制服ですリボンと"
+    },
+    {
+     "start": 4787.36,
+     "end": 4792.3,
+     "text": "ネクタイは選べる感じでメンバーカラー腰あたりに"
+    },
+    {
+     "start": 4792.3,
+     "end": 4796.58,
+     "text": "太めのベルトをつけることでウエストを細くスタイルを"
+    },
+    {
+     "start": 4796.58,
+     "end": 4801.3,
+     "text": "よく見せられるポイントがジャケットは"
+    },
+    {
+     "start": 4802.93,
+     "end": 4806.07,
+     "text": "ショート丈雰囲気が変わるかなーみたいな"
+    },
+    {
+     "start": 4827.25,
+     "end": 4832.25,
+     "text": "私もサテライトごとの\nマーク欲しくてサテライトマークとか"
+    },
+    {
+     "start": 4832.25,
+     "end": 4835.99,
+     "text": "勝手に入れちゃってるんですけど\n希望してますでなんか羽付けたいとか"
+    },
+    {
+     "start": 4835.99,
+     "end": 4841.21,
+     "text": "言ってますね一応これ羽なんですけど\nちょっとなんかナルトみたいになっちゃった"
+    },
+    {
+     "start": 4869.34,
+     "end": 4875.28,
+     "text": "ブルーバードなので青い鳥のマークとかイラスト?"
+    },
+    {
+     "start": 4876.3,
+     "end": 4878.82,
+     "text": "ポケットのところに入ったりとかしたら"
+    },
+    {
+     "start": 4878.82,
+     "end": 4882.96,
+     "text": "可愛いんじゃないかなと個人的に\n思ってるのとあと季節ごとによって"
+    },
+    {
+     "start": 4883.0,
+     "end": 4886.76,
+     "text": "雰囲気変えたりもできるんじゃないかな夏はちょっと"
+    },
+    {
+     "start": 4886.76,
+     "end": 4891.3,
+     "text": "なんかセーラーっぽくて冬はちょっと\nブレザーっぽいみたいな一杯着れて"
+    },
+    {
+     "start": 4891.3,
+     "end": 4895.4,
+     "text": "こっち側で着ればめっちゃ嬉しいからできたら"
+    },
+    {
+     "start": 4895.4,
+     "end": 4899.12,
+     "text": "こう私のアイディアですこれ何鳥?"
+    },
+    {
+     "start": 4899.18,
+     "end": 4903.56,
+     "text": "これは何だろう?これは何に見えますか?"
+    },
+    {
+     "start": 4908.45,
+     "end": 4909.71,
+     "text": "鳥の"
+    },
+    {
+     "start": 4920.45,
+     "end": 4924.15,
+     "text": "イメージえっと、パーカーとか"
+    },
+    {
+     "start": 4927.43,
+     "end": 4932.21,
+     "text": "リボンとかネクタイとかして\n個性出しつつあとスカートとか"
+    },
+    {
+     "start": 4932.21,
+     "end": 4935.89,
+     "text": "ズボンの人がいてもいいなっていうお気持ちで描きまして"
+    },
+    {
+     "start": 4935.89,
+     "end": 4940.03,
+     "text": "イメージなんとなくだけど"
+    },
+    {
+     "start": 4940.03,
+     "end": 4944.29,
+     "text": "鳥とか羽とかブルーバードだからね入ったら"
+    },
+    {
+     "start": 4944.29,
+     "end": 4948.87,
+     "text": "いいなっていう気持ちもありつつあと今10秒くらいで"
+    },
+    {
+     "start": 4960.52,
+     "end": 4963.82,
+     "text": "私はまずテーマを2つに分けたんですけど"
+    },
+    {
+     "start": 4963.82,
+     "end": 4969.9,
+     "text": "まず1つ目がチームということで\n今本野氏もスカートやズボンを選べるって"
+    },
+    {
+     "start": 4969.9,
+     "end": 4974.14,
+     "text": "言ってくれたんですけどそれに加えて長さとかも"
+    },
+    {
+     "start": 4974.23,
+     "end": 4978.89,
+     "text": "キャラメンバーに合わせて変えたら\nいいなって思っていてあとこれは"
+    },
+    {
+     "start": 4978.89,
+     "end": 4983.47,
+     "text": "私の個人的な欲望なんですけどリボンの制服を着てる"
+    },
+    {
+     "start": 4983.47,
+     "end": 4988.09,
+     "text": "女の子すごい可愛いな憧れもありますしなので"
+    },
+    {
+     "start": 4988.09,
+     "end": 4991.83,
+     "text": "リボンつけてる制服だったりそれに"
+    },
+    {
+     "start": 4991.83,
+     "end": 4995.57,
+     "text": "メンバーカラーあったりとか花火ちゃんだったら"
+    },
+    {
+     "start": 4995.57,
+     "end": 5000.81,
+     "text": "ちょっと袖をこういう風にこんな"
+    },
+    {
+     "start": 5010.97,
+     "end": 5014.05,
+     "text": "感じででございます　はいはい"
+    },
+    {
+     "start": 5014.96,
+     "end": 5019.9,
+     "text": "私はん一言で言うとサブカル系ですみんなの"
+    },
+    {
+     "start": 5019.9,
+     "end": 5024.3,
+     "text": "ダボっとした姿も見てみたいなって\n思ったのとサブカル系なので"
+    },
+    {
+     "start": 5024.3,
+     "end": 5028.54,
+     "text": "ビッグシルエットっていう共通点はありつつそれぞれの"
+    },
+    {
+     "start": 5028.54,
+     "end": 5032.24,
+     "text": "個性が出せるデザインができるんじゃないかなと思って"
+    },
+    {
+     "start": 5032.24,
+     "end": 5036.26,
+     "text": "提案させていただきましたいいね　ネットって"
+    },
+    {
+     "start": 5036.26,
+     "end": 5039.22,
+     "text": "感じだねシオンが考えてた"
+    },
+    {
+     "start": 5039.22,
+     "end": 5044.46,
+     "text": "シオンがよく考えて応募してねって\n言ってたのでよく考えて"
+    },
+    {
+     "start": 5058.38,
+     "end": 5061.3,
+     "text": "ブルーバード　モチーフの"
+    },
+    {
+     "start": 5071.77,
+     "end": 5075.93,
+     "text": "袖ネット高校だからこそ　規則にとらわれない\nカスタムということで"
+    },
+    {
+     "start": 5075.93,
+     "end": 5079.89,
+     "text": "ポルカちゃんなんか\n動きやすい　こういうキュロットタイプ"
+    },
+    {
+     "start": 5079.93,
+     "end": 5085.17,
+     "text": "似合いそうだなっていうそして王道のミニスカートもね"
+    },
+    {
+     "start": 5085.17,
+     "end": 5088.39,
+     "text": "やっぱり見たいなっていう気持ちがあります"
+    },
+    {
+     "start": 5088.39,
+     "end": 5092.95,
+     "text": "そしてのりこちゃんはロングスカートが\n似合うんじゃないかなと思っております"
+    },
+    {
+     "start": 5093.69,
+     "end": 5096.77,
+     "text": "そして"
+    },
+    {
+     "start": 5105.27,
+     "end": 5107.85,
+     "text": "どうぞはい"
+    },
+    {
+     "start": 5109.12,
+     "end": 5111.18,
+     "text": "ずばり個性と統一感です"
+    },
+    {
+     "start": 5111.18,
+     "end": 5115.12,
+     "text": "私が推したいのは個性はミラクルだったら"
+    },
+    {
+     "start": 5115.12,
+     "end": 5120.74,
+     "text": "例えばスイーツのピンバッジを\nつけてみちゃうとか猫耳生やしたい"
+    },
+    {
+     "start": 5120.74,
+     "end": 5125.24,
+     "text": "子とかもたらんね統一感の部分は"
+    },
+    {
+     "start": 5125.24,
+     "end": 5130.24,
+     "text": "基本の形は一緒がいいなと思っててあと校章欲"
+    },
+    {
+     "start": 5130.28,
+     "end": 5133.2,
+     "text": "しいなと思ってます私も"
+    },
+    {
+     "start": 5140.02,
+     "end": 5142.42,
+     "text": "絵描いたのもめきのある奇跡を描いてミラクルさんです。"
+    },
+    {
+     "start": 5142.46,
+     "end": 5144.84,
+     "text": "こんな感じです。お出します。"
+    },
+    {
+     "start": 5150.8,
+     "end": 5153.36,
+     "text": "発表させていただきました私たちのアイディアも"
+    },
+    {
+     "start": 5153.36,
+     "end": 5158.08,
+     "text": "皆さんのアイディアと同じく一つの\n意見として提出したいと思います"
+    },
+    {
+     "start": 5158.08,
+     "end": 5164.64,
+     "text": "採用されるかは知らんらんです改めてになりますが"
+    },
+    {
+     "start": 5164.64,
+     "end": 5167.84,
+     "text": "アイディアの募集はイキヅライブの制服アイディア募"
+    },
+    {
+     "start": 5167.84,
+     "end": 5170.92,
+     "text": "集動画のコメント欄のみでの受付となります"
+    },
+    {
+     "start": 5170.92,
+     "end": 5176.88,
+     "text": "締め切りは7月31日の23時59分までです"
+    },
+    {
+     "start": 5176.92,
+     "end": 5182.08,
+     "text": "この生放送のコメント欄やXでのポストは\n対象外となりますのでご注意ください"
+    },
+    {
+     "start": 5182.08,
+     "end": 5186.0,
+     "text": "引き続き皆さんのアイディアを\nお待ちしておりますよろしく"
+    },
+    {
+     "start": 5186.0,
+     "end": 5189.9,
+     "text": "お願いしますよろしくお願いします以上、"
+    },
+    {
+     "start": 5190.66,
+     "end": 5194.76,
+     "text": "イキヅライブの制服アイディア検討会でしたはい、"
+    },
+    {
+     "start": 5194.8,
+     "end": 5197.98,
+     "text": "ありがとうございますありがとうございますでは"
+    },
+    {
+     "start": 5197.98,
+     "end": 5203.93,
+     "text": "続いてはこちらのコーナーですせーのイキヅライブ"
+    },
+    {
+     "start": 5206.3,
+     "end": 5209.32,
+     "text": "イキヅライブに関する最新情報が届いていますので"
+    },
+    {
+     "start": 5209.32,
+     "end": 5213.06,
+     "text": "皆さんと一緒に確認していきましょうはい"
+    },
+    {
+     "start": 5213.32,
+     "end": 5218.28,
+     "text": "まずはイベント出演情報です先日お知らせされました"
+    },
+    {
+     "start": 5218.28,
+     "end": 5225.0,
+     "text": "8月14日にエキスポ2025大阪関西万博で開催される"
+    },
+    {
+     "start": 5225.0,
+     "end": 5231.74,
+     "text": "ユーネクストミュージックフェスラブライブシリ\nーズエキスポ2025ステージイキヅライブが"
+    },
+    {
+     "start": 5231.74,
+     "end": 5233.76,
+     "text": "オープニングアクトとして"
+    },
+    {
+     "start": 5261.82,
+     "end": 5267.3,
+     "text": "オープニングアクトとしてライブを\n盛り上げられるようイキヅライブ頑張ります!"
+    },
+    {
+     "start": 5267.74,
+     "end": 5270.33,
+     "text": "頑張ります。イキヅライブに関する詳細は、"
+    },
+    {
+     "start": 5270.37,
+     "end": 5274.35,
+     "text": "イキヅライブ公式サイトで是非ご確認ください。"
+    },
+    {
+     "start": 5274.92,
+     "end": 5276.4,
+     "text": "よろしくお願いします。"
+    },
+    {
+     "start": 5276.76,
+     "end": 5280.1,
+     "text": "続きましてリリース情報です。"
+    },
+    {
+     "start": 5280.14,
+     "end": 5282.48,
+     "text": "イキヅライブファーストシングルWhat's My"
+    },
+    {
+     "start": 5282.48,
+     "end": 5286.9,
+     "text": "Lifeを6日後の7月30日に\nリリースさせていただきます。"
+    },
+    {
+     "start": 5286.94,
+     "end": 5291.9,
+     "text": "こちらのCDには、\n表題曲What's My Lifeとカップリング曲ヒミツミチ、"
+    },
+    {
+     "start": 5291.94,
+     "end": 5295.3,
+     "text": "そして各曲のオフボーカルが収録されています。"
+    },
+    {
+     "start": 5295.51,
+     "end": 5301.09,
+     "text": "はいこちらは初回生産限定版と\n通常版の2形態がありさらに"
+    },
+    {
+     "start": 5301.09,
+     "end": 5305.91,
+     "text": "初回生産限定版と通常版いずれも初回生産特典として"
+    },
+    {
+     "start": 5305.91,
+     "end": 5311.94,
+     "text": "イキヅライブメンバーカード全10種より\nランダムで1枚が封入されています"
+    },
+    {
+     "start": 5311.98,
+     "end": 5319.09,
+     "text": "そして今回はなんと\nWhat's My LifeのCDサンプル"
+    },
+    {
+     "start": 5319.67,
+     "end": 5320.87,
+     "text": "ありがとうございます"
+    },
+    {
+     "start": 5322.52,
+     "end": 5326.8,
+     "text": "これねまだ私たちも中身ね見てないから"
+    },
+    {
+     "start": 5326.8,
+     "end": 5329.56,
+     "text": "ちょっと一緒に開封していこうかなって"
+    },
+    {
+     "start": 5406.51,
+     "end": 5408.45,
+     "text": "ゆくりちゃん　出ました"
+    },
+    {
+     "start": 5441.29,
+     "end": 5446.45,
+     "text": "初回生産限定版には\nジャケット　イラスト　アクリルスタンド"
+    },
+    {
+     "start": 5451.3,
+     "end": 5460.7,
+     "text": "おける　サイズかなって可愛らしいですCD"
+    },
+    {
+     "start": 5463.02,
+     "end": 5471.58,
+     "text": "リ　リースに先駆けて\n現在各種音楽配信サイトで表題曲のWhat's"
+    },
+    {
+     "start": 5471.58,
+     "end": 5476.18,
+     "text": "My Lifeが\n先行配信中ですチェックしてくださいお願いします"
+    },
+    {
+     "start": 5479.48,
+     "end": 5482.8,
+     "text": "8月15日金曜日には大阪でWhat's"
+    },
+    {
+     "start": 5482.8,
+     "end": 5486.2,
+     "text": "My Lifeのリリースイベントを\n開催させていただきます"
+    },
+    {
+     "start": 5488.93,
+     "end": 5494.14,
+     "text": "場所は\nアベノキューズモール3階スカイコートですイベントは"
+    },
+    {
+     "start": 5494.14,
+     "end": 5496.39,
+     "text": "フリーライブ&特典お渡し会を"
+    },
+    {
+     "start": 5496.39,
+     "end": 5501.03,
+     "text": "予定しておりますぜひチェックしてみてくださいよろしく\nお願いします"
+    },
+    {
+     "start": 5502.73,
+     "end": 5505.82,
+     "text": "そしてファーストソロシングルの"
+    },
+    {
+     "start": 5506.25,
+     "end": 5510.09,
+     "text": "情報です8月27日の高橋ポルカ・麻布麻衣から"
+    },
+    {
+     "start": 5510.09,
+     "end": 5514.11,
+     "text": "10月29日の山田真緑・佐々木翔音まで順番に"
+    },
+    {
+     "start": 5514.11,
+     "end": 5517.97,
+     "text": "それぞれのファーストソロシングルを\nリリースさせていただきます"
+    },
+    {
+     "start": 5517.97,
+     "end": 5522.05,
+     "text": "ありがとうございます今回は高橋ポルカちゃんの"
+    },
+    {
+     "start": 5522.05,
+     "end": 5525.83,
+     "text": "浅草ギルティガールの歌麻布麻衣ちゃんの"
+    },
+    {
+     "start": 5525.83,
+     "end": 5529.57,
+     "text": "パブリックスタイル五桐玲ちゃんのいつか碧　駒形"
+    },
+    {
+     "start": 5529.57,
+     "end": 5535.85,
+     "text": "はなび　ちゃん　の　ひばな　の　ジャケット　アクリル　スタンド　の\nサンプル　を　ご　用意　し　て　いただき　まし　た"
+    },
+    {
+     "start": 5553.0,
+     "end": 5566.94,
+     "text": "ジャケット　かわいいフリ　ース　イベント　です　が\n夏　から　秋　に　かけ　て"
+    },
+    {
+     "start": 5566.98,
+     "end": 5570.74,
+     "text": "全国 10 カ所　の　フリー　スペース　に\nて私たち　イキヅライブ"
+    },
+    {
+     "start": 5570.74,
+     "end": 5575.0,
+     "text": "の　メンバー　が\n一人　ずつ　フリー　ライブ & 特典　を"
+    },
+    {
+     "start": 5575.84,
+     "end": 5578.04,
+     "text": "開催させていただきました"
+    },
+    {
+     "start": 5581.69,
+     "end": 5585.91,
+     "text": "開催場所や日程ですが現在予定されているのは岡山"
+    },
+    {
+     "start": 5585.95,
+     "end": 5588.97,
+     "text": "香川　奈良ですがこちらについての続報が"
+    },
+    {
+     "start": 5588.97,
+     "end": 5593.35,
+     "text": "届いているようです確認してみましょうどうぞ"
+    },
+    {
+     "start": 5594.55,
+     "end": 5599.39,
+     "text": "全国10カ所のうち4カ所の\n開催場所と日程が決定しました"
+    },
+    {
+     "start": 5602.77,
+     "end": 5609.65,
+     "text": "8月30日土曜日の\n長野イオンスタイル上田2階イベント広場高"
+    },
+    {
+     "start": 5609.79,
+     "end": 5613.52,
+     "text": "橋ポルカ役　綾咲穂音が出演させていただきます"
+    },
+    {
+     "start": 5613.56,
+     "end": 5620.9,
+     "text": "続いて8月31日日曜日埼玉アリオ川口店1階センターコートで\n麻布麻衣役"
+    },
+    {
+     "start": 5620.92,
+     "end": 5623.39,
+     "text": "遠藤璃菜が出演させていただきます"
+    },
+    {
+     "start": 5623.43,
+     "end": 5628.13,
+     "text": "さらに9月13日土曜日　神奈川アリオ橋本1階"
+    },
+    {
+     "start": 5628.15,
+     "end": 5632.71,
+     "text": "屋外イベント広場で五桐玲役　宮野芹が\n出演させていただきます"
+    },
+    {
+     "start": 5632.71,
+     "end": 5637.79,
+     "text": "そして9月14日日曜日　岐阜　モレラ　岐阜 1階"
+    },
+    {
+     "start": 5637.81,
+     "end": 5642.93,
+     "text": "ゴールドプラザで駒形花火役　藤野こころが\n出演させていただきます"
+    },
+    {
+     "start": 5648.77,
+     "end": 5654.95,
+     "text": "ありがとうございますイベントが始まる\nことでねあっという間だからね早い"
+    },
+    {
+     "start": 5656.57,
+     "end": 5660.31,
+     "text": "はいそうしましたら詳細は公式サイトをご確認ください"
+    },
+    {
+     "start": 5660.31,
+     "end": 5663.99,
+     "text": "同じくファーストソロシングルの"
+    },
+    {
+     "start": 5663.99,
+     "end": 5667.97,
+     "text": "リリースイベントとして\n応募抽選イベントも開催させていただきます"
+    },
+    {
+     "start": 5667.97,
+     "end": 5672.51,
+     "text": "東京大阪宮城の3カ所でミニライブ&お渡し会を"
+    },
+    {
+     "start": 5672.51,
+     "end": 5675.94,
+     "text": "開催させていただきます各会場の"
+    },
+    {
+     "start": 5675.94,
+     "end": 5680.14,
+     "text": "日程と出演者ですが東京都内某所日程は"
+    },
+    {
+     "start": 5680.14,
+     "end": 5686.44,
+     "text": "11月15日土曜日出演は高橋ポルカ役　綾咲穂音と"
+    },
+    {
+     "start": 5686.49,
+     "end": 5689.77,
+     "text": "麻布麻衣役　遠藤璃菜と五桐玲役"
+    },
+    {
+     "start": 5689.81,
+     "end": 5695.14,
+     "text": "宮野芹と駒形花火役　藤野こころです続いて大阪"
+    },
+    {
+     "start": 5695.14,
+     "end": 5700.36,
+     "text": "大阪市内某所日程は11月22日土曜日出演は"
+    },
+    {
+     "start": 5700.36,
+     "end": 5704.28,
+     "text": "春宮ゆくり役　奥村優季とこの花"
+    },
+    {
+     "start": 5704.32,
+     "end": 5710.14,
+     "text": "オーロラ役　天沢朱音と\n山田真緑役　小戸森穂花ですそして"
+    },
+    {
+     "start": 5710.4,
+     "end": 5715.48,
+     "text": "宮城仙台市内某所日程は11月24日"
+    },
+    {
+     "start": 5715.52,
+     "end": 5718.68,
+     "text": "月曜　祝日　出演ははい"
+    },
+    {
+     "start": 5718.72,
+     "end": 5722.36,
+     "text": "金澤奇跡役　坂野愛羽と調布のりこ役"
+    },
+    {
+     "start": 5722.38,
+     "end": 5726.96,
+     "text": "瀬古梨愛と佐々木翔音役　涼ノ瀬葵音ですはい"
+    },
+    {
+     "start": 5727.0,
+     "end": 5731.88,
+     "text": "詳しい参加方法などは公式サイトに\n記載していますのでぜひチェックを"
+    },
+    {
+     "start": 5731.88,
+     "end": 5735.78,
+     "text": "お願いしますお願いします続いては"
+    },
+    {
+     "start": 5735.78,
+     "end": 5740.04,
+     "text": "進行中のユーザー参加企画についてです様々な"
+    },
+    {
+     "start": 5740.04,
+     "end": 5744.9,
+     "text": "企画が並行して動いていますので\n一緒に確認していきましょう"
+    },
+    {
+     "start": 5745.41,
+     "end": 5748.91,
+     "text": "まずは先ほども紹介しましたイキヅライブ"
+    },
+    {
+     "start": 5748.95,
+     "end": 5753.16,
+     "text": "制服アイディア募集ですアイディア募集の動画の"
+    },
+    {
+     "start": 5753.16,
+     "end": 5757.88,
+     "text": "コメント欄への投稿をぜひよろしく\nお願いいたしますよろしくお願いします"
+    },
+    {
+     "start": 5758.54,
+     "end": 5761.18,
+     "text": "そしてそしてメンバーアイコンアイディア募集を"
+    },
+    {
+     "start": 5761.18,
+     "end": 5765.16,
+     "text": "実施中です現在イキヅライブ公式Xでは"
+    },
+    {
+     "start": 5765.16,
+     "end": 5769.3,
+     "text": "各メンバーを示すマークメンバーアイコンの\nアイディアを募集しています"
+    },
+    {
+     "start": 5769.3,
+     "end": 5774.86,
+     "text": "メンバーアイコンは今後グッズや\nホームページなどで幅広く"
+    },
+    {
+     "start": 5774.86,
+     "end": 5779.94,
+     "text": "使用予定です現在ポルカちゃんマイちゃんまでが\n決戦投票を行っているのですが"
+    },
+    {
+     "start": 5779.94,
+     "end": 5784.28,
+     "text": "皆さんの投票の結果2人の\nアイコンアイディアが決定しました"
+    },
+    {
+     "start": 5785.39,
+     "end": 5789.63,
+     "text": "高橋ポルカちゃんのアイコンアイディアは\nライオンに決定しました"
+    },
+    {
+     "start": 5789.63,
+     "end": 5796.77,
+     "text": "そして麻布麻衣ちゃんの\nアイコンアイディアはPCに決定しました"
+    },
+    {
+     "start": 5801.69,
+     "end": 5803.85,
+     "text": "皆さんたくさんのご参加"
+    },
+    {
+     "start": 5804.83,
+     "end": 5806.03,
+     "text": "ありがとうございます"
+    },
+    {
+     "start": 5807.96,
+     "end": 5811.72,
+     "text": "この皆さんからいただいたアイデアを\nもとに各メンバーのアイコンを"
+    },
+    {
+     "start": 5811.72,
+     "end": 5815.64,
+     "text": "デザイン予定ですどんな風になるのか"
+    },
+    {
+     "start": 5815.64,
+     "end": 5820.84,
+     "text": "楽しみだよねそして現在はですね五桐玲ちゃんの"
+    },
+    {
+     "start": 5820.84,
+     "end": 5826.54,
+     "text": "アイコンアイデアの\n決戦投票中ですぜひご参加くださいよろしく"
+    },
+    {
+     "start": 5826.54,
+     "end": 5831.78,
+     "text": "お願いします続いてはイキヅライブ公式youtubeで"
+    },
+    {
+     "start": 5831.78,
+     "end": 5835.44,
+     "text": "実施していた歌ってみたリクエスト募集です"
+    },
+    {
+     "start": 5835.7,
+     "end": 5838.72,
+     "text": "すでにリクエストの募集は締め切ってしまいましたが、"
+    },
+    {
+     "start": 5838.74,
+     "end": 5841.16,
+     "text": "たくさんのご参加ありがとうございました。"
+    },
+    {
+     "start": 5860.63,
+     "end": 5864.19,
+     "text": "はい　いただいたリクエストを\nもとに　サテライトごとに歌ってみた"
+    },
+    {
+     "start": 5864.19,
+     "end": 5868.19,
+     "text": "動画を投稿予定ですぜひ　イキヅライブの\n公式YouTubeを"
+    },
+    {
+     "start": 5868.19,
+     "end": 5871.79,
+     "text": "チャンネル登録してお待ちくださいお願いします"
+    },
+    {
+     "start": 5874.35,
+     "end": 5876.79,
+     "text": "お願いします続いて　ラブライブデイズ編集部から"
+    },
+    {
+     "start": 5876.79,
+     "end": 5881.51,
+     "text": "お知らせですラブライブデイズ編集部が\n運営する　イキヅライブの"
+    },
+    {
+     "start": 5881.51,
+     "end": 5886.59,
+     "text": "ユーザー参加企画専用Xアカウントが\n開設されることが決定しました"
+    },
+    {
+     "start": 5889.45,
+     "end": 5891.73,
+     "text": "アカウント名はみんなの"
+    },
+    {
+     "start": 5891.73,
+     "end": 5900.09,
+     "text": "イキヅライブユーザー参加企画専用アカ\nウントあつまれL高生ですアカウント"
+    },
+    {
+     "start": 5900.36,
+     "end": 5904.84,
+     "text": "では皆さんとイキヅライブの様々な\nことを決めるユーザー参加企画に"
+    },
+    {
+     "start": 5904.84,
+     "end": 5909.62,
+     "text": "関係する情報がたくさん\n発信されていきますぜひフォローして新しい"
+    },
+    {
+     "start": 5909.62,
+     "end": 5914.6,
+     "text": "みんなで叶える物語に\nご参加くださいよろしくお願いします"
+    },
+    {
+     "start": 5916.45,
+     "end": 5921.13,
+     "text": "そして7月30日発売のラブライブデイズ9月号の"
+    },
+    {
+     "start": 5921.13,
+     "end": 5927.12,
+     "text": "表紙&巻頭特集にイキヅライブが"
+    },
+    {
+     "start": 5929.14,
+     "end": 5931.46,
+     "text": "登場しますここでしか読めない独自の記事や"
+    },
+    {
+     "start": 5931.46,
+     "end": 5934.36,
+     "text": "書き下ろしイラストストーリーなどが満載です"
+    },
+    {
+     "start": 5934.36,
+     "end": 5938.06,
+     "text": "今日はなんと"
+    },
+    {
+     "start": 5938.69,
+     "end": 5946.42,
+     "text": "なんとブ　ーデイズ9月号の\n表紙デザインを初公開しちゃいます"
+    },
+    {
+     "start": 5993.36,
+     "end": 6003.41,
+     "text": "イキヅ　ライブでは様々なところで\nユーザー参加企画を実施していますイキヅライブは"
+    },
+    {
+     "start": 6003.41,
+     "end": 6006.87,
+     "text": "まだ始まったばかりまだ決まっていないことだらけなので"
+    },
+    {
+     "start": 6006.87,
+     "end": 6011.11,
+     "text": "皆さんと一緒に一つずつ決めていけたらなと思って"
+    },
+    {
+     "start": 6011.6,
+     "end": 6015.5,
+     "text": "おりますいつでもどこでも\n好きなところからで大丈夫なので"
+    },
+    {
+     "start": 6015.5,
+     "end": 6021.52,
+     "text": "皆さんのご参加を\nお待ちしておりますよろしくお願いしますはい"
+    },
+    {
+     "start": 6021.62,
+     "end": 6024.82,
+     "text": "本日お届けした情報の詳細などは"
+    },
+    {
+     "start": 6024.82,
+     "end": 6029.24,
+     "text": "ぜひイキヅライブ公式サイトや公式Xをご確認ください"
+    },
+    {
+     "start": 6029.24,
+     "end": 6032.2,
+     "text": "以上イキヅライブニュースでした"
+    },
+    {
+     "start": 6048.48,
+     "end": 6052.86,
+     "text": "お届けしてきました\nイキヅライブラブライブBLUEBIRD2回目の"
+    },
+    {
+     "start": 6053.08,
+     "end": 6055.0,
+     "text": "そろそろお別れの時間が"
+    },
+    {
+     "start": 6068.28,
+     "end": 6070.9,
+     "text": "私たちもまだ"
+    },
+    {
+     "start": 6070.9,
+     "end": 6074.88,
+     "text": "ワーワーワーってなってますし\n見てくださってる皆さんも多いなって"
+    },
+    {
+     "start": 6074.88,
+     "end": 6079.7,
+     "text": "思いながら見てくださってると\n思いますのでぜひじっくりじっくりあなたの"
+    },
+    {
+     "start": 6079.7,
+     "end": 6081.84,
+     "text": "ペースで大丈夫ですのでぜひ"
+    },
+    {
+     "start": 6082.39,
+     "end": 6085.87,
+     "text": "お待ちしていただければと思います今回もいろいろと"
+    },
+    {
+     "start": 6085.87,
+     "end": 6089.41,
+     "text": "情報をお届けさせていただきましたがまだまだわからない"
+    },
+    {
+     "start": 6089.41,
+     "end": 6092.61,
+     "text": "ことだらけのイキヅライブの未来は本当に真っ白です"
+    },
+    {
+     "start": 6092.61,
+     "end": 6096.89,
+     "text": "これからも皆さんと一緒に\nイキヅライブの未来を楽しいことで"
+    },
+    {
+     "start": 6096.89,
+     "end": 6101.19,
+     "text": "たくさん埋めていけるように私たちも\nスクールアイドルの活動頑張って"
+    },
+    {
+     "start": 6101.19,
+     "end": 6106.1,
+     "text": "まいりますのでイキヅライブの\n応援をよろしくお願いします"
+    },
+    {
+     "start": 6112.9,
+     "end": 6116.46,
+     "text": "それでは本日のイキヅライブ配信何にも"
+    },
+    {
+     "start": 6116.46,
+     "end": 6120.3,
+     "text": "ないならみんなで作ろうはここまでですお相手は"
+    },
+    {
+     "start": 6120.87,
+     "end": 6124.31,
+     "text": "山田真緑役　小戸森穂花　此花"
+    },
+    {
+     "start": 6124.91,
+     "end": 6131.02,
+     "text": "輝夜役　天沢朱音春宮ゆくり役　奥村優季"
+    },
+    {
+     "start": 6131.06,
+     "end": 6134.58,
+     "text": "五桐玲役　宮野芹麻"
+    },
+    {
+     "start": 6134.62,
+     "end": 6138.56,
+     "text": "布麻衣役　遠藤璃菜高橋"
+    },
+    {
+     "start": 6138.6,
+     "end": 6142.37,
+     "text": "ポルカ役　綾咲穂音駒形"
+    },
+    {
+     "start": 6142.41,
+     "end": 6146.28,
+     "text": "花火役　藤野こころ佐々木翔音役"
+    },
+    {
+     "start": 6146.32,
+     "end": 6151.06,
+     "text": "涼ノ瀬葵音調布のりこ役　瀬古梨愛"
+    },
+    {
+     "start": 6151.57,
+     "end": 6154.83,
+     "text": "はい、そしてミラクル役坂野愛羽でした。"
+    },
+    {
+     "start": 6155.34,
+     "end": 6158.61,
+     "text": "それでは、またね!"
+    }
+   ]
+  }
+ ]
+}
