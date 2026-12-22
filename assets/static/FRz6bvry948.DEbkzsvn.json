@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T16:46:32Z",
+ "reviewedAt": "2026-12-22T20:14:03Z",
  "tracks": [
   {
    "language": "en",
@@ -190,12 +190,17 @@
     {
      "start": 3202.63,
      "end": 3209.17,
-     "text": "Next! \"Whenever I'm happy,\nthere's a dancing heart inside me!\""
+     "text": "Next! \"When I'm happy, I just dance!\nThere's always a dancing heart inside me!\""
     },
     {
      "start": 3209.17,
      "end": 3215.66,
      "text": "I'm Polka Takahashi!\nCome dance with me today too!"
+    },
+    {
+     "start": 3216.2,
+     "end": 3218.5,
+     "text": "Good evening, everyone!"
     },
     {
      "start": 3218.73,
@@ -298,6 +303,11 @@
      "text": "is working hard to be a\nvoice actress!\" Noriko Chofu!"
     },
     {
+     "start": 3315.8,
+     "end": 3317.8,
+     "text": "Nice to meet you!"
+    },
+    {
      "start": 3322.68,
      "end": 3327.92,
      "text": "Good evening! I'm Ria Seko,\nwho plays Noriko. Call me Sekoria!"
@@ -305,12 +315,12 @@
     {
      "start": 3327.92,
      "end": 3333.58,
-     "text": "To be here like this for our\nthird live stream is just so..."
+     "text": "To have made it to our\nthird live stream like this,"
     },
     {
      "start": 3333.62,
      "end": 3336.67,
-     "text": "Enjoy a helping of my smile..."
+     "text": "I'm so happy and proud!"
     },
     {
      "start": 3336.71,
@@ -570,7 +580,7 @@
     {
      "start": 3604.07,
      "end": 3612.4,
-     "text": "is up here in the studio!\nIs that so, indeed? Amazing! Lovely!"
+     "text": "is up here in the studio!\nWhat a sight! Amazing! Lovely!"
     },
     {
      "start": 3612.44,
@@ -600,7 +610,7 @@
     {
      "start": 3627.34,
      "end": 3631.96,
-     "text": "The mini screens... Oh,\nproperly. Mini screens, huh?"
+     "text": "Let's get a proper look! So cute!"
     },
     {
      "start": 3632.0,
@@ -985,7 +995,7 @@
     {
      "start": 4001.97,
      "end": 4004.59,
-     "text": "This one's from Negitoro."
+     "text": "This one's from Negitoro-san."
     },
     {
      "start": 4004.59,
@@ -1053,6 +1063,11 @@
      "text": "Yes, yes, yes! So cute!"
     },
     {
+     "start": 4066.0,
+     "end": 4068.6,
+     "text": "It was way too cute!"
+    },
+    {
      "start": 4069.04,
      "end": 4073.58,
      "text": "We saw it for the first\ntime too, at rehearsal."
@@ -1060,7 +1075,7 @@
     {
      "start": 4073.58,
      "end": 4077.4,
-     "text": "We kept peeking behind us, but it\nlooked pretty great with us, right?"
+     "text": "Whenever we turned around,\nwe'd be straining to see the monitor!"
     },
     {
      "start": 4077.4,
@@ -1683,6 +1698,16 @@
      "text": "The voices of everyone who\ncame just hit us, boom!"
     },
     {
+     "start": 4636.4,
+     "end": 4638.8,
+     "text": "So loud we could barely hear the music,"
+    },
+    {
+     "start": 4638.9,
+     "end": 4641.3,
+     "text": "and we got so swept up ourselves!"
+    },
+    {
      "start": 4641.44,
      "end": 4644.02,
      "text": "A really fun show. Thank you! So close!"
@@ -1920,7 +1945,7 @@
     {
      "start": 4878.92,
      "end": 4886.32,
-     "text": "It's really stylish. That was my point!"
+     "text": "Look, all bashful! Blushing!\nThat was the highlight. The highlight!"
     },
     {
      "start": 4888.28,
@@ -2290,7 +2315,7 @@
     {
      "start": 5255.84,
      "end": 5262.85,
-     "text": "Let's do it like that. It's fine.\nI'm going on the attack!"
+     "text": "Let's go at it for real. It's fine,\non my own again. I'm attacking!"
     },
     {
      "start": 5262.85,
@@ -2540,7 +2565,7 @@
     {
      "start": 5503.61,
      "end": 5510.84,
-     "text": "I mean, how hard is it\ngoing to send me flying?"
+     "text": "That feeling of getting sent flying,\nno matter how hard I try!"
     },
     {
      "start": 5510.84,
@@ -3035,7 +3060,7 @@
     {
      "start": 6035.84,
      "end": 6042.36,
-     "text": "Oh, happy birthday! Yes!"
+     "text": "Oh, happy birthday! Mm, \"Thank you!\" Yes!"
     },
     {
      "start": 6043.5,
@@ -3425,7 +3450,7 @@
     {
      "start": 6424.36,
      "end": 6429.16,
-     "text": "Huh? Oh, cute. Akane..."
+     "text": "Huh? Yeah. Oh, cute! I can't see!"
     },
     {
      "start": 6429.44,
@@ -3500,7 +3525,7 @@
     {
      "start": 6504.53,
      "end": 6508.89,
-     "text": "Akira, like, um..."
+     "text": "Ah, wait, hang on..."
     },
     {
      "start": 6508.93,
@@ -4190,7 +4215,7 @@
     {
      "start": 7160.99,
      "end": 7165.2,
-     "text": "Desk mat... and these\nmatch ours, from lessons."
+     "text": "they match ours! Yes, during our lessons,"
     },
     {
      "start": 7165.2,
@@ -4205,7 +4230,7 @@
     {
      "start": 7178.54,
      "end": 7184.88,
-     "text": "Yeah, it's so colorful!"
+     "text": "It even has the school crest! Oh, yeah!"
     },
     {
      "start": 7185.33,
@@ -4265,7 +4290,7 @@
     {
      "start": 7233.73,
      "end": 7241.49,
-     "text": "My hands are on the big side,\nso the size is nice. It really is."
+     "text": "With my hand, can you tell? It's about\nthis size. The bigger size is nice."
     },
     {
      "start": 7241.51,
@@ -4886,12 +4911,17 @@
     {
      "start": 3202.63,
      "end": 3209.17,
-     "text": "続いて。嬉しくなるといつも\n心にダンシングハートを抱えてる"
+     "text": "続いて。嬉しくなると踊っちゃう！\nいつも心にダンシングハートを抱えてる"
     },
     {
      "start": 3209.17,
      "end": 3215.66,
      "text": "高橋ポルカです。今日も一緒に踊ってこうい!"
+    },
+    {
+     "start": 3216.2,
+     "end": 3218.5,
+     "text": "皆さんこんばんは。"
     },
     {
      "start": 3218.73,
@@ -4994,6 +5024,11 @@
      "text": "優目指して頑張り中の」調布のりこ!"
     },
     {
+     "start": 3315.8,
+     "end": 3317.8,
+     "text": "よろしくお願いします。"
+    },
+    {
      "start": 3322.68,
      "end": 3327.92,
      "text": "皆さんこんばんは。のりこ役、\n瀬古梨愛です。セコリアって呼んでください。"
@@ -5001,12 +5036,12 @@
     {
      "start": 3327.92,
      "end": 3333.58,
-     "text": "え、本日第3回目の生放送を\nこうして迎えられることをとて"
+     "text": "え、本日第3回目の生放送をこうして迎えられることを"
     },
     {
      "start": 3333.62,
      "end": 3336.67,
-     "text": "みーの笑顔、召し"
+     "text": "とても嬉しく誇らしく思っております。"
     },
     {
      "start": 3336.71,
@@ -5266,7 +5301,7 @@
     {
      "start": 3604.07,
      "end": 3612.4,
-     "text": "イラストをスタジオに飾らせていただいてます。\nそうかんでございますね、すごい。素敵。"
+     "text": "イラストをスタジオに飾らせていただいてます。\n壮観でございますね、すごい。素敵。"
     },
     {
      "start": 3612.44,
@@ -5296,7 +5331,7 @@
     {
      "start": 3627.34,
      "end": 3631.96,
-     "text": "ミニビジョンがミ…ちゃんとです。ミニビジョンかい。"
+     "text": "ちゃんと見せてください。ミニ…かわいい。"
     },
     {
      "start": 3632.0,
@@ -5681,7 +5716,7 @@
     {
      "start": 4001.97,
      "end": 4004.59,
-     "text": "ネギトロソロからいただきました。"
+     "text": "ネギトロさんからいただきました。"
     },
     {
      "start": 4004.59,
@@ -5749,6 +5784,11 @@
      "text": "そうそうそう。めっちゃ可愛い。"
     },
     {
+     "start": 4066.0,
+     "end": 4068.6,
+     "text": "可愛すぎたね。"
+    },
+    {
      "start": 4069.04,
      "end": 4073.58,
      "text": "私たちも初めて見たんですよ、リハーサルで。"
@@ -5756,7 +5796,7 @@
     {
      "start": 4073.58,
      "end": 4077.4,
-     "text": "ちょっと後ろを見ちゃうけど、\nなかなか一緒にもいいんじゃないです"
+     "text": "ちょっと後ろを振り返ってる時に必死にモニター見る"
     },
     {
      "start": 4077.4,
@@ -6379,6 +6419,16 @@
      "text": "来てくださった皆さんの声がドって聞こえて"
     },
     {
+     "start": 4636.4,
+     "end": 4638.8,
+     "text": "音楽聞こえないぐらい、"
+    },
+    {
+     "start": 4638.9,
+     "end": 4641.3,
+     "text": "こっちも感情がすごい高ぶって、"
+    },
+    {
      "start": 4641.44,
      "end": 4644.02,
      "text": "楽しいライブになりました。\nありがとうございます。近かっ"
@@ -6616,7 +6666,7 @@
     {
      "start": 4878.92,
      "end": 4886.32,
-     "text": "ね、本当にしゃれてる。取れてる。\nポイントでした。ポイント。"
+     "text": "ね、本当に照れてる。照れてる。\nポイントでした。ポイント。"
     },
     {
      "start": 4888.28,
@@ -6986,7 +7036,7 @@
     {
      "start": 5255.84,
      "end": 5262.85,
-     "text": "的にやっていこう。大丈夫。\nまた自分でね。攻めていきます。"
+     "text": "本格的にやっていこう。大丈夫。\nまた自分でね。攻めていきます。"
     },
     {
      "start": 5262.85,
@@ -7236,7 +7286,7 @@
     {
      "start": 5503.61,
      "end": 5510.84,
-     "text": "飛ばされる思い。どんだけいなんだよ、それぞれ"
+     "text": "飛ばされる思い。どんだけやっても…なんだよ。"
     },
     {
      "start": 5510.84,
@@ -7731,7 +7781,7 @@
     {
      "start": 6035.84,
      "end": 6042.36,
-     "text": "あ、おめでとう。うん。ございます！はい！"
+     "text": "あ、おめでとう。うん。ありがとうって。はい。"
     },
     {
      "start": 6043.5,
@@ -8121,7 +8171,7 @@
     {
      "start": 6424.36,
      "end": 6429.16,
-     "text": "え、いる？うん。あ、可愛い。アカネ"
+     "text": "え、いる？うん。あ、可愛い。見えない。"
     },
     {
      "start": 6429.44,
@@ -8196,7 +8246,7 @@
     {
      "start": 6504.53,
      "end": 6508.89,
-     "text": "あきら、押してもらいますなんか細"
+     "text": "あ、ちょっとね、ちょっと、こん"
     },
     {
      "start": 6508.93,
@@ -8886,7 +8936,7 @@
     {
      "start": 7160.99,
      "end": 7165.2,
-     "text": "デスクマット、私たちとお揃い、レッスンの"
+     "text": "私たちとお揃い。そう、私たちレッスンの"
     },
     {
      "start": 7165.2,
@@ -8901,7 +8951,7 @@
     {
      "start": 7178.54,
      "end": 7184.88,
-     "text": "おちゃんと交渉がそうだね。カラ"
+     "text": "ちゃんと校章が。そうだね。カラ"
     },
     {
      "start": 7185.33,
@@ -8961,7 +9011,7 @@
     {
      "start": 7233.73,
      "end": 7241.49,
-     "text": "私の手大きめでちょっと嬉、です。\n確かに嬉しい。大きめでちょっと嬉"
+     "text": "私の手、分かりやすいかな。こんなサイズです。\n確かに嬉しい。大きめでちょっと嬉"
     },
     {
      "start": 7241.51,

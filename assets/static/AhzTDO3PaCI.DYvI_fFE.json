@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T16:41:13Z",
+ "reviewedAt": "2026-12-22T20:14:03Z",
  "tracks": [
   {
    "language": "en",
@@ -61,6 +61,11 @@
      "start": 1945.44,
      "end": 1948.48,
      "text": "Oh, sorry. Since when?"
+    },
+    {
+     "start": 1950.0,
+     "end": 1953.1,
+     "text": "Thank you! On the end, for a change!"
     },
     {
      "start": 1953.16,
@@ -180,12 +185,12 @@
     {
      "start": 2064.32,
      "end": 2066.42,
-     "text": "May I? Yes. And her?"
+     "text": "May I? Yes."
     },
     {
      "start": 2068.1,
      "end": 2072.19,
-     "text": "And her? And her?"
+     "text": "From the shores of this world and\nthe next, I think of you forever."
     },
     {
      "start": 2072.19,
@@ -398,6 +403,11 @@
      "text": "Come on, come on, toward our dreams!"
     },
     {
+     "start": 2267.0,
+     "end": 2269.8,
+     "text": "Keep moving forward!"
+    },
+    {
      "start": 2272.52,
      "end": 2279.36,
      "text": "I can't hold back this feeling,\nand it's driving me crazy!"
@@ -555,7 +565,7 @@
     {
      "start": 2404.09,
      "end": 2408.52,
-     "text": "everyone, we... Hey, hey!"
+     "text": "Everyone, we're L High students!"
     },
     {
      "start": 2415.79,
@@ -570,7 +580,7 @@
     {
      "start": 2420.33,
      "end": 2424.52,
-     "text": "This really changes your whole look."
+     "text": "Wow! Camera two, camera two!"
     },
     {
      "start": 2424.63,
@@ -860,7 +870,7 @@
     {
      "start": 2656.36,
      "end": 2660.7,
-     "text": "The upgrade thing is\npretty groundbreaking, huh."
+     "text": "The class shirt vibe, yeah.\nIt's pretty groundbreaking."
     },
     {
      "start": 2661.04,
@@ -1410,7 +1420,7 @@
     {
      "start": 3119.62,
      "end": 3123.28,
-     "text": "\"The video's world is so\ngood.\" Love the space vibe."
+     "text": "\"I love the space vibe\nof the lyric video.\""
     },
     {
      "start": 3124.84,
@@ -1426,6 +1436,11 @@
      "start": 3130.4,
      "end": 3132.8,
      "text": "This is the worst. What?"
+    },
+    {
+     "start": 3133.5,
+     "end": 3136.4,
+     "text": "\"That wink is so precious...\""
     },
     {
      "start": 3136.52,
@@ -1645,12 +1660,12 @@
     {
      "start": 3323.21,
      "end": 3327.23,
-     "text": "Go, go, go! It's fine, everyone."
+     "text": "Amazing, amazing! Listen up, everyone."
     },
     {
      "start": 3327.23,
      "end": 3331.6,
-     "text": "is what you call Pro Nose. Really."
+     "text": "This is what you call Pro Nose. Really."
     },
     {
      "start": 3331.64,
@@ -1770,7 +1785,7 @@
     {
      "start": 3424.55,
      "end": 3429.28,
-     "text": "Yeah, nice. Oh, here it comes. Yep."
+     "text": "So cute. Oh, here it comes! Yep."
     },
     {
      "start": 3429.28,
@@ -2121,6 +2136,16 @@
      "start": 3683.04,
      "end": 3690.48,
      "text": "to be specific, where Hanabi-chan\nsays \"My name is Hanabi Komagata,\""
+    },
+    {
+     "start": 3691.0,
+     "end": 3693.6,
+     "text": "\"My name is...\" Huh, not quite like that?"
+    },
+    {
+     "start": 3694.2,
+     "end": 3697.0,
+     "text": "Hey, you're exaggerating it!"
     },
     {
      "start": 3699.51,
@@ -2545,7 +2570,7 @@
     {
      "start": 4060.34,
      "end": 4064.74,
-     "text": "For me, it's REGAIN AGAIN LLLLOVE."
+     "text": "For me, it's in the dance\nfor REGAIN AGAIN LLLLOVE."
     },
     {
      "start": 4065.23,
@@ -2965,7 +2990,7 @@
     {
      "start": 4468.6,
      "end": 4473.43,
-     "text": "so I picked it. Oh, is that so? You think?"
+     "text": "so I picked it. It's like\n\"Nose of the Day\"! You think?"
     },
     {
      "start": 4473.46,
@@ -3140,7 +3165,7 @@
     {
      "start": 4627.62,
      "end": 4632.66,
-     "text": "Looks tasty. Like she's\nabout to eat it. So cute."
+     "text": "But it's a real favorite of mine.\nLooks so tasty, so cute!"
     },
     {
      "start": 4632.66,
@@ -3820,7 +3845,7 @@
     {
      "start": 5237.55,
      "end": 5243.6,
-     "text": "the name of the social\nmedia unit is... ready, go!"
+     "text": "And the unit you'd confess to\non social media is... ready, go!"
     },
     {
      "start": 5243.64,
@@ -4779,6 +4804,11 @@
      "text": "あ、ごめん。いつの間に?"
     },
     {
+     "start": 1950.0,
+     "end": 1953.1,
+     "text": "ありがとうございます。珍しく端っこでございます。"
+    },
+    {
      "start": 1953.16,
      "end": 1956.52,
      "text": "うん。うん。うん。今日は端っこでございます。"
@@ -4896,12 +4926,12 @@
     {
      "start": 2064.32,
      "end": 2066.42,
-     "text": "いいですか?はい。彼"
+     "text": "いいですか?はい。"
     },
     {
      "start": 2068.1,
      "end": 2072.19,
-     "text": "彼女は?彼女は?彼女は?"
+     "text": "彼岸と此岸の岸辺から永遠に君を思う"
     },
     {
      "start": 2072.19,
@@ -5114,6 +5144,11 @@
      "text": "どうぞ。高なものみたいなか得たい\n夢に向かってさあさあ、夢に向かって"
     },
     {
+     "start": 2267.0,
+     "end": 2269.8,
+     "text": "前に進め！"
+    },
+    {
      "start": 2272.52,
      "end": 2279.36,
      "text": "この気持ちが抑えられなくて、困っちゃうと。"
@@ -5271,7 +5306,7 @@
     {
      "start": 2404.09,
      "end": 2408.52,
-     "text": "皆さん、私たち、エイエイ！"
+     "text": "皆さん、私たち、L高生です！"
     },
     {
      "start": 2415.79,
@@ -5286,7 +5321,7 @@
     {
      "start": 2420.33,
      "end": 2424.52,
-     "text": "すごい変わられてるね、これ。"
+     "text": "すごい、2カメ、2カメ。これ"
     },
     {
      "start": 2424.63,
@@ -5576,7 +5611,7 @@
     {
      "start": 2656.36,
      "end": 2660.7,
-     "text": "アップグレね、なかなか画期的ですよね。"
+     "text": "クラT感ね。なかなか画期的ですよね。"
     },
     {
      "start": 2661.04,
@@ -6126,7 +6161,7 @@
     {
      "start": 3119.62,
      "end": 3123.28,
-     "text": "ビデオの世界観が良い。宇宙感が良い。"
+     "text": "リリックビデオの宇宙感が良い。"
     },
     {
      "start": 3124.84,
@@ -6142,6 +6177,11 @@
      "start": 3130.4,
      "end": 3132.8,
      "text": "最悪。何?"
+    },
+    {
+     "start": 3133.5,
+     "end": 3136.4,
+     "text": "ウインク尊すぎて"
     },
     {
      "start": 3136.52,
@@ -6361,7 +6401,7 @@
     {
      "start": 3323.21,
      "end": 3327.23,
-     "text": "行こう行こう行こう。皆さんいいです。これ"
+     "text": "最高！最高！皆さんいいですか、これ"
     },
     {
      "start": 3327.23,
@@ -6486,7 +6526,7 @@
     {
      "start": 3424.55,
      "end": 3429.28,
-     "text": "はい、いいね。あ、来た来ました。うん。うん。"
+     "text": "本当に可愛いね。あ、来た来ました。うん。うん。"
     },
     {
      "start": 3429.28,
@@ -6837,6 +6877,16 @@
      "start": 3683.04,
      "end": 3690.48,
      "text": "ピンポイントで言うと花火ちゃんが\n駒形花火と申しますのところで"
+    },
+    {
+     "start": 3691.0,
+     "end": 3693.6,
+     "text": "申します。あれ、ちょっと違う？"
+    },
+    {
+     "start": 3694.2,
+     "end": 3697.0,
+     "text": "それ誇張してますよ。"
     },
     {
      "start": 3699.51,
@@ -7261,7 +7311,7 @@
     {
      "start": 4060.34,
      "end": 4064.74,
-     "text": "私REGAIN AGAIN LLLLOVE"
+     "text": "私REGAIN AGAIN LLLLOVEのダンスの"
     },
     {
      "start": 4065.23,
@@ -7681,7 +7731,7 @@
     {
      "start": 4468.6,
      "end": 4473.43,
-     "text": "ここ上げさせていただきました。\nそうなのね、みたい。そうかな。そうかな。"
+     "text": "ここ上げさせていただきました。\n今日ののせみたいね。そうかな。"
     },
     {
      "start": 4473.46,
@@ -7856,7 +7906,7 @@
     {
      "start": 4627.62,
      "end": 4632.66,
-     "text": "美味しそうね。な食べそうね。かいい"
+     "text": "触れてなかったんですけど、\nすごいお気に入りなので。美味しそう、可愛い。"
     },
     {
      "start": 4632.66,
@@ -8536,7 +8586,7 @@
     {
      "start": 5237.55,
      "end": 5243.6,
-     "text": "SNSメンバーのユニット名はこちら。せーの"
+     "text": "SNSで告白されるメンバーの\nユニット名はこちら。せーの"
     },
     {
      "start": 5243.64,
