@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T21:20:20Z",
+ "reviewedAt": "2026-12-22T21:44:16Z",
  "tracks": [
   {
    "language": "en",
@@ -75,12 +75,12 @@
     {
      "start": 2174.28,
      "end": 2179.27,
-     "text": "\"Whoa, you flubbed it!\" \"House\"?\nWhat's that? House?"
+     "text": "\"Whoa there!\" Did you\nflub it? Did you? No."
     },
     {
      "start": 2179.75,
      "end": 2184.44,
-     "text": "It's not \"house\". Even if you lose,\nthere's a next time. There is, right?"
+     "text": "\"No\"? Come on. Even if you lose,\nthere's a next time. There is, right?"
     },
     {
      "start": 2187.02,
@@ -253,9 +253,19 @@
      "text": "I'm really, really nervous."
     },
     {
+     "start": 2333.0,
+     "end": 2335.9,
+     "text": "Are you doing okay?"
+    },
+    {
      "start": 2336.08,
      "end": 2343.04,
      "text": "I'll do my best, though. Nice to meet you!"
+    },
+    {
+     "start": 2345.0,
+     "end": 2347.5,
+     "text": "So cute!"
     },
     {
      "start": 2349.22,
@@ -589,8 +599,8 @@
     },
     {
      "start": 2649.24,
-     "end": 2651.76,
-     "text": "Timely!"
+     "end": 2651.84,
+     "text": "They drew this for us! Lovely. So cute."
     },
     {
      "start": 2652.46,
@@ -835,7 +845,7 @@
     {
      "start": 2872.88,
      "end": 2878.89,
-     "text": "Maybe I'm done. Sorry. That's\nhow it felt, though. Huh, wait..."
+     "text": "I might be good now. Sorry. Huh, wait..."
     },
     {
      "start": 2878.89,
@@ -1970,7 +1980,7 @@
     {
      "start": 3873.43,
      "end": 3876.96,
-     "text": "Oh, um, that..."
+     "text": "Oh, cute! That..."
     },
     {
      "start": 3877.0,
@@ -2298,6 +2308,11 @@
      "text": "\"The animated MV has so many\nhighlights, I'm overwhelmed!\""
     },
     {
+     "start": 4187.6,
+     "end": 4190.4,
+     "text": "Glad it overwhelmed you!"
+    },
+    {
      "start": 4192.8,
      "end": 4195.3,
      "text": "And that was our Ikizulive report!"
@@ -2406,6 +2421,11 @@
      "start": 4304.76,
      "end": 4306.58,
      "text": "How cute!"
+    },
+    {
+     "start": 4307.0,
+     "end": 4309.6,
+     "text": "It's like their heights!"
     },
     {
      "start": 4311.32,
@@ -2593,6 +2613,11 @@
      "text": "Yeah, I think so. Yes. True.\nThat's right. Oh, yeah."
     },
     {
+     "start": 4515.6,
+     "end": 4518.7,
+     "text": "I thought I'd already said that."
+    },
+    {
      "start": 4518.93,
      "end": 4524.45,
      "text": "They've been gathered from\nall sorts of original units,"
@@ -2730,7 +2755,7 @@
     {
      "start": 4640.59,
      "end": 4645.13,
-     "text": "Here's the front. Look how\nbig it is on the front!"
+     "text": "Ta-da! So cute. Here's the front."
     },
     {
      "start": 4645.17,
@@ -2866,6 +2891,11 @@
      "start": 4768.53,
      "end": 4771.31,
      "text": "they're floppy, so you\ncould even entertain a baby!"
+    },
+    {
+     "start": 4773.4,
+     "end": 4776.9,
+     "text": "It works, it works! And there's this too."
     },
     {
      "start": 4777.14,
@@ -3488,6 +3518,11 @@
      "text": "Wow, all cool-faced, and then\n\"Aah!\" Yeah, that happened."
     },
     {
+     "start": 5385.8,
+     "end": 5388.9,
+     "text": "The opening's great.\nWith the storm, like \"Aah!\""
+    },
+    {
      "start": 5389.0,
      "end": 5394.69,
      "text": "Oh, it went \"bang\". Yeah,\nit went \"clunk\". \"Ka-clunk!\""
@@ -3665,7 +3700,7 @@
     {
      "start": 5566.38,
      "end": 5570.22,
-     "text": "Day 1, how did Day 1 go?"
+     "text": "Day 1, I mean, the footage of Day 1..."
     },
     {
      "start": 5570.26,
@@ -3696,6 +3731,11 @@
      "start": 5600.1,
      "end": 5604.24,
      "text": "I'm seriously, totally sure\nit wasn't me. Totally sure."
+    },
+    {
+     "start": 5604.4,
+     "end": 5607.4,
+     "text": "It's okay, there's a next time!"
     },
     {
      "start": 5607.6,
@@ -3951,12 +3991,12 @@
     {
      "start": 2174.28,
      "end": 2179.27,
-     "text": "おっとおっと。噛んだ噛んだの家で。何なの? 家?"
+     "text": "おっとおっと。噛んだの? 噛んだの? いいえ。"
     },
     {
      "start": 2179.75,
      "end": 2184.44,
-     "text": "家じゃないです。負けたって次はある。次はあるよね。"
+     "text": "いいえじゃない。負けたって次はある。次はあるよね。"
     },
     {
      "start": 2187.02,
@@ -4129,9 +4169,19 @@
      "text": "緊張しててめっちゃ"
     },
     {
+     "start": 2333.0,
+     "end": 2335.9,
+     "text": "大丈夫?"
+    },
+    {
      "start": 2336.08,
      "end": 2343.04,
      "text": "頑張りますね。頑張りますんだけどお願いします。"
+    },
+    {
+     "start": 2345.0,
+     "end": 2347.5,
+     "text": "かわいい。"
     },
     {
      "start": 2349.22,
@@ -4465,8 +4515,8 @@
     },
     {
      "start": 2649.24,
-     "end": 2651.76,
-     "text": "タイムリー。"
+     "end": 2651.84,
+     "text": "描いてくださって素敵。かわいい。"
     },
     {
      "start": 2652.46,
@@ -4711,7 +4761,7 @@
     {
      "start": 2872.88,
      "end": 2878.89,
-     "text": "もういいかも。ごめんなさい。\nだったから気感じだったんですけど。え、ちょ、"
+     "text": "もういいかも。ごめんなさい。え、ちょ、"
     },
     {
      "start": 2878.89,
@@ -5846,7 +5896,7 @@
     {
      "start": 3873.43,
      "end": 3876.96,
-     "text": "あ、いとい。それ"
+     "text": "あ、かわいい。それ"
     },
     {
      "start": 3877.0,
@@ -6174,6 +6224,11 @@
      "text": "アニメーションMV見どころがありすぎてまいっちゃう"
     },
     {
+     "start": 4187.6,
+     "end": 4190.4,
+     "text": "まいっちゃってよかった。"
+    },
+    {
      "start": 4192.8,
      "end": 4195.3,
      "text": "あ、以上、イキヅライブの報告でした。"
@@ -6282,6 +6337,11 @@
      "start": 4304.76,
      "end": 4306.58,
      "text": "かわいい。"
+    },
+    {
+     "start": 4307.0,
+     "end": 4309.6,
+     "text": "身長みたい。"
     },
     {
      "start": 4311.32,
@@ -6469,6 +6529,11 @@
      "text": "うん。かなって思います。はい。\n確かにね。そうですね。あ、そうだ。"
     },
     {
+     "start": 4515.6,
+     "end": 4518.7,
+     "text": "私、話したつもりになってた。"
+    },
+    {
      "start": 4518.93,
      "end": 4524.45,
      "text": "いろんなもともとのユニットから集められてた、全然"
@@ -6606,7 +6671,7 @@
     {
      "start": 4640.59,
      "end": 4645.13,
-     "text": "こちら表面、前のでかい。こちら表面"
+     "text": "じゃじゃーん。かわいい。こちら表面。"
     },
     {
      "start": 4645.17,
@@ -6742,6 +6807,11 @@
      "start": 4768.53,
      "end": 4771.31,
      "text": "ぴろぴろしてるから、\nもう赤ちゃんもあやせます、これね。"
+    },
+    {
+     "start": 4773.4,
+     "end": 4776.9,
+     "text": "いけます、いけます。これもあります。"
     },
     {
      "start": 4777.14,
@@ -7364,6 +7434,11 @@
      "text": "すごいで、スマシ顔で、\nあーってなった。てなったもんね。"
     },
     {
+     "start": 5385.8,
+     "end": 5388.9,
+     "text": "出だしいいよね。嵐であーってなって。"
+    },
+    {
      "start": 5389.0,
      "end": 5394.69,
      "text": "あ、それガンってなってたよ。うん。そう。\nガでね、ガってなって。ガガンってなってました。"
@@ -7541,7 +7616,7 @@
     {
      "start": 5566.38,
      "end": 5570.22,
-     "text": "デイワン、デイワンの模様は?"
+     "text": "Day1、Day1の模様は"
     },
     {
      "start": 5570.26,
@@ -7572,6 +7647,11 @@
      "start": 5600.1,
      "end": 5604.24,
      "text": "マジ私じゃない自信しかない。これ信しかなかっ。"
+    },
+    {
+     "start": 5604.4,
+     "end": 5607.4,
+     "text": "大丈夫だよ、次があるから。"
     },
     {
      "start": 5607.6,

@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T16:34:38Z",
+ "reviewedAt": "2026-12-22T21:44:16Z",
  "tracks": [
   {
    "language": "en",
@@ -756,6 +756,11 @@
      "start": 2428.58,
      "end": 2433.28,
      "text": "once you hear it, it just sticks.\nWhen I first got it..."
+    },
+    {
+     "start": 2433.4,
+     "end": 2436.0,
+     "text": "I was like, \"Whoa, what is this?\""
     },
     {
      "start": 2439.52,
@@ -1621,6 +1626,11 @@
      "start": 3168.61,
      "end": 3171.94,
      "text": "It explains L High's appeal\nso simply and clearly,"
+    },
+    {
+     "start": 3172.0,
+     "end": 3177.0,
+     "text": "and Hanabi-chan happily showing off her\nfavorite bits of her uniform was so cute,"
     },
     {
      "start": 3177.12,
@@ -2525,7 +2535,7 @@
     {
      "start": 3930.81,
      "end": 3933.77,
-     "text": "\"Dou-Da? DOING!\""
+     "text": "like the way we're wearing\nours now. There's this style,"
     },
     {
      "start": 3933.77,
@@ -3020,7 +3030,7 @@
     {
      "start": 4375.13,
      "end": 4378.43,
-     "text": "Those are essentials, so that's good.\nOkay, enough about tissues?"
+     "text": "Those are essentials, so that's good."
     },
     {
      "start": 4378.43,
@@ -3110,7 +3120,7 @@
     {
      "start": 4445.16,
      "end": 4449.96,
-     "text": "You could read a lot into\nthis. So dynamic? Amazing!"
+     "text": "You could read a lot into this. Amazing!"
     },
     {
      "start": 4450.0,
@@ -3151,6 +3161,11 @@
      "start": 4478.52,
      "end": 4481.36,
      "text": "It's all in how you say it."
+    },
+    {
+     "start": 4482.1,
+     "end": 4484.6,
+     "text": "\"A godly key visual from below.\""
     },
     {
      "start": 4485.58,
@@ -3855,7 +3870,7 @@
     {
      "start": 5073.04,
      "end": 5076.8,
-     "text": "there are collab can\nbadges too. Mm-hm, mm-hm."
+     "text": "these little ones, and can\nbadges too. Mm-hm, mm-hm."
     },
     {
      "start": 5076.8,
@@ -5179,6 +5194,11 @@
      "text": "一回聴いたらさ、覚えちゃうと\nいう最初に私がもらった時に"
     },
     {
+     "start": 2433.4,
+     "end": 2436.0,
+     "text": "あ、なんなん？みたいな。"
+    },
+    {
      "start": 2439.52,
      "end": 2447.09,
      "text": "あ、でね、ねっ　パティかそことかもね　あ、両手じゃない。\n引か。そう、そことかもね、すごく印象に残ったので、"
@@ -6042,6 +6062,11 @@
      "start": 3168.61,
      "end": 3171.94,
      "text": "L高の魅力を簡潔で分かりやすく"
+    },
+    {
+     "start": 3172.0,
+     "end": 3177.0,
+     "text": "伝えたり、自身の制服のお気に入りポイントを\n嬉しそうに紹介する花火ちゃんがとても可愛かったです。"
     },
     {
      "start": 3177.12,
@@ -6946,7 +6971,7 @@
     {
      "start": 3930.81,
      "end": 3933.77,
-     "text": "「Dou-Da? DOING!」"
+     "text": "けてるんですけど、こちらのアレ"
     },
     {
      "start": 3933.77,
@@ -7441,7 +7466,7 @@
     {
      "start": 4375.13,
      "end": 4378.43,
-     "text": "必需品だからそれいいんだよ。\nゆじまゆみ、ティッシュもういいかな"
+     "text": "必需品だからそれいいんだよ。"
     },
     {
      "start": 4378.43,
@@ -7531,7 +7556,7 @@
     {
      "start": 4445.16,
      "end": 4449.96,
-     "text": "いろいろ思考できそうだね。え、躍動？すごい。"
+     "text": "いろいろ思考できそうだね。すごい。"
     },
     {
      "start": 4450.0,
@@ -7572,6 +7597,11 @@
      "start": 4478.52,
      "end": 4481.36,
      "text": "言い方の問題だよね。"
+    },
+    {
+     "start": 4482.1,
+     "end": 4484.6,
+     "text": "下からの神キービジュ。"
     },
     {
      "start": 4485.58,
@@ -8276,7 +8306,7 @@
     {
      "start": 5073.04,
      "end": 5076.8,
-     "text": "コラボ、缶バッチと。うん。うん。\nうん。うん。うん。うん。うん。"
+     "text": "いてるこの子たち、缶バッジと。うん。うん。うん。"
     },
     {
      "start": 5076.8,
