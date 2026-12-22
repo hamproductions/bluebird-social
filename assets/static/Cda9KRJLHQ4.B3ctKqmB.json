@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T16:39:55Z",
+ "reviewedAt": "2026-12-22T19:39:07Z",
  "tracks": [
   {
    "language": "en",
@@ -71,6 +71,11 @@
      "start": 1848.96,
      "end": 1850.56,
      "text": "Seri-Seri!"
+    },
+    {
+     "start": 1850.7,
+     "end": 1857.9,
+     "text": "Seri, are you watching?\nGet lots of rest, okay?"
     },
     {
      "start": 1858.0,
@@ -670,7 +675,7 @@
     {
      "start": 2339.25,
      "end": 2343.85,
-     "text": "Ikizulive, L High! Ikizulive, L High!"
+     "text": "But look, there's an accent color on it!"
     },
     {
      "start": 2343.85,
@@ -690,7 +695,7 @@
     {
      "start": 2352.79,
      "end": 2354.44,
-     "text": "Ikizu... okay!"
+     "text": "Okay!"
     },
     {
      "start": 2354.48,
@@ -766,6 +771,11 @@
      "start": 2418.79,
      "end": 2425.07,
      "text": "Uniform-version nesoberi\nplushies are coming!"
+    },
+    {
+     "start": 2425.2,
+     "end": 2429.2,
+     "text": "The uniform version, how cute!"
     },
     {
      "start": 2429.28,
@@ -955,7 +965,7 @@
     {
      "start": 2586.6,
      "end": 2590.19,
-     "text": "Isn't that nice? So happy. Yeah."
+     "text": "So cute! So happy. Yeah."
     },
     {
      "start": 2590.19,
@@ -970,7 +980,7 @@
     {
      "start": 2604.17,
      "end": 2605.85,
-     "text": "Ikizulive L High!"
+     "text": "They drew it for us!"
     },
     {
      "start": 2605.89,
@@ -980,7 +990,7 @@
     {
      "start": 2609.59,
      "end": 2616.96,
-     "text": "Ikizulive L High! That surprised me!"
+     "text": "Oh, and here's that super hype\nmoment! What a surprise. Lovely!"
     },
     {
      "start": 2617.0,
@@ -995,7 +1005,7 @@
     {
      "start": 2625.92,
      "end": 2631.75,
-     "text": "Thank you so much for drawing all these!"
+     "text": "Thank you for drawing all ten of us!\nAnd then, in the middle..."
     },
     {
      "start": 2631.79,
@@ -1015,7 +1025,7 @@
     {
      "start": 2645.83,
      "end": 2648.61,
-     "text": "is the ending of Wanted!"
+     "text": "is me and Rina-chan's\n\"You can do it!\" finale!"
     },
     {
      "start": 2648.61,
@@ -1948,6 +1958,11 @@
      "text": "Maybe it didn't show, but I\nguess I did get a bit bashful."
     },
     {
+     "start": 3522.1,
+     "end": 3524.9,
+     "text": "But at the real show, not at all!"
+    },
+    {
      "start": 3525.0,
      "end": 3526.24,
      "text": "Thank you!"
@@ -2070,7 +2085,7 @@
     {
      "start": 3625.91,
      "end": 3628.76,
-     "text": "L High... So, Polka.\nThe whole thing, really..."
+     "text": "Looks so fun! And the whole\nchoreography is just so..."
     },
     {
      "start": 3628.76,
@@ -2645,7 +2660,12 @@
     {
      "start": 4163.08,
      "end": 4166.43,
-     "text": "And this one's from Folks Hawks-san."
+     "text": "And this one's from L\nHigh student Hawks-san."
+    },
+    {
+     "start": 4166.5,
+     "end": 4169.9,
+     "text": "Thank you!"
     },
     {
      "start": 4170.12,
@@ -2960,7 +2980,7 @@
     {
      "start": 4466.44,
      "end": 4471.92,
-     "text": "Yukuri, Yukuri, Yu... The heart!"
+     "text": "Tall Yukuri-chan matches herself\nto Polka-chan, right? The heart!"
     },
     {
      "start": 4471.92,
@@ -3420,7 +3440,7 @@
     {
      "start": 4922.68,
      "end": 4924.79,
-     "text": "there was that entrance,"
+     "text": "there was that synchro swim entrance,"
     },
     {
      "start": 4924.79,
@@ -4103,6 +4123,11 @@
      "text": "Oh, then in order, Call me!!! first."
     },
     {
+     "start": 5576.7,
+     "end": 5581.5,
+     "text": "Well, of course, there's the\ncheerleader-style outfits..."
+    },
+    {
      "start": 5581.58,
      "end": 5587.85,
      "text": "The bridge! There's one part\nI just have to bring up."
@@ -4145,12 +4170,12 @@
     {
      "start": 5622.98,
      "end": 5626.8,
-     "text": "The art... right?\nNext is tap tap tappin'!!."
+     "text": "How about that? Next up\nis tap tap tappin'!!."
     },
     {
      "start": 5626.8,
      "end": 5633.5,
-     "text": "First off, it's all just so cute,\nright? Throughout the lyric video,"
+     "text": "First off, the art is just so cute all\nover, right? Throughout the lyric video,"
     },
     {
      "start": 5633.5,
@@ -4300,7 +4325,7 @@
     {
      "start": 5761.44,
      "end": 5769.22,
-     "text": "\"The debut of Tale of Primavera,\nclas...\" Oops, excuse me! \"Clas...\""
+     "text": "\"The debut of Tale of Primavera...\"\nThat's \"ve\"! Excuse me. \"The classi...\""
     },
     {
      "start": 5769.22,
@@ -5133,9 +5158,19 @@
      "text": "Close! Orders run until\nWednesday, October 14th."
     },
     {
+     "start": 6556.6,
+     "end": 6559.7,
+     "text": "Delivery is on Monday, January 18th, 2027."
+    },
+    {
      "start": 6559.77,
      "end": 6567.4,
      "text": "That's the plan. Check\nIkizulive for details, please!"
+    },
+    {
+     "start": 6567.5,
+     "end": 6570.5,
+     "text": "And there's more!\nThe Ikizulive Club! 3rd LIVE!"
     },
     {
      "start": 6570.62,
@@ -5480,7 +5515,7 @@
     {
      "start": 6882.16,
      "end": 6886.28,
-     "text": "Wow, so much! So lavish!"
+     "text": "Wow, that's a lot packed in! So lavish!"
     },
     {
      "start": 6886.36,
@@ -6254,6 +6289,11 @@
      "text": "セリセリ"
     },
     {
+     "start": 1850.7,
+     "end": 1857.9,
+     "text": "セリー、見てる？ゆっくり休んでね。"
+    },
+    {
      "start": 1858.0,
      "end": 1864.2,
      "text": "はい、ということでそれでは順番に\n自己紹介をしていきましょう。"
@@ -6851,7 +6891,7 @@
     {
      "start": 2339.25,
      "end": 2343.85,
-     "text": "イキヅライブ L高　イキヅライブ L高"
+     "text": "でもなんか、差し色入ってる。"
     },
     {
      "start": 2343.85,
@@ -6871,7 +6911,7 @@
     {
      "start": 2352.79,
      "end": 2354.44,
-     "text": "イキヅ、よし。"
+     "text": "よし。"
     },
     {
      "start": 2354.48,
@@ -6947,6 +6987,11 @@
      "start": 2418.79,
      "end": 2425.07,
      "text": "制服バージョンの寝そべりぬいぐるみが登場します。"
+    },
+    {
+     "start": 2425.2,
+     "end": 2429.2,
+     "text": "制服仕様、かわいいね。"
     },
     {
      "start": 2429.28,
@@ -7136,7 +7181,7 @@
     {
      "start": 2586.6,
      "end": 2590.19,
-     "text": "いいかい？嬉しい。うん。"
+     "text": "かわいい！嬉しい。うん。"
     },
     {
      "start": 2590.19,
@@ -7151,7 +7196,7 @@
     {
      "start": 2604.17,
      "end": 2605.85,
-     "text": "イキヅライブ L高"
+     "text": "描いていただきました。"
     },
     {
      "start": 2605.89,
@@ -7161,7 +7206,7 @@
     {
      "start": 2609.59,
      "end": 2616.96,
-     "text": "イキヅライブ L高。びっくりしたでした。"
+     "text": "あ、クラブラか。こっちあの激アツ演出。\nびっくりした。素敵。"
     },
     {
      "start": 2617.0,
@@ -7176,7 +7221,7 @@
     {
      "start": 2625.92,
      "end": 2631.75,
-     "text": "ありがとうございます。ね、\n人の書いてくださって。ありがとうございます。"
+     "text": "10人描いてくださって、\nありがとうございます。そして中央なんですが"
     },
     {
      "start": 2631.79,
@@ -7196,7 +7241,7 @@
     {
      "start": 2645.83,
      "end": 2648.61,
-     "text": "の最後でございますよ。"
+     "text": "私と璃菜ちゃんの「頑張れ」、最後でございますよ。"
     },
     {
      "start": 2648.61,
@@ -8129,6 +8174,11 @@
      "text": "そんな感じさせなかったかも。\n割とちょっと照れちゃったみたい。"
     },
     {
+     "start": 3522.1,
+     "end": 3524.9,
+     "text": "本番は全然。"
+    },
+    {
      "start": 3525.0,
      "end": 3526.24,
      "text": "ありがとうございます。"
@@ -8251,7 +8301,7 @@
     {
      "start": 3625.91,
      "end": 3628.76,
-     "text": "L高　イキヅライブ。ポルカ、私がそもそも全部"
+     "text": "楽しそう。もう振り付けがそもそも全部"
     },
     {
      "start": 3628.76,
@@ -8826,7 +8876,12 @@
     {
      "start": 4163.08,
      "end": 4166.43,
-     "text": "そしてフォークスホークスさんから"
+     "text": "そしてL高生ホークスさんから"
+    },
+    {
+     "start": 4166.5,
+     "end": 4169.9,
+     "text": "ありがとうございます。"
     },
     {
      "start": 4170.12,
@@ -9141,7 +9196,7 @@
     {
      "start": 4466.44,
      "end": 4471.92,
-     "text": "ゆくり、ゆくり、ゆくよね。ハート。"
+     "text": "大きいゆくりちゃんがポルカちゃんに\n合わせるんですよね。ハート。"
     },
     {
      "start": 4471.92,
@@ -9601,7 +9656,7 @@
     {
      "start": 4922.68,
      "end": 4924.79,
-     "text": "あの入場みたいみたいな"
+     "text": "あのシンクロの入場みたいな"
     },
     {
      "start": 4924.79,
@@ -10284,6 +10339,11 @@
      "text": "あ、じゃあ順番、コールミーきます。"
     },
     {
+     "start": 5576.7,
+     "end": 5581.5,
+     "text": "まあもちろん、チアリーダー風の衣装を着た……"
+    },
+    {
      "start": 5581.58,
      "end": 5587.85,
      "text": "Cメロ。私どうしてもちょっと気になるところがあって、"
@@ -10326,12 +10386,12 @@
     {
      "start": 5622.98,
      "end": 5626.8,
-     "text": "イラスト、どうですか？\n続いてtap tap tappin'!!なんですけど、"
+     "text": "どうですか？\n続いてtap tap tappin'!!なんですけど、"
     },
     {
      "start": 5626.8,
      "end": 5633.5,
-     "text": "とりあえがとにかくかわいいよね、\n全体的に。リリックビデオもずっと"
+     "text": "とりあえずイラストがとにかくかわいいよね、\n全体的に。リリックビデオもずっと"
     },
     {
      "start": 5633.5,
@@ -10481,7 +10541,7 @@
     {
      "start": 5761.44,
      "end": 5769.22,
-     "text": "初披露のTale of Primaveraクラシック、\nね。失礼しました。クラシッ"
+     "text": "初披露のTale of Primavera。\nヴェですね、失礼しました。クラシッ"
     },
     {
      "start": 5769.22,
@@ -11314,9 +11374,19 @@
      "text": "おしいな。こちらのグッズ受付期間は\n10月14日水曜日まで。お"
     },
     {
+     "start": 6556.6,
+     "end": 6559.7,
+     "text": "お届けは2027年1月18日月曜日"
+    },
+    {
      "start": 6559.77,
      "end": 6567.4,
      "text": "を予定しております。詳細はイキヅライブ、\nL高、さいね。お願いします。"
+    },
+    {
+     "start": 6567.5,
+     "end": 6570.5,
+     "text": "さらにさらに、いきづらい部！3rd LIVEを"
     },
     {
      "start": 6570.62,
@@ -11661,7 +11731,7 @@
     {
      "start": 6882.16,
      "end": 6886.28,
-     "text": "んじんじ、リじゃんやあ。ボリすごい豪華。"
+     "text": "いやー、ボリューミー。すごい豪華。"
     },
     {
      "start": 6886.36,

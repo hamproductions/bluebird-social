@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T19:05:44Z",
+ "reviewedAt": "2026-12-22T19:39:03Z",
  "tracks": [
   {
    "language": "en",
@@ -608,6 +608,11 @@
      "text": "So, let's take a look at the art!"
     },
     {
+     "start": 2389.3,
+     "end": 2393.1,
+     "text": "Wow! Oh my gosh! So cute! Super cute!"
+    },
+    {
      "start": 2393.2,
      "end": 2400.23,
      "text": "Pol and Mai... and you've drawn\nsome surprising pairings too!"
@@ -1095,12 +1100,12 @@
     {
      "start": 2847.85,
      "end": 2851.29,
-     "text": "Seriously, my shoelace had come undone,"
+     "text": "My shoelace came undone during the show,"
     },
     {
      "start": 2851.33,
      "end": 2855.52,
-     "text": "and someone told me! I got a\nhand and went to tie it back up."
+     "text": "and the audience told me. \"Your shoelace!\""
     },
     {
      "start": 2855.52,
@@ -1595,7 +1600,7 @@
     {
      "start": 3298.75,
      "end": 3302.36,
-     "text": "Miracle... Yeah. How grown-up!"
+     "text": "Surprisingly grown-up! Yeah, very mature."
     },
     {
      "start": 3302.36,
@@ -1605,7 +1610,7 @@
     {
      "start": 3307.44,
      "end": 3315.75,
-     "text": "But it could be anything.\nI'd love to try an udon shortcake!"
+     "text": "But anything's good. I'd love\nto try a classic shortcake!"
     },
     {
      "start": 3315.75,
@@ -1869,8 +1874,8 @@
     },
     {
      "start": 3530.24,
-     "end": 3533.24,
-     "text": "Oh, this one, right?\nNumber six, we'll do it!"
+     "end": 3532.84,
+     "text": "Oh, this one, right? Number six."
     },
     {
      "start": 3533.88,
@@ -2055,7 +2060,7 @@
     {
      "start": 3730.51,
      "end": 3734.81,
-     "text": "Even better, for sure.\nHanabi-chan's a bit like a bee..."
+     "text": "Floating like a butterfly!\nAnd Hanabi-chan's kind of like a bee..."
     },
     {
      "start": 3734.81,
@@ -2130,7 +2135,7 @@
     {
      "start": 3796.88,
      "end": 3800.01,
-     "text": "True. So then Miracle-chan's cast..."
+     "text": "True. So then let's\nhave Miracle-chan judge."
     },
     {
      "start": 3800.01,
@@ -2171,6 +2176,11 @@
      "start": 3831.0,
      "end": 3832.32,
      "text": "That's true."
+    },
+    {
+     "start": 3832.4,
+     "end": 3835.2,
+     "text": "Being so good at drawing and all..."
     },
     {
      "start": 3835.34,
@@ -2290,12 +2300,17 @@
     {
      "start": 3971.4,
      "end": 3977.34,
-     "text": "It's so soon! Are you\nready? You're fine..."
+     "text": "I passed it on! You keep saying that.\nIs that your new thing? \"It's okay,"
     },
     {
      "start": 3977.38,
      "end": 3979.28,
-     "text": "Don't worry."
+     "text": "don't worry.\""
+    },
+    {
+     "start": 3979.4,
+     "end": 3981.4,
+     "text": "And Shion-chan."
     },
     {
      "start": 3982.96,
@@ -2330,7 +2345,7 @@
     {
      "start": 4009.51,
      "end": 4011.59,
-     "text": "Ahhh, nice!"
+     "text": "Aww, so cute!"
     },
     {
      "start": 4011.87,
@@ -2768,6 +2783,21 @@
      "text": "Embarrassed? A little shy?\nThank you. Behind the scenes..."
     },
     {
+     "start": 4448.7,
+     "end": 4451.2,
+     "text": "Any behind-the-scenes stories? Oh, yes."
+    },
+    {
+     "start": 4451.3,
+     "end": 4455.6,
+     "text": "When it came to shooting\nPolka-chan as Polka-chan,"
+    },
+    {
+     "start": 4455.7,
+     "end": 4460.9,
+     "text": "I was pretty nervous at first,\nand my face was all stiff,"
+    },
+    {
      "start": 4461.0,
      "end": 4465.96,
      "text": "During the shoot, they asked me to try"
@@ -2895,12 +2925,12 @@
     {
      "start": 4596.28,
      "end": 4599.88,
-     "text": "Cute! Let's braid!"
+     "text": "Cute! Let's do a MiraNori!"
     },
     {
      "start": 4600.24,
      "end": 4605.44,
-     "text": "Let's do braids! Not braiding? Oh, we did."
+     "text": "Let's do MiraNori!\nNot doing it? Oh, I did."
     },
     {
      "start": 4610.04,
@@ -2950,7 +2980,7 @@
     {
      "start": 4665.68,
      "end": 4670.28,
-     "text": "Still on the braids!\nCan't see it yet. Not yet..."
+     "text": "Still on about MiraNori!\nCan't see it yet. Not yet..."
     },
     {
      "start": 4671.92,
@@ -2990,7 +3020,12 @@
     {
      "start": 4749.76,
      "end": 4751.56,
-     "text": "Ikizu..."
+     "text": "Ikizulive Club 1st LIVE,"
+    },
+    {
+     "start": 4751.7,
+     "end": 4753.9,
+     "text": "\"What is my L?\""
     },
     {
      "start": 4753.96,
@@ -4459,6 +4494,11 @@
      "text": "イラストを見ていきましょう。"
     },
     {
+     "start": 2389.3,
+     "end": 2393.1,
+     "text": "わー！やばい！かわいい！めっちゃかわいい！"
+    },
+    {
      "start": 2393.2,
      "end": 2400.23,
      "text": "ポルマイポイポンかい、\nなんかね意外なカップリングしてくださって"
@@ -4946,12 +4986,12 @@
     {
      "start": 2847.85,
      "end": 2851.29,
-     "text": "ホンマ靴紐が解けてしまって、本当それを"
+     "text": "本番で靴紐が解けてしまって、それをお客さんに"
     },
     {
      "start": 2851.33,
      "end": 2855.52,
-     "text": "本当に教えていただいて、靴紐を、\n誰かに貸してもらって結んできました。"
+     "text": "教えていただいて、靴紐って言われて、"
     },
     {
      "start": 2855.52,
@@ -5446,7 +5486,7 @@
     {
      "start": 3298.75,
      "end": 3302.36,
-     "text": "ミラクル。そう。大人だね。"
+     "text": "意外と大人っぽい。そう。大人だね。"
     },
     {
      "start": 3302.36,
@@ -5456,7 +5496,7 @@
     {
      "start": 3307.44,
      "end": 3315.75,
-     "text": "でもね、何でもそうです。おうどんの\nショートケーキみたいなのぜひ食べてみたいなと"
+     "text": "でもね、何でもそうです。\n王道のショートケーキみたいなのぜひ食べてみたいなと"
     },
     {
      "start": 3315.75,
@@ -5720,8 +5760,8 @@
     },
     {
      "start": 3530.24,
-     "end": 3533.24,
-     "text": "え、これでしょ？6番やるよ、早見"
+     "end": 3532.84,
+     "text": "え、これでしょ？6番。"
     },
     {
      "start": 3533.88,
@@ -5906,7 +5946,7 @@
     {
      "start": 3730.51,
      "end": 3734.81,
-     "text": "とそのよりもいい。確かに花火ちゃんちょっとね蜂"
+     "text": "と、蝶のように舞い。確かに花火ちゃんちょっとね蜂"
     },
     {
      "start": 3734.81,
@@ -5981,7 +6021,7 @@
     {
      "start": 3796.88,
      "end": 3800.01,
-     "text": "確かに。やっぱじゃあミラクルちゃんキャスト"
+     "text": "確かに。やっぱじゃあミラクルちゃんに評価してもらって"
     },
     {
      "start": 3800.01,
@@ -6022,6 +6062,11 @@
      "start": 3831.0,
      "end": 3832.32,
      "text": "それはそう。恥し"
+    },
+    {
+     "start": 3832.4,
+     "end": 3835.2,
+     "text": "イラスト上手だからさ。"
     },
     {
      "start": 3835.34,
@@ -6141,12 +6186,17 @@
     {
      "start": 3971.4,
      "end": 3977.34,
-     "text": "すぐだよ、もうすぐと言う。\nそれはまってんの？この大丈夫。ちゃん"
+     "text": "渡したからね。ずっと言う。\nそれハマってんの？この「大丈夫。ちゃん"
     },
     {
      "start": 3977.38,
      "end": 3979.28,
-     "text": "て。安心して。"
+     "text": "と安心して」。"
+    },
+    {
+     "start": 3979.4,
+     "end": 3981.4,
+     "text": "シオンちゃん。"
     },
     {
      "start": 3982.96,
@@ -6181,7 +6231,7 @@
     {
      "start": 4009.51,
      "end": 4011.59,
-     "text": "ああああああ、いい。"
+     "text": "ああ、かわいい。"
     },
     {
      "start": 4011.87,
@@ -6619,6 +6669,21 @@
      "text": "恥ずかしいの？ちょっと恥ずかしい。\n可愛い？ありがとうございます。撮影の裏"
     },
     {
+     "start": 4448.7,
+     "end": 4451.2,
+     "text": "裏話あるだって。あ、そう。"
+    },
+    {
+     "start": 4451.3,
+     "end": 4455.6,
+     "text": "ポルカちゃんをポルカちゃんと\nして撮影するってなった時に"
+    },
+    {
+     "start": 4455.7,
+     "end": 4460.9,
+     "text": "結構最初の方は緊張していて、顔が固まってたんですけど"
+    },
+    {
      "start": 4461.0,
      "end": 4465.96,
      "text": "んですけど、あの、その撮影の\n時にあの表情でちょっとやってみて"
@@ -6746,12 +6811,12 @@
     {
      "start": 4596.28,
      "end": 4599.88,
-     "text": "お、可愛い。三つ編みしよう。"
+     "text": "お、可愛い。ミラノリしよう。"
     },
     {
      "start": 4600.24,
      "end": 4605.44,
-     "text": "三つ編みしようね。三つ編みしない。しちゃった。"
+     "text": "ミラノリしようね。ミラノリしない。しちゃった。"
     },
     {
      "start": 4610.04,
@@ -6801,7 +6866,7 @@
     {
      "start": 4665.68,
      "end": 4670.28,
-     "text": "まだ三つ編みの話。まだ見れない。まだ見ない。"
+     "text": "まだミラノリの話。まだ見れない。まだ見ない。"
     },
     {
      "start": 4671.92,
@@ -6841,7 +6906,12 @@
     {
      "start": 4749.76,
      "end": 4751.56,
-     "text": "いきづ"
+     "text": "いきづらい部ファーストライブ"
+    },
+    {
+     "start": 4751.7,
+     "end": 4753.9,
+     "text": "「What is my L?」"
     },
     {
      "start": 4753.96,
