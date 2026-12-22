@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T09:05:55Z",
+ "reviewedAt": "2026-12-22T12:42:44Z",
  "tracks": [
   {
    "language": "en",
@@ -1705,7 +1705,7 @@
     {
      "start": 4032.27,
      "end": 4036.83,
-     "text": "Also, the must-see Mai-Mai\nmode and Asakusa Guilty..."
+     "text": "Also, Hissatsu Mai-Mai\nMode and Asakusa Guilty..."
     },
     {
      "start": 4049.3,
@@ -5631,7 +5631,7 @@
     {
      "start": 4032.27,
      "end": 4036.83,
-     "text": "あとはね、必殺マイマイモードと浅草ギルティー。"
+     "text": "あとはね、ひっさつマイマイモードと浅草ギルティー。"
     },
     {
      "start": 4049.3,
