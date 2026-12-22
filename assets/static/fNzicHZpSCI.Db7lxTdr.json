@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T16:37:35Z",
+ "reviewedAt": "2026-12-22T20:49:16Z",
  "tracks": [
   {
    "language": "en",
@@ -16,6 +16,11 @@
      "start": 2105.36,
      "end": 2110.28,
      "text": "Nice to see you all!"
+    },
+    {
+     "start": 2110.4,
+     "end": 2115.3,
+     "text": "There's kind of a gap. Yeah.\nOkay, IkizuLIVE stream!"
     },
     {
      "start": 2115.42,
@@ -1465,12 +1470,12 @@
     {
      "start": 3261.61,
      "end": 3264.99,
-     "text": "Yes, thank you!"
+     "text": "and in that part I do the same step too,"
     },
     {
      "start": 3264.99,
      "end": 3266.9,
-     "text": "I'm doing that move myself."
+     "text": "so I actually do stuff like that,"
     },
     {
      "start": 3266.9,
@@ -2021,6 +2026,11 @@
      "start": 3674.72,
      "end": 3678.59,
      "text": "it's their first time,\nand they're her senpai, after all."
+    },
+    {
+     "start": 3678.7,
+     "end": 3683.3,
+     "text": "Not that we really have a\nsenpai-kohai thing, though."
     },
     {
      "start": 3683.43,
@@ -2915,7 +2925,7 @@
     {
      "start": 4449.35,
      "end": 4456.99,
-     "text": "where each of them lives, so,\nyeah, the places they each live,"
+     "text": "and since they all live in different\nplaces, their own neighborhoods,"
     },
     {
      "start": 4456.99,
@@ -3001,6 +3011,11 @@
      "start": 4537.72,
      "end": 4543.0,
      "text": "are you saying that to Oyuki? You're\ntelling Yuki! Right now, huh. I see."
+    },
+    {
+     "start": 4543.1,
+     "end": 4547.9,
+     "text": "So that's how it is.\nAs for me, personally,"
     },
     {
      "start": 4547.97,
@@ -3245,12 +3260,12 @@
     {
      "start": 4790.41,
      "end": 4797.95,
-     "text": "Dou-Da? DOING! and REGAIN AGAIN LLLLOVE,\nout early now, are double A-sides,"
+     "text": "Besides the double A-sides out early,\nDou-Da? DOING! and REGAIN AGAIN LLLLOVE,"
     },
     {
      "start": 4797.95,
      "end": 4804.21,
-     "text": "and with SUPER SUMMER\nSENSATION!! included,"
+     "text": "SUPER SUMMER SENSATION!! is on it as a\ncoupling song. And including that one,"
     },
     {
      "start": 4804.21,
@@ -3425,7 +3440,7 @@
     {
      "start": 4969.26,
      "end": 4973.68,
-     "text": "Goods! Let's get hyped!"
+     "text": "We're gonna get things hyped!"
     },
     {
      "start": 4974.0,
@@ -3500,12 +3515,12 @@
     {
      "start": 5049.6,
      "end": 5055.82,
-     "text": "Wow, amazing! So, so cute. This is wild.\nSeriously, everyone, really buy..."
+     "text": "Wow! So, so cute. This is wild. Seriously,\neveryone, you should really buy this!"
     },
     {
      "start": 5055.82,
      "end": 5061.44,
-     "text": "These real ones are so cute\nI wanna take them home!"
+     "text": "Can't I take this home?\nIt's so cute I seriously want to!"
     },
     {
      "start": 5061.44,
@@ -3925,7 +3940,7 @@
     {
      "start": 5446.45,
      "end": 5451.51,
-     "text": "you can see the color. That kind of..."
+     "text": "that's so... wow.\nIt really does look super good!"
     },
     {
      "start": 5451.53,
@@ -4155,7 +4170,7 @@
     {
      "start": 5659.78,
      "end": 5664.78,
-     "text": "right on cue. I was kinda worried,\nbut happy. So happy, I was so happy!"
+     "text": "and look into it! I was simply\nhappy. So happy, so, so happy!"
     },
     {
      "start": 5665.45,
@@ -4487,6 +4502,11 @@
      "start": 2105.36,
      "end": 2110.28,
      "text": "よろしくお願いします。よろしくお願いします。"
+    },
+    {
+     "start": 2110.4,
+     "end": 2115.3,
+     "text": "なんか余白が。そう。はい、イキヅLIVE配信。"
     },
     {
      "start": 2115.42,
@@ -5936,7 +5956,7 @@
     {
      "start": 3261.61,
      "end": 3264.99,
-     "text": "はい、よろしくお願いします。"
+     "text": "そこで私も同じステップをしてるんですが、"
     },
     {
      "start": 3264.99,
@@ -6492,6 +6512,11 @@
      "start": 3674.72,
      "end": 3678.59,
      "text": "やっぱ初めですから。先輩ですからね。"
+    },
+    {
+     "start": 3678.7,
+     "end": 3683.3,
+     "text": "先輩後輩ないですけどね、あんまりそうなんですけどね。"
     },
     {
      "start": 3683.43,
@@ -7386,7 +7411,7 @@
     {
      "start": 4449.35,
      "end": 4456.99,
-     "text": "それぞれの住んでる場所をとなんで、\nやっぱそれぞれの住んでる場所を、ま、ち"
+     "text": "やっぱりそれぞれ住んでる場所が違うって\nことなんで、それぞれの住んでる場所を、"
     },
     {
      "start": 4456.99,
@@ -7472,6 +7497,11 @@
      "start": 4537.72,
      "end": 4543.0,
      "text": "それはおゆきに言ってんの?雪に言ってんだ。\n今にそうね。なるほどね。"
+    },
+    {
+     "start": 4543.1,
+     "end": 4547.9,
+     "text": "そういう感じでございます。私は結構個人的に"
     },
     {
      "start": 4547.97,
@@ -7716,12 +7746,12 @@
     {
      "start": 4790.41,
      "end": 4797.95,
-     "text": "現在先行配信中のDou-Da? DOING!と\nREGAIN AGAIN LLLLOVEの両A面曲としてスーパーサマーセンセー"
+     "text": "現在先行配信中のDou-Da? DOING!と\nREGAIN AGAIN LLLLOVEの両A面楽曲に加え、"
     },
     {
      "start": 4797.95,
      "end": 4804.21,
-     "text": "両A面SUPER SUMMER SENSATION!!を\n含む"
+     "text": "カップリング曲としてSUPER SUMMER SENSATION!!も\n収録されています。そして先日それを含む"
     },
     {
      "start": 4804.21,
@@ -7896,7 +7926,7 @@
     {
      "start": 4969.26,
      "end": 4973.68,
-     "text": "グッズ盛り上げていきますよ。"
+     "text": "盛り上げていきますよ。"
     },
     {
      "start": 4974.0,
@@ -7971,12 +8001,12 @@
     {
      "start": 5049.6,
      "end": 5055.82,
-     "text": "え、すごい。え、めっちゃめっちゃ可愛い。\nこれやばいわ。マジでみんなさ、本当にこれ買っ"
+     "text": "え、すごい。めっちゃ可愛い。これやばいわ。\nマジでみんなさ、本当にこれ買った方がいいよ。"
     },
     {
      "start": 5055.82,
      "end": 5061.44,
-     "text": "実物に持って帰りたいぐらい\n可愛いんですけどいいんですけど。"
+     "text": "これ持って帰っちゃだめ？\n本当に持って帰りたいぐらい可愛いんですけど。"
     },
     {
      "start": 5061.44,
@@ -8396,7 +8426,7 @@
     {
      "start": 5446.45,
      "end": 5451.51,
-     "text": "色が見えるねそういう"
+     "text": "そういうすごい。確かにすごいいい感じだよ、これ。"
     },
     {
      "start": 5451.53,
@@ -8626,7 +8656,7 @@
     {
      "start": 5659.78,
      "end": 5664.78,
-     "text": "ちょうどしてくれて、なんかちょっと心配で\n嬉しくて。めっちゃ嬉しかった、嬉しかった。"
+     "text": "調査してくれて、なんかちょっとシンプルに\n嬉しくて。めっちゃ嬉しかった、嬉しかった。"
     },
     {
      "start": 5665.45,
