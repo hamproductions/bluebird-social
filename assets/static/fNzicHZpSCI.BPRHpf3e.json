@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T09:28:17Z",
+ "reviewedAt": "2026-12-22T13:13:20Z",
  "tracks": [
   {
    "language": "en",
@@ -78,9 +78,14 @@
      "text": "Let's keep it fun and bright,\nCall me!!! style. Sorry if we flub!"
     },
     {
-     "start": 2226.31,
-     "end": 2227.79,
-     "text": "Nice to meet you!"
+     "start": 2226.43,
+     "end": 2228.81,
+     "text": "Enjoy Mii's smile!"
+    },
+    {
+     "start": 2229.43,
+     "end": 2231.58,
+     "text": "Good evening, everyone! I'm"
     },
     {
      "start": 2278.55,
@@ -308,6 +313,56 @@
      "text": "This is dangerous. It's way too cute!"
     },
     {
+     "start": 2536.99,
+     "end": 2540.77,
+     "text": "Let's get the livestream started! Ready,"
+    },
+    {
+     "start": 2540.81,
+     "end": 2544.87,
+     "text": "go! Ikizulive Club! LOVELIVE! BLUEBIRD!"
+    },
+    {
+     "start": 2545.49,
+     "end": 2553.89,
+     "text": "Ikizulive Club! Growing!\nCall me!!! right now!"
+    },
+    {
+     "start": 2555.25,
+     "end": 2557.25,
+     "text": "Ready,"
+    },
+    {
+     "start": 2560.89,
+     "end": 2564.07,
+     "text": "start! Ride the momentum!\nBluff our way through! And start!"
+    },
+    {
+     "start": 2564.11,
+     "end": 2566.73,
+     "text": "What is this?"
+    },
+    {
+     "start": 2569.45,
+     "end": 2573.67,
+     "text": "That's huge. How are you matching\nthe numbers? Good question."
+    },
+    {
+     "start": 2573.97,
+     "end": 2576.19,
+     "text": "Okay, here's our first segment."
+    },
+    {
+     "start": 2576.23,
+     "end": 2579.03,
+     "text": "Let's report the club's latest activities!"
+    },
+    {
+     "start": 2579.07,
+     "end": 2582.21,
+     "text": "Ready, Ikizulive Club! Activity Report!"
+    },
+    {
      "start": 2604.78,
      "end": 2606.66,
      "text": "Congratulations!"
@@ -381,6 +436,21 @@
      "start": 2656.62,
      "end": 2657.82,
      "text": "Thank you!"
+    },
+    {
+     "start": 2683.83,
+     "end": 2686.01,
+     "text": "How was the year? You haven't looked up?"
+    },
+    {
+     "start": 2686.03,
+     "end": 2688.77,
+     "text": "Not once? You haven't\nlooked at the sky all year?"
+    },
+    {
+     "start": 2689.47,
+     "end": 2690.95,
+     "text": "So it went by fast?"
     },
     {
      "start": 2691.03,
@@ -596,6 +666,11 @@
      "start": 2884.43,
      "end": 2888.51,
      "text": "were released.\nDid everyone watch them? Ah,"
+    },
+    {
+     "start": 2889.76,
+     "end": 2895.7,
+     "text": "Oh, they say they watched it!\nThey watched it!"
     },
     {
      "start": 2897.9,
@@ -1553,6 +1628,41 @@
      "text": "as the straight man is funny too.\nThat was fun, huh? Was it fun?"
     },
     {
+     "start": 3704.95,
+     "end": 3710.23,
+     "text": "I watched it so much! She's got such a\ncute face, but it's a bit troubled too,"
+    },
+    {
+     "start": 3710.23,
+     "end": 3713.75,
+     "text": "like she's kinda...\nYeah, she's waiting, but"
+    },
+    {
+     "start": 3719.44,
+     "end": 3723.19,
+     "text": "Yeah. \"Tomorrow I'll Fall\nin Love with a T. rex,\""
+    },
+    {
+     "start": 3723.19,
+     "end": 3727.45,
+     "text": "what kind of movie is\nthat? I'm so curious!"
+    },
+    {
+     "start": 3727.71,
+     "end": 3732.17,
+     "text": "I wanna see it! So will you listen\nto me talk about it for three hours?"
+    },
+    {
+     "start": 3734.85,
+     "end": 3736.69,
+     "text": "While doing something else,"
+    },
+    {
+     "start": 3737.71,
+     "end": 3741.95,
+     "text": "I'll listen. I'll have it on."
+    },
+    {
      "start": 3754.52,
      "end": 3756.88,
      "text": "From YNR-san."
@@ -2019,8 +2129,28 @@
     },
     {
      "start": 4235.59,
-     "end": 4238.37,
-     "text": "did you notice? Did you notice?"
+     "end": 4237.73,
+     "text": "Did you notice?"
+    },
+    {
+     "start": 4237.77,
+     "end": 4240.45,
+     "text": "So? What could it have been?"
+    },
+    {
+     "start": 4244.01,
+     "end": 4246.99,
+     "text": "Noriko picked up on it and\nsuggested it. That's right."
+    },
+    {
+     "start": 4247.03,
+     "end": 4250.81,
+     "text": "And Miracle gave it such a lovely name."
+    },
+    {
+     "start": 4253.23,
+     "end": 4256.3,
+     "text": "Lovely, a genius! Yeah. It's wonderful."
     },
     {
      "start": 4269.43,
@@ -2869,13 +2999,48 @@
     },
     {
      "start": 5378.4,
-     "end": 5380.18,
-     "text": "You get it, right? You get it?"
+     "end": 5379.92,
+     "text": "You get it, right?"
     },
     {
-     "start": 5423.56,
-     "end": 5426.52,
-     "text": "There's a wing here. On the arm part,"
+     "start": 5380.1,
+     "end": 5383.34,
+     "text": "It's so amazing. Okay, so,"
+    },
+    {
+     "start": 5400.74,
+     "end": 5403.64,
+     "text": "Look, the last one!\nIt's so cute! It's all sparkly."
+    },
+    {
+     "start": 5403.68,
+     "end": 5406.04,
+     "text": "Sparkly, and the back is fun too."
+    },
+    {
+     "start": 5406.04,
+     "end": 5410.64,
+     "text": "Oh, there's something\nyou might notice here."
+    },
+    {
+     "start": 5410.68,
+     "end": 5414.12,
+     "text": "Can you tell, everyone?\nDo you know where this is from?"
+    },
+    {
+     "start": 5414.16,
+     "end": 5418.76,
+     "text": "This is the very end. Yes, the very\nlast part of the MV. Right here!"
+    },
+    {
+     "start": 5418.8,
+     "end": 5420.64,
+     "text": "There's an icon too. Nice."
+    },
+    {
+     "start": 5420.68,
+     "end": 5424.08,
+     "text": "The sparkles are so cute,\nreally. Super cute."
     },
     {
      "start": 5427.16,
@@ -3091,6 +3256,36 @@
      "start": 5660.74,
      "end": 5664.88,
      "text": "I was kinda worried but happy.\nSo happy, I was so happy."
+    },
+    {
+     "start": 5671.35,
+     "end": 5677.61,
+     "text": "We'd love you to be all \"L High student!\"\nYeah, this is what's good, really."
+    },
+    {
+     "start": 5677.71,
+     "end": 5681.43,
+     "text": "This is the good part! Yeah, it is."
+    },
+    {
+     "start": 5681.43,
+     "end": 5684.93,
+     "text": "This is what's great.\nShort and sweet is best."
+    },
+    {
+     "start": 5684.97,
+     "end": 5689.55,
+     "text": "Right, it's easy to get. Yeah,\nit just says \"L High student!\""
+    },
+    {
+     "start": 5689.65,
+     "end": 5694.37,
+     "text": "\"L High student! L High student!\nLet's go!\" It really fires you up."
+    },
+    {
+     "start": 5695.03,
+     "end": 5696.47,
+     "text": "Doesn't it? Yeah. Look!"
     },
     {
      "start": 5697.83,
@@ -3394,9 +3589,14 @@
      "text": "コールミーらしく楽しく明るくやっていきたいと\n思います　噛んでもすみません　よろしく"
     },
     {
-     "start": 2226.31,
-     "end": 2227.79,
-     "text": "お願いしますみーの笑"
+     "start": 2226.43,
+     "end": 2228.81,
+     "text": "みーの笑顔　召し上がれ"
+    },
+    {
+     "start": 2229.43,
+     "end": 2231.58,
+     "text": "みなさんこんばんは　金澤"
     },
     {
      "start": 2278.55,
@@ -3624,6 +3824,56 @@
      "text": "やばいですね可愛すぎますね"
     },
     {
+     "start": 2536.99,
+     "end": 2540.77,
+     "text": "早速生放送を始めていきましょう　せーの"
+    },
+    {
+     "start": 2540.81,
+     "end": 2544.87,
+     "text": "いきづらい部！ LOVELIVE! BLUEBIRD"
+    },
+    {
+     "start": 2545.49,
+     "end": 2553.89,
+     "text": "いきづらい部！成長中！今すぐこーるみー!!!"
+    },
+    {
+     "start": 2555.25,
+     "end": 2557.25,
+     "text": "せーの"
+    },
+    {
+     "start": 2560.89,
+     "end": 2564.07,
+     "text": "スタート勢いでいけ　勢いで\nごまかせせーのね、スタート!"
+    },
+    {
+     "start": 2564.11,
+     "end": 2566.73,
+     "text": "なにこれ?"
+    },
+    {
+     "start": 2569.45,
+     "end": 2573.67,
+     "text": "あれでかいよ。どうやって番号合わせてんの?確かに。"
+    },
+    {
+     "start": 2573.97,
+     "end": 2576.19,
+     "text": "はい、最初のコーナーはこちら。"
+    },
+    {
+     "start": 2576.23,
+     "end": 2579.03,
+     "text": "いきづらい部の最新の活動を報告しよう"
+    },
+    {
+     "start": 2579.07,
+     "end": 2582.21,
+     "text": "せーの、いきづらい部、活動報告!"
+    },
+    {
      "start": 2604.78,
      "end": 2606.66,
      "text": "おめでとうございます"
@@ -3697,6 +3947,21 @@
      "start": 2656.62,
      "end": 2657.82,
      "text": "ありがとうございます。"
+    },
+    {
+     "start": 2683.83,
+     "end": 2686.01,
+     "text": "1年間どうでしたか? 1年間　空見てないの?"
+    },
+    {
+     "start": 2686.03,
+     "end": 2688.77,
+     "text": "1年間空見てないの?1年間空\n見てないの?1年間空見てないの?"
+    },
+    {
+     "start": 2689.47,
+     "end": 2690.95,
+     "text": "早かったねってこと?"
     },
     {
      "start": 2691.03,
@@ -3912,6 +4177,11 @@
      "start": 2884.43,
      "end": 2888.51,
      "text": "公開されましたみなさん見てくれましたか?あ、"
+    },
+    {
+     "start": 2889.76,
+     "end": 2895.7,
+     "text": "あ、見たってね、見たってね。"
     },
     {
      "start": 2897.9,
@@ -4869,6 +5139,41 @@
      "text": "回るっていうのもね面白いよね楽しかったな\nあれねえ楽しかった?"
     },
     {
+     "start": 3704.95,
+     "end": 3710.23,
+     "text": "めっちゃ見たもんなんかかわいい顔も\nなんかちょっと困った顔してるけど"
+    },
+    {
+     "start": 3710.23,
+     "end": 3713.75,
+     "text": "なんかちょっと\nしてるみたいなね　そうだね　待ってるけど"
+    },
+    {
+     "start": 3719.44,
+     "end": 3723.19,
+     "text": "だねぇ　明日はティラノに恋をするって"
+    },
+    {
+     "start": 3723.19,
+     "end": 3727.45,
+     "text": "何どんな映画めっちゃ気になる私も"
+    },
+    {
+     "start": 3727.71,
+     "end": 3732.17,
+     "text": "見たいじゃあその話私に3時間して聞いてくれるの?"
+    },
+    {
+     "start": 3734.85,
+     "end": 3736.69,
+     "text": "片手間に"
+    },
+    {
+     "start": 3737.71,
+     "end": 3741.95,
+     "text": "聞くわ　聞いておく"
+    },
+    {
      "start": 3754.52,
      "end": 3756.88,
      "text": "YNRさんからいただきました"
@@ -5335,8 +5640,28 @@
     },
     {
      "start": 4235.59,
-     "end": 4238.37,
-     "text": "気づいてましたか?気づいてましたか?\n気づいてましたか?気づいてましたか?"
+     "end": 4237.73,
+     "text": "気づいてました?"
+    },
+    {
+     "start": 4237.77,
+     "end": 4240.45,
+     "text": "どうですか?何だったのか。どうですか?"
+    },
+    {
+     "start": 4244.01,
+     "end": 4246.99,
+     "text": "それを拾って、のりこが提案して。そうだね。"
+    },
+    {
+     "start": 4247.03,
+     "end": 4250.81,
+     "text": "で、なんかミラクルがね、\n素敵な。素敵な名前つけましたね。"
+    },
+    {
+     "start": 4253.23,
+     "end": 4256.3,
+     "text": "素敵な天才。そうだね。素晴らしいですね。"
     },
     {
      "start": 4269.43,
@@ -6185,13 +6510,48 @@
     },
     {
      "start": 5378.4,
-     "end": 5380.18,
-     "text": "伝わるでしょ? 伝わるでしょ? 伝わるでしょ?"
+     "end": 5379.92,
+     "text": "ま、伝わるでしょ。"
     },
     {
-     "start": 5423.56,
-     "end": 5426.52,
-     "text": "ここに羽がありますね　腕のとこに"
+     "start": 5380.1,
+     "end": 5383.34,
+     "text": "めっちゃすごい。はい、ということで。"
+    },
+    {
+     "start": 5400.74,
+     "end": 5403.64,
+     "text": "見て、最後の勝負。めっちゃ可愛い。なんかキラキラ。"
+    },
+    {
+     "start": 5403.68,
+     "end": 5406.04,
+     "text": "キラキラで、面白いですよ、後ろ。"
+    },
+    {
+     "start": 5406.04,
+     "end": 5410.64,
+     "text": "いやー、これ、ちょっと気づくことはありますね。"
+    },
+    {
+     "start": 5410.68,
+     "end": 5414.12,
+     "text": "わかります?これ皆さん。これどこかわかります?"
+    },
+    {
+     "start": 5414.16,
+     "end": 5418.76,
+     "text": "これはね。一番最後の。そう、\nMVの一番最後のとこですね。ここですよ。"
+    },
+    {
+     "start": 5418.8,
+     "end": 5420.64,
+     "text": "アイコンもあって。いいね。"
+    },
+    {
+     "start": 5420.68,
+     "end": 5424.08,
+     "text": "キラキラが可愛い、ほんとに。めっちゃ可愛い。"
     },
     {
      "start": 5427.16,
@@ -6407,6 +6767,36 @@
      "start": 5660.74,
      "end": 5664.88,
      "text": "なんかちょっと心配で嬉しくて。\nめっちゃ嬉しかった、嬉しかった。"
+    },
+    {
+     "start": 5671.35,
+     "end": 5677.61,
+     "text": "ぜひL高生って感じになっていただけたらね　そうですよ\nこれがいいんですよ　本当に"
+    },
+    {
+     "start": 5677.71,
+     "end": 5681.43,
+     "text": "これがいいんですってうんそうです"
+    },
+    {
+     "start": 5681.43,
+     "end": 5684.93,
+     "text": "これがいいんですってやっぱ簡潔でいいよね"
+    },
+    {
+     "start": 5684.97,
+     "end": 5689.55,
+     "text": "そうですね　わかりやすいですね　そうですね L高生って\n感じで"
+    },
+    {
+     "start": 5689.65,
+     "end": 5694.37,
+     "text": "L高生 L高生　行くよって感じで\nなんかあれだよね　気合入る"
+    },
+    {
+     "start": 5695.03,
+     "end": 5696.47,
+     "text": "よねそうだね見て"
     },
     {
      "start": 5697.83,

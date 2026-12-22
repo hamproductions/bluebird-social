@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T09:15:56Z",
+ "reviewedAt": "2026-12-22T13:13:19Z",
  "tracks": [
   {
    "language": "en",
@@ -481,6 +481,11 @@
      "start": 2292.15,
      "end": 2295.53,
      "text": "checkered costume, wearing it,"
+    },
+    {
+     "start": 2295.57,
+     "end": 2302.53,
+     "text": "Noriko-chan! Noriko-chan! Noriko-chaaan!\nMidori-chan too! Noriko-chan!"
     },
     {
      "start": 2305.28,
@@ -1296,6 +1301,26 @@
      "start": 3087.18,
      "end": 3090.48,
      "text": "You know, until I got up on the stage,"
+    },
+    {
+     "start": 3091.33,
+     "end": 3095.55,
+     "text": "I kept thinking, \"What if I lose\ntrack of what comes next? Aaah!\""
+    },
+    {
+     "start": 3095.59,
+     "end": 3098.73,
+     "text": "But we'd practiced so, so many times."
+    },
+    {
+     "start": 3098.77,
+     "end": 3102.59,
+     "text": "It turned out fine, didn't it? Yeah!"
+    },
+    {
+     "start": 3104.51,
+     "end": 3109.4,
+     "text": "I had so much to memorise. Right,\nand not only here, from now on too."
     },
     {
      "start": 3109.76,
@@ -3774,6 +3799,11 @@
      "text": "チェック柄のお衣装を着た。"
     },
     {
+     "start": 2295.57,
+     "end": 2302.53,
+     "text": "のりこちゃん　のりこちゃん　のりこちゃ\nーん　みどりちゃんもねー　のりこちゃん"
+    },
+    {
      "start": 2305.28,
      "end": 2309.46,
      "text": "り早速こちゃんね、イキヅライブの方を活用させて"
@@ -4587,6 +4617,26 @@
      "start": 3087.18,
      "end": 3090.48,
      "text": "なんか私ステージに立つ前までは、"
+    },
+    {
+     "start": 3091.33,
+     "end": 3095.55,
+     "text": "ほうがわからなくなっちゃうんじゃないかああああ\nあってしまったんだけど"
+    },
+    {
+     "start": 3095.59,
+     "end": 3098.73,
+     "text": "でもいっぱい練習重ねてきたって言う"
+    },
+    {
+     "start": 3098.77,
+     "end": 3102.59,
+     "text": "大丈夫だったねええええええ"
+    },
+    {
+     "start": 3104.51,
+     "end": 3109.4,
+     "text": "何覚えたからねそうですここだけじゃなくてねこれから"
     },
     {
      "start": 3109.76,

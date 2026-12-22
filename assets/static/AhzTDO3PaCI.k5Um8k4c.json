@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T09:28:28Z",
+ "reviewedAt": "2026-12-22T13:13:20Z",
  "tracks": [
   {
    "language": "en",
@@ -219,13 +219,43 @@
     },
     {
      "start": 2151.24,
-     "end": 2152.44,
-     "text": "Hello!"
+     "end": 2154.3,
+     "text": "That was sudden! Sorry about that."
     },
     {
-     "start": 2173.24,
-     "end": 2175.02,
-     "text": "Thanks for having me!"
+     "start": 2154.36,
+     "end": 2157.4,
+     "text": "I got a little too excited there,"
+    },
+    {
+     "start": 2157.86,
+     "end": 2162.68,
+     "text": "but it's been a while since my last\nstream, so I was really nervous,"
+    },
+    {
+     "start": 2162.72,
+     "end": 2165.12,
+     "text": "all fidgety, but then Shake-chan... huh?"
+    },
+    {
+     "start": 2165.16,
+     "end": 2168.06,
+     "text": "she helped me relax, so..."
+    },
+    {
+     "start": 2169.16,
+     "end": 2172.12,
+     "text": "I don't think you're wrong. Not wrong!"
+    },
+    {
+     "start": 2172.16,
+     "end": 2174.64,
+     "text": "It's the start of the school year,"
+    },
+    {
+     "start": 2174.68,
+     "end": 2178.08,
+     "text": "and I'll do my best to bring\nyou a fun time. Glad to be here!"
     },
     {
      "start": 2183.66,
@@ -1959,8 +1989,18 @@
     },
     {
      "start": 3904.07,
-     "end": 3908.03,
+     "end": 3908.49,
      "text": "Hmm, was it like that?"
+    },
+    {
+     "start": 3913.51,
+     "end": 3919.55,
+     "text": "The part where they lean in and signal\neach other with a smile, well, first,"
+    },
+    {
+     "start": 3923.91,
+     "end": 3930.61,
+     "text": "how did it go? Thank you! We can\nwatch it again. Let's check this one."
     },
     {
      "start": 3932.83,
@@ -2116,6 +2156,26 @@
      "start": 4111.88,
      "end": 4116.18,
      "text": "and open out, pairing\nup and wrapping it up."
+    },
+    {
+     "start": 4116.95,
+     "end": 4122.33,
+     "text": "They lean in and give this big grin.\nYour eyes meet there, right?"
+    },
+    {
+     "start": 4130.29,
+     "end": 4136.69,
+     "text": "We always do it. Yeah,\nour eyes do meet. Yeah, that"
+    },
+    {
+     "start": 4136.69,
+     "end": 4140.75,
+     "text": "part, our eyes always meet. Yeah, it's my"
+    },
+    {
+     "start": 4142.37,
+     "end": 4147.29,
+     "text": "favorite! Shall we move on?\nWe'd just keep going forever."
     },
     {
      "start": 4155.72,
@@ -4045,13 +4105,43 @@
     },
     {
      "start": 2151.24,
-     "end": 2152.44,
-     "text": "よろしく"
+     "end": 2154.3,
+     "text": "急に来た。失礼しました。"
     },
     {
-     "start": 2173.24,
-     "end": 2175.02,
-     "text": "おねがいします!"
+     "start": 2154.36,
+     "end": 2157.4,
+     "text": "ちょっとテンションが上がってしまってましたけど、"
+    },
+    {
+     "start": 2157.86,
+     "end": 2162.68,
+     "text": "久しぶりの生放送なのですごい不安もあったんですけど、"
+    },
+    {
+     "start": 2162.72,
+     "end": 2165.12,
+     "text": "そわそわとかでもシャケちゃんがなんか、え?"
+    },
+    {
+     "start": 2165.16,
+     "end": 2168.06,
+     "text": "和ませてくれたので、"
+    },
+    {
+     "start": 2169.16,
+     "end": 2172.12,
+     "text": "間違ってないみたいだよ。間違ってない。"
+    },
+    {
+     "start": 2172.16,
+     "end": 2174.64,
+     "text": "新学期の季節ですけども、"
+    },
+    {
+     "start": 2174.68,
+     "end": 2178.08,
+     "text": "楽しい時間をお届けできるように\n頑張ります。よろしくお願いします。"
     },
     {
      "start": 2183.66,
@@ -5785,8 +5875,18 @@
     },
     {
      "start": 3904.07,
-     "end": 3908.03,
+     "end": 3908.49,
      "text": "うーん　そうだったっけ"
+    },
+    {
+     "start": 3913.51,
+     "end": 3919.55,
+     "text": "ちゃんがのせちゃんに肩を寄せて、\nお互いに笑顔で合図するところは　もう　まず"
+    },
+    {
+     "start": 3923.91,
+     "end": 3930.61,
+     "text": "どうだっけ　ありがとうございます　もう\n一回見れるね　確認しましょう　これは"
     },
     {
      "start": 3932.83,
@@ -5942,6 +6042,26 @@
      "start": 4111.88,
      "end": 4116.18,
      "text": "開くとこ一人ペアで巻いていこう"
+    },
+    {
+     "start": 4116.95,
+     "end": 4122.33,
+     "text": "肩を寄せて　にかって笑ってくれるんだ\nよね　あそこ　目合ってるよねー"
+    },
+    {
+     "start": 4130.29,
+     "end": 4136.69,
+     "text": "いつもね　やってるし　そうだ\nね　目合ってるね　うん　あの"
+    },
+    {
+     "start": 4136.69,
+     "end": 4140.75,
+     "text": "パートはいつも目合ってるね　うん　一番"
+    },
+    {
+     "start": 4142.37,
+     "end": 4147.29,
+     "text": "好きだよね次に行きましょうか\nちょっとダラダラしちゃいそうなので"
     },
     {
      "start": 4155.72,

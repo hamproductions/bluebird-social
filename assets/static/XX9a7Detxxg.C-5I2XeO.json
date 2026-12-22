@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T09:24:01Z",
+ "reviewedAt": "2026-12-22T13:13:20Z",
  "tracks": [
   {
    "language": "en",
@@ -694,8 +694,28 @@
     },
     {
      "start": 2430.83,
-     "end": 2436.03,
+     "end": 2439.97,
      "text": "it just sticks. When I first got it,\nI was like, \"What is this?\""
+    },
+    {
+     "start": 2439.97,
+     "end": 2445.77,
+     "text": "And it left such a\nstrong impression on me,"
+    },
+    {
+     "start": 2445.77,
+     "end": 2448.99,
+     "text": "so I think it's a song\nthat's fun to listen to"
+    },
+    {
+     "start": 2448.99,
+     "end": 2452.61,
+     "text": "and really gets you going.\nHmm, okay, next."
+    },
+    {
+     "start": 2452.61,
+     "end": 2456.61,
+     "text": "For me, Dou-Da? DOING!, for Shion,"
     },
     {
      "start": 2459.0,
@@ -3638,6 +3658,11 @@
      "text": "You two are good, as expected,"
     },
     {
+     "start": 5517.15,
+     "end": 5523.07,
+     "text": "Watching the two pros do it,\nhow was the sweetness?"
+    },
+    {
      "start": 5523.73,
      "end": 5527.29,
      "text": "The sweetness was a bit,"
@@ -4450,8 +4475,28 @@
     },
     {
      "start": 2430.83,
-     "end": 2436.03,
-     "text": "覚えちゃうというか、最初に私をもらえた時に、\nあ、なんなん?みたいな。"
+     "end": 2439.97,
+     "text": "覚えちゃうという　最初に私がもらった時に"
+    },
+    {
+     "start": 2439.97,
+     "end": 2445.77,
+     "text": "ねっ　パティかそことかもねすごく印象に残ったので"
+    },
+    {
+     "start": 2445.77,
+     "end": 2448.99,
+     "text": "それぐらいなんかこう\n聞いててね楽しく盛り上がれるような"
+    },
+    {
+     "start": 2448.99,
+     "end": 2452.61,
+     "text": "曲になってるかなと思ってね　うーんいきましてはい"
+    },
+    {
+     "start": 2452.61,
+     "end": 2456.61,
+     "text": "私は Dou-Da? DOING!は\nあの　シオンにとって"
     },
     {
      "start": 2459.0,
@@ -7392,6 +7437,11 @@
      "start": 5513.99,
      "end": 5517.15,
      "text": "お二人さすがですよやはりさすが"
+    },
+    {
+     "start": 5517.15,
+     "end": 5523.07,
+     "text": "プロ2人のまいちぇを見て、甘さはどうでした?"
     },
     {
      "start": 5523.73,

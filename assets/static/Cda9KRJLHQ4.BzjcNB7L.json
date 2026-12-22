@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T09:15:44Z",
+ "reviewedAt": "2026-12-22T13:13:19Z",
  "tracks": [
   {
    "language": "en",
@@ -576,6 +576,16 @@
      "start": 2463.15,
      "end": 2467.55,
      "text": "messages to us,\nand help liven up the show!"
+    },
+    {
+     "start": 2472.55,
+     "end": 2474.31,
+     "text": "\"I've got no jokes,"
+    },
+    {
+     "start": 2474.69,
+     "end": 2478.95,
+     "text": "I'm just helping out today.\"\nYou're spoiling all of Day 1!"
     },
     {
      "start": 2482.68,
@@ -2898,6 +2908,16 @@
      "text": "Thank you!"
     },
     {
+     "start": 5010.42,
+     "end": 5013.5,
+     "text": "They had it say \"I love\" and so on,"
+    },
+    {
+     "start": 5013.54,
+     "end": 5019.6,
+     "text": "and that's right, my \"you say it\ntoo\" is in there nice and big."
+    },
+    {
      "start": 5029.39,
      "end": 5032.67,
      "text": "The phone! Right, in the chorus,\nthe phone goes ding,"
@@ -4834,18 +4854,18 @@
     },
     {
      "start": 7134.66,
-     "end": 7139.07,
-     "text": "So much in it, oh my,\nthick thick thick thick!"
+     "end": 7137.72,
+     "text": "So much in it! Oh my!\nI want to see how thick it is."
     },
     {
-     "start": 7139.07,
-     "end": 7144.37,
-     "text": "Thick thick thick thick thick thick thick!"
+     "start": 7137.72,
+     "end": 7144.0,
+     "text": "You could seriously do strength training.\nYou could work out with this!"
     },
     {
-     "start": 7145.75,
-     "end": 7147.17,
-     "text": "Thick!"
+     "start": 7144.38,
+     "end": 7148.1,
+     "text": "If you buy two or so, no,\nyou'd need about five."
     },
     {
      "start": 7188.23,
@@ -4911,6 +4931,26 @@
      "start": 7277.82,
      "end": 7282.36,
      "text": "a performance with wands."
+    },
+    {
+     "start": 7282.94,
+     "end": 7285.56,
+     "text": "They're also keys, you see."
+    },
+    {
+     "start": 7285.86,
+     "end": 7291.64,
+     "text": "That was so good, right? To open\nthe lock on someone else's heart,"
+    },
+    {
+     "start": 7291.64,
+     "end": 7294.74,
+     "text": "you first have to open the\nlock on your own, right?"
+    },
+    {
+     "start": 7295.48,
+     "end": 7300.68,
+     "text": "The backdrop got a lovely addition too,\nso I think the staging came out great."
     },
     {
      "start": 7321.87,
@@ -5697,6 +5737,16 @@
      "start": 2463.15,
      "end": 2467.55,
      "text": "私たちへのメッセージポストして\n一緒に番組を盛り上げてください"
+    },
+    {
+     "start": 2472.55,
+     "end": 2474.31,
+     "text": "ネタがないです"
+    },
+    {
+     "start": 2474.69,
+     "end": 2478.95,
+     "text": "今日はお手伝いです初日を全部話すやん"
     },
     {
      "start": 2482.68,
@@ -8019,6 +8069,16 @@
      "text": "ありがとうございます。"
     },
     {
+     "start": 5010.42,
+     "end": 5013.5,
+     "text": "i love までこう作ってくれてて"
+    },
+    {
+     "start": 5013.54,
+     "end": 5019.6,
+     "text": "私がも言え大きくやってるっていうのがそうなんです"
+    },
+    {
      "start": 5029.39,
      "end": 5032.67,
      "text": "電話出てる。そう、あそこサビはそう、\n電話ディンディン出てて"
@@ -9955,18 +10015,18 @@
     },
     {
      "start": 7134.66,
-     "end": 7139.07,
-     "text": "ほんとにたくさんいっぱい\nあらららら　厚い厚い厚い厚い厚い"
+     "end": 7137.72,
+     "text": "本当に拡散パーティーあらららら　厚さを"
     },
     {
-     "start": 7139.07,
-     "end": 7144.37,
-     "text": "厚い厚い厚い厚い厚い厚い厚い厚い\n厚い厚い厚い厚い厚い厚い厚い厚い"
+     "start": 7137.72,
+     "end": 7144.0,
+     "text": "見たいです本当に\n筋トレできるねああああああ　筋トレできる"
     },
     {
-     "start": 7145.75,
-     "end": 7147.17,
-     "text": "厚い"
+     "start": 7144.38,
+     "end": 7148.1,
+     "text": "2冊ぐらい買っちゃえば5冊ぐらいないといけません"
     },
     {
      "start": 7188.23,
@@ -10032,6 +10092,26 @@
      "start": 7277.82,
      "end": 7282.36,
      "text": "ステッキを取り入れたパフォーマンスなんですけれども"
+    },
+    {
+     "start": 7282.94,
+     "end": 7285.56,
+     "text": "鍵にもなっていまして"
+    },
+    {
+     "start": 7285.86,
+     "end": 7291.64,
+     "text": "やっぱねめっちゃよかった相手の心の鍵を開けるために"
+    },
+    {
+     "start": 7291.64,
+     "end": 7294.74,
+     "text": "まず自分の心の鍵を開くじゃないですか"
+    },
+    {
+     "start": 7295.48,
+     "end": 7300.68,
+     "text": "素敵なんか背景もさらに追加されて　素敵な\n演出にできたんじゃないかな"
     },
     {
      "start": 7321.87,
