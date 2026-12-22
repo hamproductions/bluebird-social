@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T19:05:44Z",
+ "reviewedAt": "2026-12-22T21:46:51Z",
  "tracks": [
   {
    "language": "en",
@@ -1606,6 +1606,11 @@
      "start": 3459.6,
      "end": 3463.6,
      "text": "It fits, it fits perfectly!"
+    },
+    {
+     "start": 3464.0,
+     "end": 3467.2,
+     "text": "Perfect! Thank you!"
     },
     {
      "start": 3467.44,
@@ -3471,6 +3476,16 @@
      "start": 5307.91,
      "end": 5312.7,
      "text": "Polka's ahoge is really something."
+    },
+    {
+     "start": 5321.1,
+     "end": 5323.1,
+     "text": "That startled me!"
+    },
+    {
+     "start": 5325.7,
+     "end": 5328.7,
+     "text": "I was glued to it!"
     },
     {
      "start": 5331.2,
@@ -6064,6 +6079,11 @@
      "text": "ぴったりにぴったり"
     },
     {
+     "start": 3464.0,
+     "end": 3467.2,
+     "text": "ぴったり。ありがとう。"
+    },
+    {
      "start": 3467.44,
      "end": 3471.12,
      "text": "嬉しい。ありがとう。嬉しい。うん。"
@@ -7927,6 +7947,16 @@
      "start": 5307.91,
      "end": 5312.7,
      "text": "ポルカのアホ毛がね、すごいわ。"
+    },
+    {
+     "start": 5321.1,
+     "end": 5323.1,
+     "text": "びっくりした。"
+    },
+    {
+     "start": 5325.7,
+     "end": 5328.7,
+     "text": "夢中でした。"
     },
     {
      "start": 5331.2,

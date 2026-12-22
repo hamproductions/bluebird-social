@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T21:20:20Z",
+ "reviewedAt": "2026-12-22T21:46:51Z",
  "tracks": [
   {
    "language": "en",
@@ -466,6 +466,11 @@
      "start": 2223.78,
      "end": 2230.72,
      "text": "Let's do it, with lots\nof energy! Thank you!"
+    },
+    {
+     "start": 2231.5,
+     "end": 2234.3,
+     "text": "Great work, everyone!"
     },
     {
      "start": 2235.12,
@@ -1966,6 +1971,11 @@
      "start": 3673.28,
      "end": 3675.12,
      "text": "Isn't that Oyuki?"
+    },
+    {
+     "start": 3675.2,
+     "end": 3680.5,
+     "text": "Wearing all white! So cute!"
     },
     {
      "start": 3682.08,
@@ -6059,6 +6069,11 @@
      "text": "やっていきましょう。\n元気にやっていきましょう。お願いします。"
     },
     {
+     "start": 2231.5,
+     "end": 2234.3,
+     "text": "お疲れ様です！"
+    },
+    {
      "start": 2235.12,
      "end": 2237.48,
      "text": "どういうテンション？"
@@ -7557,6 +7572,11 @@
      "start": 3673.28,
      "end": 3675.12,
      "text": "これ、お雪じゃない？"
+    },
+    {
+     "start": 3675.2,
+     "end": 3680.5,
+     "text": "白服着てる。可愛いね。"
     },
     {
      "start": 3682.08,

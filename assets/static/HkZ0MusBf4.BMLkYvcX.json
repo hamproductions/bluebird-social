@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T20:10:41Z",
+ "reviewedAt": "2026-12-22T21:46:51Z",
  "tracks": [
   {
    "language": "en",
@@ -3996,6 +3996,11 @@
      "start": 5949.16,
      "end": 5952.6,
      "text": "Ready, here it is!"
+    },
+    {
+     "start": 5959.1,
+     "end": 5963.0,
+     "text": "They're holding hands! So cute!"
     },
     {
      "start": 5968.16,
@@ -8177,6 +8182,11 @@
      "start": 5949.16,
      "end": 5952.6,
      "text": "せーの、どうぞ。"
+    },
+    {
+     "start": 5959.1,
+     "end": 5963.0,
+     "text": "手つないでる。可愛い。"
     },
     {
      "start": 5968.16,

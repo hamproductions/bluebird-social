@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T20:14:03Z",
+ "reviewedAt": "2026-12-22T21:46:51Z",
  "tracks": [
   {
    "language": "en",
@@ -556,6 +556,11 @@
      "start": 3574.05,
      "end": 3578.84,
      "text": "Doing well?\" We're going\nat it full of energy!"
+    },
+    {
+     "start": 3580.2,
+     "end": 3583.4,
+     "text": "We're full of energy!"
     },
     {
      "start": 3586.52,
@@ -5277,6 +5282,11 @@
      "start": 3574.05,
      "end": 3578.84,
      "text": "元気?」元気いっぱいでやらせていただきます。"
+    },
+    {
+     "start": 3580.2,
+     "end": 3583.4,
+     "text": "元気いっぱいでやらせていただきます。"
     },
     {
      "start": 3586.52,

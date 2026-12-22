@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T21:20:20Z",
+ "reviewedAt": "2026-12-22T21:46:50Z",
  "tracks": [
   {
    "language": "en",
@@ -3436,6 +3436,11 @@
      "start": 5164.0,
      "end": 5167.44,
      "text": "I will! Thank you."
+    },
+    {
+     "start": 5168.3,
+     "end": 5172.8,
+     "text": "I'll give it my all! Thank you so much!"
     },
     {
      "start": 5173.96,
@@ -7322,6 +7327,11 @@
      "start": 5164.0,
      "end": 5167.44,
      "text": "します。頑張ります。ありがとう。"
+    },
+    {
+     "start": 5168.3,
+     "end": 5172.8,
+     "text": "頑張ります。ありがとうございます。"
     },
     {
      "start": 5173.96,

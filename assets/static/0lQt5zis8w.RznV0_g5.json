@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T16:33:27Z",
+ "reviewedAt": "2026-12-22T21:46:50Z",
  "tracks": [
   {
    "language": "en",
@@ -468,6 +468,11 @@
      "text": "you do the two vertical lines! Ready, go!"
     },
     {
+     "start": 2839.5,
+     "end": 2843.9,
+     "text": "Okay! So, you posted art\nwith the Ikizura-e-bu tag,"
+    },
+    {
      "start": 2844.14,
      "end": 2847.89,
      "text": "We're putting illustrations up,\nso let's look through them!"
@@ -509,8 +514,48 @@
     },
     {
      "start": 2877.99,
-     "end": 2879.51,
+     "end": 2879.5,
      "text": "Thank you!"
+    },
+    {
+     "start": 2879.5,
+     "end": 2883.2,
+     "text": "Hey, so cute! Thank you for so many!"
+    },
+    {
+     "start": 2883.4,
+     "end": 2887.4,
+     "text": "And you drew these for us!"
+    },
+    {
+     "start": 2887.6,
+     "end": 2891.9,
+     "text": "So cute! Like Silent Stella,\nlike the unit song!"
+    },
+    {
+     "start": 2892.2,
+     "end": 2896.8,
+     "text": "So, once again: happy birthday, Shion!"
+    },
+    {
+     "start": 2897.1,
+     "end": 2901.0,
+     "text": "Happy birthday! Thank you!"
+    },
+    {
+     "start": 2902.0,
+     "end": 2906.9,
+     "text": "And thank you all for\nsending in so much art!"
+    },
+    {
+     "start": 2908.6,
+     "end": 2912.6,
+     "text": "Now, let's get the livestream\nstarted! Ready, go!"
+    },
+    {
+     "start": 2913.1,
+     "end": 2916.5,
+     "text": "Ikizulive Club! LOVELIVE! BLUEBIRD!"
     },
     {
      "start": 2917.21,
@@ -750,7 +795,7 @@
     {
      "start": 3135.37,
      "end": 3138.62,
-     "text": "something like that, huh."
+     "text": "would love to do something\nlike that too, huh."
     },
     {
      "start": 3138.62,
@@ -1445,7 +1490,7 @@
     {
      "start": 3739.61,
      "end": 3742.15,
-     "text": "Going by Day 1,\nI figured it'd be Suzunose."
+     "text": "From that flow,\nI figured it'd be Suzunose."
     },
     {
      "start": 3742.19,
@@ -1670,7 +1715,7 @@
     {
      "start": 3937.48,
      "end": 3940.78,
-     "text": "Yume no Tobira."
+     "text": "It was so good, right? Yeah. Me too..."
     },
     {
      "start": 3940.78,
@@ -1855,7 +1900,7 @@
     {
      "start": 4109.87,
      "end": 4113.11,
-     "text": "\"Seeing everyone liven it\nup as L High students...\""
+     "text": "But being Mai-Mai Mode,\nthey went all out on cute,"
     },
     {
      "start": 4113.14,
@@ -2638,6 +2683,11 @@
      "text": "Ahead of the live, Ikizulive\nhas some happy news for you!"
     },
     {
+     "start": 4792.1,
+     "end": 4795.0,
+     "text": "It wasn't like this in rehearsal!"
+    },
+    {
      "start": 4795.87,
      "end": 4799.85,
      "text": "Take a look! Ready, go!"
@@ -2949,8 +2999,8 @@
     },
     {
      "start": 5098.55,
-     "end": 5100.88,
-     "text": "Let's say \"school crests\" together!"
+     "end": 5100.48,
+     "text": "School crests? School crests!"
     },
     {
      "start": 5101.35,
@@ -4894,6 +4944,11 @@
      "text": "あなた縦2本やってください。せーの。"
     },
     {
+     "start": 2839.5,
+     "end": 2843.9,
+     "text": "はい、ということで、\n「いきづら絵部」をつけてポストしてくれた"
+    },
+    {
      "start": 2844.14,
      "end": 2847.89,
      "text": "イラストを飾らせていきますのでね、\nどんどん見ていきましょう。"
@@ -4935,8 +4990,48 @@
     },
     {
      "start": 2877.99,
-     "end": 2879.51,
+     "end": 2879.5,
      "text": "ありがとうございます。イキヅライ"
+    },
+    {
+     "start": 2879.5,
+     "end": 2883.2,
+     "text": "ねえ、かわいいよ。たくさんありがとうございます。"
+    },
+    {
+     "start": 2883.4,
+     "end": 2887.4,
+     "text": "描いていただいて。"
+    },
+    {
+     "start": 2887.6,
+     "end": 2891.9,
+     "text": "かわいい。サイレントステラみたいな、\nユニット曲みたいな。"
+    },
+    {
+     "start": 2892.2,
+     "end": 2896.8,
+     "text": "はい。ということで、改めて翔音、お誕生日おめでとう！"
+    },
+    {
+     "start": 2897.1,
+     "end": 2901.0,
+     "text": "おめでとう！はい。ありがとうございます。"
+    },
+    {
+     "start": 2902.0,
+     "end": 2906.9,
+     "text": "はい。ということで、皆さんたくさんの\nイラストの投稿もありがとうございます。"
+    },
+    {
+     "start": 2908.6,
+     "end": 2912.6,
+     "text": "それでは早速、生放送を始めましょう。せーの。"
+    },
+    {
+     "start": 2913.1,
+     "end": 2916.5,
+     "text": "いきづらい部！ラブライブ！ブルーバード！"
     },
     {
      "start": 2917.21,
@@ -5871,7 +5966,7 @@
     {
      "start": 3739.61,
      "end": 3742.15,
-     "text": "思って。デイワンの流れで涼ノ瀬かと思っちゃった。"
+     "text": "思って。今の流れで涼ノ瀬かと思っちゃった。"
     },
     {
      "start": 3742.19,
@@ -6096,7 +6191,7 @@
     {
      "start": 3937.48,
      "end": 3940.78,
-     "text": "夢の扉"
+     "text": "よかったよね。良かった。私も"
     },
     {
      "start": 3940.78,
@@ -6281,7 +6376,7 @@
     {
      "start": 4109.87,
      "end": 4113.11,
-     "text": "L高生として盛り上げるみんなを見て誇"
+     "text": "マイマイモードだから思い切りかわいいを"
     },
     {
      "start": 4113.14,
@@ -7064,6 +7159,11 @@
      "text": "ライブに向けてイキヅライブから\n嬉しいお知らせがあります"
     },
     {
+     "start": 4792.1,
+     "end": 4795.0,
+     "text": "リハこんなんじゃなかった！"
+    },
+    {
      "start": 4795.87,
      "end": 4799.85,
      "text": "こちらをご覧ください、せーのどうぞ"
@@ -7375,8 +7475,8 @@
     },
     {
      "start": 5098.55,
-     "end": 5100.88,
-     "text": "校章しようね。"
+     "end": 5100.48,
+     "text": "校章。校章。"
     },
     {
      "start": 5101.35,
