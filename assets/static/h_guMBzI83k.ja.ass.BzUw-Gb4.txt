@@ -1,0 +1,77 @@
+[Script Info]
+Title: Ikizulive Club! Werewolf trailer - Fansub
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EN,Urbanist Sub,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,20,20,20,1
+Style: JP,Rounded Mplus 1c Bold,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,20,20,20,1
+Style: SIGN,Jinro Mincho,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,20,20,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 20,0:00:00.95,0:00:04.70,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}ポルカね、やっと分かったんだ。
+Dialogue: 21,0:00:00.95,0:00:04.70,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H006F94&\bord3.5\blur0.4}ポルカね、やっと分かったんだ。
+Dialogue: 20,0:00:06.10,0:00:11.30,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}ポルカはこの村が、とっても、とっても好きだったんだって。
+Dialogue: 21,0:00:06.10,0:00:11.30,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H006F94&\bord3.5\blur0.4}ポルカはこの村が、とっても、とっても好きだったんだって。
+Dialogue: 20,0:00:14.70,0:00:19.40,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}あの川のせせらぎも、遠い森のさざめきも、
+Dialogue: 21,0:00:14.70,0:00:19.40,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H006F94&\bord3.5\blur0.4}あの川のせせらぎも、遠い森のさざめきも、
+Dialogue: 20,0:00:20.00,0:00:24.00,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}毎日のように歌う鳥さんたちの声も、
+Dialogue: 21,0:00:20.00,0:00:24.00,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H006F94&\bord3.5\blur0.4}毎日のように歌う鳥さんたちの声も、
+Dialogue: 20,0:00:25.05,0:00:28.80,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}全部が全部、大好きで。
+Dialogue: 21,0:00:25.05,0:00:28.80,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H006F94&\bord3.5\blur0.4}全部が全部、大好きで。
+Dialogue: 20,0:00:32.20,0:00:33.40,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}だから……
+Dialogue: 21,0:00:32.20,0:00:33.40,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H006F94&\bord3.5\blur0.4}だから……
+Dialogue: 20,0:00:34.95,0:00:36.40,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}だからね、
+Dialogue: 21,0:00:34.95,0:00:36.40,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H006F94&\bord3.5\blur0.4}だからね、
+Dialogue: 20,0:00:38.00,0:00:40.60,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}……ちゃんは、
+Dialogue: 21,0:00:38.00,0:00:40.60,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H006F94&\bord3.5\blur0.4}……ちゃんは、
+Dialogue: 20,0:00:42.00,0:00:46.20,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}この村から出ていったりしないよね？
+Dialogue: 21,0:00:42.00,0:00:46.20,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H006F94&\bord3.5\blur0.4}この村から出ていったりしないよね？
+Dialogue: 20,0:01:22.90,0:01:26.95,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}実は私、人の心が読めるんです。
+Dialogue: 21,0:01:22.90,0:01:26.95,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&HDA3693&\bord3.5\blur0.4}実は私、人の心が読めるんです。
+Dialogue: 20,0:01:27.40,0:01:29.85,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}この舞台は、私のもの。
+Dialogue: 21,0:01:27.40,0:01:29.85,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&HA67B1F&\bord3.5\blur0.4}この舞台は、私のもの。
+Dialogue: 20,0:01:29.95,0:01:34.30,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}見つけちゃった。キュートな嘘つきさん。
+Dialogue: 21,0:01:29.95,0:01:34.30,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H7C1FD6&\bord3.5\blur0.4}見つけちゃった。キュートな嘘つきさん。
+Dialogue: 20,0:01:34.50,0:01:36.45,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}エレメンタリー！
+Dialogue: 21,0:01:34.50,0:01:36.45,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H7B3BCF&\bord3.5\blur0.4}エレメンタリー！
+Dialogue: 20,0:01:36.55,0:01:40.85,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}人としての合理性を持って、人狼を討つ。
+Dialogue: 21,0:01:36.55,0:01:40.85,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&HC8741A&\bord3.5\blur0.4}人としての合理性を持って、人狼を討つ。
+Dialogue: 20,0:01:40.98,0:01:43.50,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}それって、矛盾していませんか？
+Dialogue: 21,0:01:40.98,0:01:43.50,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H50820B&\bord3.5\blur0.4}それって、矛盾していませんか？
+Dialogue: 20,0:01:43.90,0:01:47.45,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}あははは！ なるほどね。
+Dialogue: 21,0:01:43.90,0:01:47.45,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H7E7066&\bord3.5\blur0.4}あははは！ なるほどね。
+Dialogue: 20,0:01:47.60,0:01:50.30,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}私は信じてるよ。
+Dialogue: 21,0:01:47.60,0:01:50.30,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H18843B&\bord3.5\blur0.4}私は信じてるよ。
+Dialogue: 20,0:01:50.40,0:01:53.60,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}さあ、議論を始めましょう。
+Dialogue: 21,0:01:50.40,0:01:53.60,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H2623CF&\bord3.5\blur0.4}さあ、議論を始めましょう。
+Dialogue: 20,0:01:54.50,0:01:57.60,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}そっか、分かっちゃった。
+Dialogue: 21,0:01:54.50,0:01:57.60,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H006F94&\bord3.5\blur0.4}そっか、分かっちゃった。
+Dialogue: 20,0:01:58.35,0:01:59.95,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}人狼は――
+Dialogue: 21,0:01:58.35,0:01:59.95,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H006F94&\bord3.5\blur0.4}人狼は――
+Dialogue: 20,0:01:59.95,0:02:01.12,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}人狼は――
+Dialogue: 21,0:01:59.95,0:02:01.12,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&HC8741A&\bord3.5\blur0.4}人狼は――
+Dialogue: 20,0:02:01.12,0:02:02.14,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}人狼は――
+Dialogue: 21,0:02:01.12,0:02:02.14,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H18843B&\bord3.5\blur0.4}人狼は――
+Dialogue: 20,0:02:02.14,0:02:03.38,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}人狼は――
+Dialogue: 21,0:02:02.14,0:02:03.38,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H2623CF&\bord3.5\blur0.4}人狼は――
+Dialogue: 20,0:02:03.38,0:02:04.44,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}人狼は――
+Dialogue: 21,0:02:03.38,0:02:04.44,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H7B3BCF&\bord3.5\blur0.4}人狼は――
+Dialogue: 20,0:02:04.44,0:02:05.54,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}人狼は――
+Dialogue: 21,0:02:04.44,0:02:05.54,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&HDA3693&\bord3.5\blur0.4}人狼は――
+Dialogue: 20,0:02:05.54,0:02:06.46,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}人狼は――
+Dialogue: 21,0:02:05.54,0:02:06.46,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&HA67B1F&\bord3.5\blur0.4}人狼は――
+Dialogue: 20,0:02:06.46,0:02:07.88,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}人狼は――
+Dialogue: 21,0:02:06.46,0:02:07.88,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H7C1FD6&\bord3.5\blur0.4}人狼は――
+Dialogue: 20,0:02:07.88,0:02:08.86,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}人狼は――
+Dialogue: 21,0:02:07.88,0:02:08.86,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H50820B&\bord3.5\blur0.4}人狼は――
+Dialogue: 20,0:02:08.86,0:02:10.25,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}人狼は――
+Dialogue: 21,0:02:08.86,0:02:10.25,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H7E7066&\bord3.5\blur0.4}人狼は――
+Dialogue: 20,0:02:10.30,0:02:13.40,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}あなただ！
+Dialogue: 21,0:02:10.30,0:02:13.40,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&HB07700&\bord3.5\blur0.4}あなただ！

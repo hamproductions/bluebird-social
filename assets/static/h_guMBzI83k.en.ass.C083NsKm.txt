@@ -1,0 +1,296 @@
+[Script Info]
+Title: Ikizulive Club! Werewolf trailer - Fansub
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EN,Urbanist Sub,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,20,20,20,1
+Style: JP,Rounded Mplus 1c Bold,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,20,20,20,1
+Style: SIGN,Jinro Mincho,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,20,20,20,1
+
+[Fonts]
+fontname: JinroMincho_0.ttf
+!!%!!!!2!1!!"!!11E&427F#?U)!!#+Q!!!!UE>%259!EQ#.!!!DB!!!!%"(5%^4MKH(@Q!!)]1!!!5U
+2V.61E2W4(5!!#DY!!!!)%^4,T*?SWH@!!!"G!!!!'"D<7&Q!T!$9!!!!JA!!!#A:W&T=!!!!!M!!#+I
+!!!!#'>M?7<79F3]!!!$D!!!'SZI:7&E*,#RKA!!!2Q!!!!W;'BF91AV!OI!!!&5!!!!*'BN>(B5AA64
+!!!"_!!!!+"M<W.BFGK0'A!!!TA!!!"3<7&Y=!!M!*%!!!&Y!!!!)'ZB<76:+9!]!!!?P!!!!]RQ<X.U
+`XY!&!!!)IA!!!!A>GBF91;T%:]!!#E9!!!!*(:N>(A<(BJ-!!!J0!!!!&)!!1!!!!'!!/';%,B@$TTV
+!!M$[!!!!!$;F6."!!!!!/>2GW(`\@]S!\U#]Q!!!!9!!A!!!!!!!!!"!!!%C0\A!!!$[0`N``E$P1!"
+!!!!!!!!!!!!!!!!!!!!+!!"!!!!+!#1!!-!!!!!!!%!!!!!!!!!!!!!!!!!!!!!!!1$V!'1!!5!!!++
+!FA!!!",!II#7!!!!6Y!&!%5!!!!!!!!!!!!!!!!!!!!!1!!!!!!!!!!!!!!!&J&4C%!1!!A!(I$=0_)
+!!!%C!%A!!!!!1!!!!!"T!,7!!!!)!!$!_A!!!,2!"M#TA!X!KA!(!'<!#1#'!!?!R9!'Q+*!$5#R!!<
+!^!!%A)!!#I#0Q!:!@E!+A)]!#I#!Q!K!9=!)A)W!#-#3Q!@!4I!)A%S`_U#/A!@!4Y!)A-]!#%#21!C
+!B9!+1)Z!"I"^Q!?!@-!.A',!"]#11!>!BY!&A,H!"9#%1!(!@5!*!%<!$M"'A!Z!5I!7!(V!$%!\!"(
+!2A!!!!!!!)!!!!$!!!!&!!$!!%!!!!5!!1!D!!!!"Y!%!!$!!Y!)1!H!#Q!,A!`!%-!21"+!%Y!6!"8
+!(!!>Q"[``]!!!!A!#=!,!!O!$]!1A"&!%E!4A"4!&=!91"S!(H``Q!!````^``U`_<`P`__`\P`O0_U
+`\,`K@_I`[=!!1!?!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!H!#1!!!!!!'=!LQ%W!8)"NA)N
+!J-#^A/N"!E%;13J"2!&6!7L"D5'H!<E"S9(OA@T#)5)\!E9#9-*VAIO#H)+VAMZ#^Q-7!SX$-U-^1UD
+$7Q.FQW8!!!!!Q!<!!!#HQ,7!$!!0A".!!!T)D5U-T)W.2%U*C-C.41T-B9T-D9T-B97&21'"A='&B=?
+!R55"A9D)C9C*C-C"D=T-D9V.#9D)S)6%217%T-S.D5U*C-D)A96%217+AY/-C=H-QY/#&%Z;I16/F=S
+,E)@#A%*'4MW)U:X31M<,5Y`/EP6?6",5V.X$1E%?5&+/%>^#1Q)$QY?(Q)D)"Q/$Q-$+EEP.%5J#Q1+
+!A17+4]N1VEM!1%#)&Z+26U.`N=*#Q&O56)[3QA.`PI%#1!"!$@`^!+X!O)!-!!!"3)G*D5U0A)T-B98
+&D=W.D=W&B56&!9H,A)D)AY#&21?!D-S.D=W&R97"Q9'!9NAGFIW8XJ&.F)6&1Y+%!9*&2U&&$N5/36+
+035G0UQF8(=J$"!)"Q1FDQR5JHN;D'%S+!Y0$1A1"!A)$,E-"AIP8$QI5Y*;8(V-)626&!I%$AB;<A!"
+!"Q!!!*\!N9!;1!!-S)V.$-S.D52.#9D)D5U.D-S&D-S.D-S&RY$&21'"S)G*SY#)S-C"B52&$-T-D9W
+.T9W-T)7&215"B55&B16&#-C*SY#)S-C&2%5-T-S0A)X.D98&B96&!95"B5'"C-C*C9D)A9K$AYU+SAT
+$19(#)O&@Y5)'!%"!Q)""!A'#!--*DURK!E-$4MK,"9(!A9)"Q5"!1Q-"!=7,#I\$276-%-K'19$#!=)
+!Q%"!1]/"T.Q9XO@%!Y;)Q)C)"Q0"1E#!B=*+3UD"11)!1-('DQL#1T_]!UC,R%("QE&##AP&"-T+Q=0
+$2)S*A`_Y2-C.$13#!-"!1A&"#IV,QE.%A)"!Q!"!#1!!!&Y!N9!,1!!-S)V.$-S.D52.#9D)D5U-T)7
+&D-S.D9T-B55)S)'&2%5&D-S&21D)C9G)S)'"D%.$4!S-$).$2%V0"E:04=1$Q]R-4-P$Q]1.TU:'4QV
+%!Y6*1)I)R9/$Q)"!1)0$B9D`>AF&1Y1!A)#!A!"!"\`^1(U!N=!-A!!&S)G.41W-T)7&21/!B55&D-S
+.2%U*C-C*D5U-T)?!D-S0A)T-B55"C-C"B52&!9'R&*5+#);+"-9%SIE<S1J"Q=/"#%L+1Q-+3QB"!U'
+"SAG.W!,5TAD-#1=&2-*#QU5&[E"NC!<#151!1%"!1%"%!1+'S$_2%:<,!!!!1!<``U#_Q,7!&Q!!!5C
+)Q9G*SY'*S9'&2%5&D-S&21D)C9D)A9D)D5U-T)W.2%U*C-C.41W-T)7-T)7&RY'&R9W.2%U*C-C.41W
+-T)7-T)W-T)7&21D)A96%217&R9'!GM#"2-4#!QS2%R*0SI&!1AZ*AY/#DEN.$!,$1UI-C-G$19(#&*+
+%2!("#A]2U9]*Q1&#D1M$1A&#TEM+TA+"Q=/)D5'!A%5!A%%$B64<8>U9E!)!Q%&`C^-/Q]0!Q-0$TR+
+!>!G(Q]&#1)+$!=_87VM7TQ'"Q5(!9:*0Q]&#1-$#15005T_BD6&)QM1!!%!.@`U!FU#YA")!!!&)C9G
+*S9'"Q9'"Q9G.45U.B=?!D-S.D9V.#Y&.41W.D-S&B98&D=W.D=W&B56&!9H,A)D)A9'&21?"255"A9"
+8#R30!U+&AA%"B)+%BM$%F"O0D2%)T"18V^1-%"M1S"&/1]9$AA-!1A3'1561V=V+U1H-6&B96%R2H5-
+&BM&"1)*!Q52#1A-PQQ%#D>7-#N")#UW)2=<,5I]1FQR%"5*$1U)#!%)#1WI$15--6-S*$QG,$->&BMO
+4T^&9T1!!!%!'Q!!!KI#VA"-!!!T)D5U-T)W.2%U)S-C$A)("A9H)D%G*D5U0A)V.$-S&D-S.D9T-B=5
+(A)6&!9()C-'*C=O!S-D)A96%217&D-S&21D)C9D)A<-$AYV*B5`*D5E&A=##1=""A-#!A-;#*^`6)&.
+"2E"!Q)#!QA"!11*!QA8)T1G21I-$#5H$Q]+2TY`3A]0(B]#2B5C-D-3"A)"!1=%"#IX,QE8!Q%#'!=O
+/#M%"A5"!1%)%4)T)AA.`<I4'Q]0$Q-$!!%!%P`U!\U#VA#0!!!&)C9H,A9H*C9D)D5U-T)7-T)W-T)7
+&21D)A98(A58&B9X0A5X.C9D)D5U-T)7&D-S.D-S&21D)A98(A58&B9X0A5X.C9D)D5U-T)7-T)W-T)7
+&21D)A9($A9("A9D)C9H,A9H*C)($A9("A9",AI+!Q)4'S%C(29%$#E:$1U,.#9M4AI)"Q]9'1I$%29:
+&B%$!Q="!A]6&R93"!ML*QY/"S=V'CR."QY/+"M+!R%9'B=1!1%)!1)/&"=6%1-0)C%0$QI[($)M#A=(
+$CMP$A-5(#!@'R%#!QI/#AA&!B!:("U;%Q-""A)"%"E>(2E2!A-*$!I-#%.F>HBL42!M'Q]1!Q-+"A]E
++1Z%7W&901E(!19)/&&;6U-1,4E0%!)"!R!0)#Q-2VZG7$I%"A)'#DN27F6!$TYJ$R!$!QI'$SUO#E>H
+>X:E1A=+$!I."TN:;'J=11I#"!5\7WRM8$](#1M!!!)!+P`U!@Q"W!!T!%%!!"=C*D5U.D9T-D5V.#9D
+)A98&A9D)C9V.$9W-T)7&255&D-S.D=W&R9'"Q9')S)H*A9("A9H-D9W.45U)S)'&217&LA]5E6\4QMH
++35E#A]C*2E@,F%V76=2$1E."!M,"1)%$39>0RA$#112111=+29/3&5?*AQ_1$B,*1I=.4Y;&3%R)"M=
+-"^/2-YH'19%#QQ%$!96(4E)!A59*TIA,B2:$T9`*C1,!!!#!"H`^!):!N9!-A"#!!!&)C9H*A9($A)(
+"C9X.D9V%41G*S9G*S9V.$-S.D)W-T)6%217.T9W-T)?!B55$A)H-D9W.41G*C-C"A96&217!5%U1")(
+#Q1$%"%%"2A"!1E,$A=?"QU/!SET+Q99#19-/D1B2$ED+%&-+C9T'2MQ(RAW*DY-+2E*!A5%'"='#!=+
+$%QP!@!<%A%#!Q%"$R%"!2H_[19$"QYG'$:<1E:A/2IE*VV2569A(E)X9&>/!!!"!#L`^!(>!>A!+A!!
+"3)G*D5U.D9T-B97&21')S)G.T1W.T9G)S)'"B55&D-S.D9X.B=7"QY#!2)^;E%\<EUK33YE'RM?!25%
+""YC(E%O4TQH/C=*"R!1"QIM4AQQ;&.&=5-?.31;+"Q8%R94#REH8&"<8"]M&2!("B%<0CU!!!)!+P`U
+!CA#VA!Z!%I!!"=C*C9V.$9W-T)7&R9W.45U*C=G*C=G.41T-D9S.D-S&2%5&B=7&B=7&21()A9C"C-C
+.45U*A=/!C=S.D9V.41G*C-C"B55(A,T-FU[06MO,TU3"Q=/%A=<"QY0!SEW,!99#B)'%A9/$Q-F-#A'
+'!=&##!R$2IV*"MT*5!S&3-I$#^G6&6P.S%3"Q5(V2=5!Q)$!1)/%1%"'@WE("A&!1)#!QU0!A%"&RE(
+!15+(B=J*55Q>S%\*8>C0EIF$!!!!A!K``1"XA(9!"]!,1!!"3)G.41W.D-S(A)6&#-B)B55&B9T-D9X
+.B=7"QY#!T-S.41G*C-C"A='&R9"&GV`/7B%.5US'20_XQYB03AU429,$AY+%4&)H+E4%3ED,45-!1)%
+$(VN28&%+E..)Q]125UA,RU.#1E0'D-B!2]3*U%I5E%'"!5!!!%!)A!!!9Y#XQ"%!!!T)D5U-T)W.2%U
+)S-C.45U.D-T-D5V.$9W-T)7&21')S)G.T9G"Q9'&255-T-S&B56&#-D)B52&"9T-B55)S)G*C-C"A9T
+$Q]J)QF&$QA(21ER3S5N13!>&RM$!1Y1$R-)<!9*$WQ)+$10$Q=Q0"M9.3I2%"MC!5!)$QE&#1ES3V]O
++S=<)"M=%2=$!TB'7!E*"1E0#0\!)BM1%1)"!1)!!!-!)`]S!D)"YA"(!&9!9A!!"3)G.41W.T9U*S9G
+.41_!D=W*S9V.$9W-T)7&R9X.D9T-B96&!9D)CY#)S)'"Q98&B96&!9D)C9H*A96&"Y#&R97&21'*T)W
+.41O!C=G"Q9'&214-D9V.#9D)A96&"9""8NH-2Q&""QF&BY<"1Q,2T><.#.('1Y'#T!=(S%;'!].#1U/
+"QE#"!9/$'J='#I1&S-T3UY<26/">%><+%&-)RI.%2S-,CQM,CYL+]Y^.39P$!)*!1QD(B=?%AE#"1AQ
+4#^(+212#1I1(C53&"I-$QQ*!A5)%CI82FI&!115$1Y3#Q9$"U![4%]E,#I;(Q])!Q-*$#I;5Q&C3$EY
+35EY/5A!!!%!(Q!!!CY#VA"1!!!T)D5U-T)W.2%U*C=G*C=G.41X-D9S.D-S&2%5&D=W.D-S&B96&217
+-T)6&#-C*C-C"C-C.41T-D9V.41G)S)'"B56&"9T-B55)S)G*C-C"A9U$Q]F'!M/"RY($1Y$+4-L"BA'
+!R6',#B"*R-8$Q]+/BI:01M0$S%1*CA;-S%7'A]0"S)J%2%O+"%1'S)#)2M2!A)$!1)/$Q)"!2H_U!1"
+""YO(%>"V#-=%"%$!R%1'S,/0D9B.S,')RQ1%1)"!1)!!A!C!!!"(!,*!#A!.!!!-S)V.$-S.D52.#9H
+*C9H*D5U-T)W-D9T-B52&"9T-B55)S)G*C-C"A94)C9V.$9T-B96&!9Y%"!E'!I/"RY($A]$+4-K"BE7
+(QY/"S5L%2%O+'!=*S==(#=H%"%>)A%7'R)"!A)"!QY1!1%8`KMC(2%1!A%"!A*$*RQ>*C9>(#=!!P`N
+`T5![1,*!#)!,A!!&S)G.41W-T)?!D-S.2%U*C=G*C=G.41T-D9W-D-S&2%5"B-C*D5U.D-S&B55"E-F
+-2Q8%2%,$1Q7#QY((A=/%!-I-SM''&A?(#=H("QH*]MB(RI?%"11+!(6'R)"!A-"!AY1!1%9`E^D;Q-/
+*RQ=*S==(#=!!1!@!!!#*Q,7!(%!!$-C.41T-D9V%41G*S9G*S9V.$=S.D)W-T)6%217.T9W.T9G)S)G
+.41T-B9T-D9T-B55"C-C"A='"A='&RY%&R97-T)6&#-C*C-C"C-C.41T-D9H,A1H*A='"A='&255&D-S
+&21D)C9G)S)'"D10$S!>#QY((A=.$A-J-SM''!=$+4]0'QI:"Q=/#T5;'4),$A=((E%I""!/#19)(C-C
+'1-1("-0$QM['BER#QY/%!=)!R1=("9&"1A($QE)'B90$Q=C+2%2,CA2%"E>!CA<%1)#!Q%#$A]#!1%:
+`E5%!A1H/!U9*QI(%!)#%!=+)#A%$QQ)$!UR/49H"29A%"%$!R%1%AM&)S]Q*19+"Q9/#!A0:S-6%"%#
+!1%#!!!"!#)!!!%C!N9!+!!!-S)V.$-S.D52.#9H*C9H*D5U.T)W-D9T-B52&"9T-B55)S)G*C-C"A9Y
+%"!E'!Q/"RQ($A]$+4-K"BE9)A]0"S=O%2%O+"%1'S)#)2M2!A)$!1)/$Q)"!2H^IS-=%"%#!1%#!!!"
+!#%!!!-@!>A!>A!!-S)V.$-S.D52.#9H*C9H*D5U-T)W-D9T-B56&"9X.D9T-B98&D)X0A)T-B96&217
+-T)6&#-C*C-C"C-C.41T-D9V.41G)S)'"B56&"9T-B55)S)G)S)'"C-C.41T-D9V.41G)S)'&255&D-S
+&21D)C9G)S)'"D!/$C%8"AU('1=.$A-E,39''!9$%DMP+5U/!A=##3%V*4^,&"-0$QMU'BE^#Q]0'B5E
+*2MM'R=9$Q]+0BI1+C1)$AYA&3AF+419'QY/"S1J%2%M*2%1'S)"'B18!1)$!1%0%!%"'31$!A1;-#-P
+"112*RN%5/1D("!2!Q-2%"MCVDEN*4YFMC-=%"%$!1)2%"MCVD=R2$,')RQ1%1)"!1)!!1!C!!!#+A(9
+!&%!!$-C.41T-D9V%41G*S9G*S9V.$-S-D=S.D)T-B56&"9X.D9T-B97&255&D-S&21D)C9D)A9D)D5U
+-T)W.45U*C-C"A96&217-T)6&#-C*C-C"A9R$AYB&Q5/"RE($1Y#$AM2,35&'!9$&%5N+%-J&2A0$QI]
+'2I\#Q]0(B!I*BMT)217$Q],.RI2,#52%"MC!2I5&1-#!Q%"$R!"!2EH"!%%(4!;14HE)RQ1%1-$%2!<
+)NEX,C-Y)L]D("!2!Q%#!!!#!#H`^!(R!>A!$Q!<!!!&)C9G.41W.D-S&B96&!9'*T)W.41G)S)'&217
+!1V$:TI[:U.%:DI[:E1]/$A]0$AY$%"O256N0T^N256O1#&U8FVT=VV?>!!!!A!;`T9#&!(9!$Y!4Q!!
+&S)V.$-S.D52.#9H*C9H*D5U-T)W.D)T-B56&"9X0A)T-B97&21'"C-C*C=G"B56&"9T-B55)S)G*C-C
+"A9F-D9V.#Y#)S)'"B56&"97+1Y/*2E-$A=9"AY0!S9R+!9:"Q1*(T%B-VIY/6ER,D=5"Q9?*1]0"SQS
+%2%O+!%'13]4(S53'D5E'D(+%"%?)1(@'R%$!A-"!AY1!1%7)!=""1MA'CVF6FFP.#)4"A5'E3%<%2!#
+!1%#ZX:D05IG$36'-(]=.S9!!!%!(A!!!?9"W!!`!!!T)D5U-T)W.2%U*C=O!C=G.41X-D)W-D-S&255
+&D=_!D-S&B55"C-C*D5U*C-C"A96&217-T)6&#-C*C-C"D)/$CEF#1Y&'BE&$A]$+T=O"BA'!R!L.S%W
+.B]A)RI*$RIU)3UC%"!+1D5M3"%1'S)"'"58!1%$!A%#$A]#!2EX!Q)%&CI>,C15+S52&")T4SO7)RQ1
+%1-$!!!"!$<`^!(-!>A!0A!!"3)G*S9("A='*D5V.$98&D-S.D5U,A1V.$9W-T)7&R9S.T9W.T97&255
+"C=G*C-C"B55(A16&!9'!2!D2RA7%!I*#B58"E>Y,U%P36**,S.+/#!_&Q]4"15,"!E0'!1:7#QU.#Z*
+5EEO,F1-&!I*#A=,#AA/B1U%#H9I*2M=%2)B/T%B0#9/#A9%"!E%"A-.>QU&#DIR,"U:'1Y2)$QU+5-H
+!!%!(``U!8]#A1!R!!!8)C9G.2%U)S-C.45U.D=W.D=U-T-S&B56&$-T-B96&21D)S)6%21T-D9X.D98
+&A='"NI;-"Y*/Q]*"D=["R!1"AI)<A=)$WY)/"II#Q5-"QQ(%%U-%#ED!5Y)$Q1("Q%35591#1?=#1E&
+#1])`N1X)"5)!11)%#B"!!!"!"X`^!)M!=U!31!!&S)G.45U*C=G*C=G.41T-D9S.D-S&2%5&D-S.D5V
+.#9H*C9H*D5U-T)W-D9T-B52&"98&B98&B55)S)')A9D)C=U*C=U*A=/!PR$5QE/#"5)$1Y$*D!I"BAT
++41R#1Y)&1A.$A-G-#A''!M."AM&$R!$)#ED"B="!1%("1AB.1R)3`!7&A)#!A%$$B!"!2H_YT-P1CT5
+&B9#!A)"!QY1!1%:`K%;%!-"!Q)"$R!"!29'&Q=(!19+)RM!!!%!&P`U!AQ"T1"+!!!&)C9H,A5H*C-C
+.41T-B9T-D9W-T)6&#-C"B=?""=7.D=_"$=W*C-C.41T-B9T-D9T-B55)S)'"QY&"Q9'!2!1$A1#&2UB
+(29$&3I/$AMQ'2%N+!=0$R-1"!)7(2Q6!1)*!A-2'"=3!AQ@(Q]0#SE:'CU,$AY7+2%#%BE>'R1%"!Y-
+$!I(.ER544=*/"%1!Q)"%"%5$AAZ45IV"!5""1=O04UO"S9I%2!$!R!2+S]&,U6-2T1*#AM!!!%!&P`U
+!N5"T1"`!!!8)C=O"3=G*C-C.41T-B9T-D9T-B55)S)'&RY%&R9S.TY%.T9G)S)V.$-S&D-S.D-S&21D
+)A98(A18&D)X0A1X.C9D)D5U-T)7-T)W-T)6&#-C"A=/"!='"C-C*SY%*S9G"QY%"Q9'ZR1(!B)9'RA3
+!QI6&!]0#T-;'DI+$Q]8$Q1#%"95$Q%##!)#$B-4$A)-(R=0$QMS'2IZ#B!1&AU%!R%8&B!"!A="!AY3
+%AY##S)9$AY,+BE;)AI0$R-L%196'BE3!Q1.$B1)!R1;'B1%!AE#"R9:'")%"!Q-&A=V3V2-/!EA'B%1
+!Q-1%250#4>'2$%%"A9(,$I[,1=G)B%1!Q-1%29/#4>'2$%%"A9',$I\,1=G)B%1!Q-1%45S%5245$M*
+#AM7#$R254U+"A%'&%..34=,#AM!!1!(`T5"`Q(-!&Y!!"=C*D5U.D-S(A)T-DY#.T9G*SY&*S9G)S)G
+.41T-B9T-D9T-B55"C-C"B=?""=7-D=_"$=W*C-C*D5U-T)7-T)W-T)6&!9D)A9($A1($A*?+#]B("=8
+#QI+$RU:%A1'!1=$&B]C(R9$$"A5"QA0#T5;'DY,$A=('!]%!R9>(25"!QA#!R!5&2!#$2QC"Q=/#SI:
+'D%+$QA(&#Q2!R=A)2E&($>&SS9?'S17(29?+SE+$B90"T.*5%ET"RQ<#A=1!Q-1"QI5$A=V2U5Q!Q=&
+"SAV.CM)+3E+"R!$!R!(#C5P#$R35U!,1WQ`!!!"!#1!!!(4!=Q!21!!-S)G.TY&.T9G)S-C$A)("C9V
+.$9W.41W-T)7&D-S.D9T-B9($A5("B9T-T)_!D=W&B56&#-C*C9D)A9'.QU'"Q9K/E%\,!=$!A:P(C98
+$!5('A%##AM$-EIH+V)Y"!Q.#!AM0%!\+19$"!>V*SU9$QE&&"5$/V=N,&-Z&AI(/%^954M*"1E9)2])
+#A)."3UQ#1Q(!1)#!21,#DJ17%]Z#11*&C)G$QI&#8=6!A%"!A!!!1!\``5!V1#1!!M!!"=C*D5U.D-S
+&B55"IAA,3UA)#UN#SYA)#UN)#!O!!!"!$H`01$?!(]!&Q!!&Q9H*D1X.D9X.C9H*C9V.$9T-B96&!9'
+9R!,"!A1-AM'"R1A+SAF)T5J/<I*$!A/"AMW)B%=!1%E)"IK/C]N6%!!!!)!70`V!0-#YA!4!"]!!$=C
+.41O!D5U.D-S&B55$A)6&!=C*D5U.D-S&B55"K57%252*3AJ*2%6%29A,3UA)#UNXB";BG*,)3!G*C!B
+3W+'7B$J,C!A,3UA)#Y!!A!R``5"N!,C!#E!.1!!.S)V.41_!T5U*C-C"B=?!B55"C-C*D5U.D9T-B97
+&21/!R56&!=C*D5U.D-S&B55"NU6&S)C&S5P*4%$!R-2*"U=,$"8/T*9.S=Z/C=/)#UN)#!N,>A1,3E_
+.D:!+CM`(RA,%2A6(#5K+#:%+S.%-3R%/4=_*BY1YSYA)#UN)#!O!!!"!%="U1#E!P-!'1!!%SY$*T1W
+.D=W&B=7$A)("A96&!=/!GU"$!Y+!1-.$RA;#1-""1=#!1)""1Y/!>)$-E%Z#AUL*11("R%)+D9V%A=,
+!A%##C!;!!!!!!!.!+)!!Q!""!E!!!$!!!!!!Q!""!E!!1!9!-!!!Q!""!E!!A!/!.A!!Q!""!E!!Q!Y
+!/9!!Q!""!E!"!!9!-!!!Q!""!E!"1!;!2Y!!Q!""!E!"A!7!4A!!Q!""!E!#!!1!5Y!!Q!""!E!#1!A
+!6Y!!Q!""!E!#Q!I!8Y!!Q!""!E!$!!M!;9!!Q!""!E!$1%C!>)!!Q!""!E!$A!W!P1!1Q"P!(!!?1"S
+!'E!:Q"I!(1!)!!S!$!!-A!R!#!!6!"I!'5!)!";!'5!<A!A!%]!<!"E!#!!41"J!'Y!9Q"I!']!)!"1
+!()!<Q"K!'5!9Q"U!#!!11"V!(1!;!"P!()!=Q!A!#A!;!"U!(1!=!"T!$I!,Q!P!'=!;1"U!'A!>1"C
+!#Y!9Q"P!'U!,Q"H!']!<Q"H!'Q!:1"G!']!<A"U!(-!,Q"[!'5!<A!N!']!<!"E!'U!;1"O!'-!;!"P
+!#E!3A"J!'Y!=A"P!#!!41"J!'Y!9Q"I!']!5A"F!'=!>1"M!'%!=A!R!#Y!.1!Q!$!!/Q";!%5!4A!B
+!$M!7A"F!'Y!4Q"M!'1!41"J!'Y!9Q"I!']!,1"#!']!<!"E!&9!:1"S!(-!;1"P!'Y!)!!R!#Y!.1!Q
+!$!!3A"J!'Y!=A"P!%U!;1"O!'-!;!"P!&!!<Q"T!'E!>!"Z!(!!:1":!']!=Q"I!'E!<1"J!'-!;!"J
+!#!!4Q"I!'E!=A"B!'A!>!"U!(!!=Q![!#]!,Q"Q!']!=Q"J!(1!?1"Q!'5!,A"D!']!<1"I!(1!>!"Q
+!(-!/A!P!#]!>Q"X!(=!,A"[!'5!<A"G!']!<A"U!#Y!;A"Q!&1!;!"J!(-!)!"'!']!<A"U!#!!5Q"P
+!'9!>!"X!'%!=A"F!#!!;1"T!#!!<!"J!'-!:1"O!(-!:1"E!#!!>1"O!'1!:1"S!#!!>!"I!'5!)!"4
+!%E!4!!A!%]!=!"F!'Y!)!"'!']!<A"U!#!!4!"J!'-!:1"O!(-!:1!M!#!!6A"F!()!=Q"J!']!<A!A
+!$%!,A!R!#Y!)!"5!'A!;1"T!#!!<!"J!'-!:1"O!(-!:1!A!'E!=Q!A!'%!>A"B!'E!<!"B!')!<!"F
+!#!!>Q"J!(1!;!!A!'%!)!"'!%%!51!A!'%!>!![!#!!;!"U!(1!=!"T!$I!,Q!P!(-!9Q"S!'E!=!"U
+!(-!,A"T!'E!<!!O!']!=A"H!#]!4Q"'!%Q!;!"U!(1!=!"T!$I!,Q!P!(-!9Q"S!'E!=!"U!(-!,A"T
+!'E!<!!O!']!=A"H!#]!4Q"'!%Q!!Q!!!!!!!0^\!"1!!!!!!!!!!!!!!!!!!!!!!!!!!!!"!!(``Q!+
+!!%!!!!)!')!8A!%!!:%2ER5!#:D?8*M!$BH=G6L!$BI97ZJ!#:L97ZB!#:M982O!$A!"A!!!!!!!A!%
+!"Y!)A!G!*)!"A!!!!!!!Q!%!!Q!%!!5!)!!!@`!!!%$/!!"`YA!"!!7!!2J9W:C;7.G>'FE:7^S<WVO
+!!:%2ER5!#:D?8*M!$BH=G6L!$BI97ZJ!#:L97ZB!#:M982O!$A!"A!!!!!!!A!%!"Y!)A!G!#I!"A!!
+!!!!!Q!%!!Q!%!!5!"A!!1!Y!!%$M!!"!!!!!1"Y!!!!!1!!!!Q!!!!!!!!!!A!)!!)!"!!"!!9!"A!"
+!!E!#A!"!!Q!$!!"!!Y!$A!"!"=!'!!"!"U!(1!"!"]!)!!"!!%!!!!+!"Y!,!!"2%:-6!!)!!1!!!!!
+``]!!1!!!!&L:8*O!!A!!!!"!!!!!1!%!!)!#!!"!!A!!A2=!!1!!!2M",1!'1!7!!$`_A!!!!$``@`^
+``1!!0`[``L`[0`L``U!!!!!``X``1!!!!$`_A!!!!!!!!!!``L``1!!``L`^Q!!``@`^Q!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!``L`^Q!!!!$`^Q!!!!!!!!!!``L`^``[!!!!!!!!``1!!0`U``I!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!$`_A!!
+``I!!0`I`_Y!!!!!!!!!!!!!!!!!!0`[!!!!!!!!!!!!!!!!!!!!!0`[!!$`^``[`_\`]1!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!0`D!!$`\P`I``1!!0`U`_Y!!!!!!!!!!0`X!!$`\P`O`_A!!!!!`_9!!!!!
+``@``@`X``%!!!!!``1!!!!!!!!!!!!!!!!!!0`X``=!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+``@`^Q!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!0`^!!!!!!!!``=!!0`X``@`]@`U!!!!!!!!``=!!!!!
+!!$`_A!!!!!!!!!!`_0`^``D`_0`[Q!!`_\`[Q!!!!!!!0`I`_P`[``D`_D`Y!!!``(`[!!!!!!!!!!!
+``@``@`X!!$`^``U``4`^0`[!!!!!!!!``@`^Q!!!!!!!!!!!!!!!!!!!!!!!!!!``I!!0`^!!!!!!!!
+``I!!!!!!!!!!!!!!!$``1!!!!!!!!!!``=!!0`X``(`_A!!``=!!!!!!!!!!!!!!!!!!0`U!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!0`^!!!!!!!!
+!!!!!0`[!!$`\P`U!!!!!!!!!!!!!!!!!!$`^Q!!!!!!!!!!!!!!!!!!!!!!!!!!``X`_A!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!$`_A!!``@`_P`U!!$`^Q!!!!!!!!!!!!!!!!!!``I!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!$`^!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!$`_P`^!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!0`X!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!0`[!!!!!0`[!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!``@`_A!!!!!!!!!!
+!!!!!0`[``I!!!!!``L`_A!!!!$`_A!!!!!!!0`[!!!!!0`[!!!!!!!!!!$`^Q!!!!!!!!!!!!!!!!!!
+``(`^0`[!!!!!!!!!!!!!0`[``I!!!!!!!!!!0`[!!!!!0`[!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!A!#!!%!%1!!!"-!)1!2!!%!!1!B!!M!$A!$!!%!"Q!.!"%!"A!+!!5!!!!-!"!!"!!9
+!"=!#1!!!"9!&1!1!!E!#1!!!!!!&!!0!"-!#!!#!!)!!A!3!!%!!1!B!!%!!Q!"!!%!&1!"!"1!#Q!+
+!!5!%Q!#!!)!!A!.!")!$!!(!!=!$!!-!!1!"!!#!"%!"!!1!!]!#1!)!!A!"A!/!!%!!!!+!"Q!(A!"
+2%:-6!!)!!1!!!!!``]!!!!!!!!!!2!!!@4_$!!!!_A!@@_K"$Y!!!!"!!!!!!!!!!!!!!!!!!%$[!.Q
+!*I!DA#;!*I!G1#;!)Y!GA#;!:A!GA'9!*I"G!#2!9Y!GA#H!+=!GA#;!:A"G!'9!:A"G!'9!/]"IQ'D
+!;-"J!'E!O!#]1#/!)Y!@1.Q!!!
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 20,0:00:00.95,0:00:04.70,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}You know, Polka finally figured it out.
+Dialogue: 21,0:00:00.95,0:00:04.70,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H006F94&\bord2.9\blur0.4}You know, Polka finally figured it out.
+Dialogue: 20,0:00:06.10,0:00:11.30,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}I really, really loved this village.
+Dialogue: 21,0:00:06.10,0:00:11.30,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H006F94&\bord2.9\blur0.4}I really, really loved this village.
+Dialogue: 20,0:00:14.70,0:00:19.40,EN,,0,0,0,,{\an2\pos(960,967)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}The babbling of that stream,
+Dialogue: 21,0:00:14.70,0:00:19.40,EN,,0,0,0,,{\an2\pos(960,967)\fs56.1\3c&H006F94&\bord2.9\blur0.4}The babbling of that stream,
+Dialogue: 20,0:00:14.70,0:00:19.40,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}the rustling of the faraway woods,
+Dialogue: 21,0:00:14.70,0:00:19.40,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H006F94&\bord2.9\blur0.4}the rustling of the faraway woods,
+Dialogue: 20,0:00:20.00,0:00:24.00,EN,,0,0,0,,{\an2\pos(960,967)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}the little birds
+Dialogue: 21,0:00:20.00,0:00:24.00,EN,,0,0,0,,{\an2\pos(960,967)\fs56.1\3c&H006F94&\bord2.9\blur0.4}the little birds
+Dialogue: 20,0:00:20.00,0:00:24.00,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}that sang almost every day...
+Dialogue: 21,0:00:20.00,0:00:24.00,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H006F94&\bord2.9\blur0.4}that sang almost every day...
+Dialogue: 20,0:00:25.05,0:00:28.80,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}I loved it all. Every last bit of it.
+Dialogue: 21,0:00:25.05,0:00:28.80,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H006F94&\bord2.9\blur0.4}I loved it all. Every last bit of it.
+Dialogue: 20,0:00:32.20,0:00:33.40,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}So...
+Dialogue: 21,0:00:32.20,0:00:33.40,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H006F94&\bord2.9\blur0.4}So...
+Dialogue: 20,0:00:34.95,0:00:36.40,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}So, you see...
+Dialogue: 21,0:00:34.95,0:00:36.40,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H006F94&\bord2.9\blur0.4}So, you see...
+Dialogue: 20,0:00:38.00,0:00:40.60,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}You...
+Dialogue: 21,0:00:38.00,0:00:40.60,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H006F94&\bord2.9\blur0.4}You...
+Dialogue: 20,0:00:42.00,0:00:46.20,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}You'd never leave this village, would you?
+Dialogue: 21,0:00:42.00,0:00:46.20,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H006F94&\bord2.9\blur0.4}You'd never leave this village, would you?
+Dialogue: 20,0:01:22.90,0:01:26.95,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}The truth is, I can read people's minds.
+Dialogue: 21,0:01:22.90,0:01:26.95,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&HDA3693&\bord2.9\blur0.4}The truth is, I can read people's minds.
+Dialogue: 20,0:01:27.40,0:01:29.85,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}This stage belongs to me.
+Dialogue: 21,0:01:27.40,0:01:29.85,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&HA67B1F&\bord2.9\blur0.4}This stage belongs to me.
+Dialogue: 20,0:01:29.95,0:01:34.30,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Found you, my cute little liar.
+Dialogue: 21,0:01:29.95,0:01:34.30,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H7C1FD6&\bord2.9\blur0.4}Found you, my cute little liar.
+Dialogue: 20,0:01:34.50,0:01:36.45,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Elementary!
+Dialogue: 21,0:01:34.50,0:01:36.45,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H7B3BCF&\bord2.9\blur0.4}Elementary!
+Dialogue: 20,0:01:36.55,0:01:40.85,EN,,0,0,0,,{\an2\pos(960,967)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}With human reason,
+Dialogue: 21,0:01:36.55,0:01:40.85,EN,,0,0,0,,{\an2\pos(960,967)\fs56.1\3c&HC8741A&\bord2.9\blur0.4}With human reason,
+Dialogue: 20,0:01:36.55,0:01:40.85,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}I will slay the werewolf.
+Dialogue: 21,0:01:36.55,0:01:40.85,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&HC8741A&\bord2.9\blur0.4}I will slay the werewolf.
+Dialogue: 20,0:01:40.98,0:01:43.50,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Isn't that a contradiction?
+Dialogue: 21,0:01:40.98,0:01:43.50,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H50820B&\bord2.9\blur0.4}Isn't that a contradiction?
+Dialogue: 20,0:01:43.90,0:01:47.45,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Ahaha! I see how it is.
+Dialogue: 21,0:01:43.90,0:01:47.45,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H7E7066&\bord2.9\blur0.4}Ahaha! I see how it is.
+Dialogue: 20,0:01:47.60,0:01:50.30,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}I believe you.
+Dialogue: 21,0:01:47.60,0:01:50.30,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H18843B&\bord2.9\blur0.4}I believe you.
+Dialogue: 20,0:01:50.40,0:01:53.60,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Now, let's begin the discussion.
+Dialogue: 21,0:01:50.40,0:01:53.60,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H2623CF&\bord2.9\blur0.4}Now, let's begin the discussion.
+Dialogue: 20,0:01:54.50,0:01:57.60,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Oh, I get it now.
+Dialogue: 21,0:01:54.50,0:01:57.60,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H006F94&\bord2.9\blur0.4}Oh, I get it now.
+Dialogue: 20,0:01:58.35,0:01:59.95,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}The werewolf is...
+Dialogue: 21,0:01:58.35,0:01:59.95,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H006F94&\bord2.9\blur0.4}The werewolf is...
+Dialogue: 20,0:01:59.95,0:02:01.12,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}The werewolf is...
+Dialogue: 21,0:01:59.95,0:02:01.12,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&HC8741A&\bord2.9\blur0.4}The werewolf is...
+Dialogue: 20,0:02:01.12,0:02:02.14,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}The werewolf is...
+Dialogue: 21,0:02:01.12,0:02:02.14,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H18843B&\bord2.9\blur0.4}The werewolf is...
+Dialogue: 20,0:02:02.14,0:02:03.38,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}The werewolf is...
+Dialogue: 21,0:02:02.14,0:02:03.38,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H2623CF&\bord2.9\blur0.4}The werewolf is...
+Dialogue: 20,0:02:03.38,0:02:04.44,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}The werewolf is...
+Dialogue: 21,0:02:03.38,0:02:04.44,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H7B3BCF&\bord2.9\blur0.4}The werewolf is...
+Dialogue: 20,0:02:04.44,0:02:05.54,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}The werewolf is...
+Dialogue: 21,0:02:04.44,0:02:05.54,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&HDA3693&\bord2.9\blur0.4}The werewolf is...
+Dialogue: 20,0:02:05.54,0:02:06.46,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}The werewolf is...
+Dialogue: 21,0:02:05.54,0:02:06.46,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&HA67B1F&\bord2.9\blur0.4}The werewolf is...
+Dialogue: 20,0:02:06.46,0:02:07.88,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}The werewolf is...
+Dialogue: 21,0:02:06.46,0:02:07.88,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H7C1FD6&\bord2.9\blur0.4}The werewolf is...
+Dialogue: 20,0:02:07.88,0:02:08.86,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}The werewolf is...
+Dialogue: 21,0:02:07.88,0:02:08.86,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H50820B&\bord2.9\blur0.4}The werewolf is...
+Dialogue: 20,0:02:08.86,0:02:10.25,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}The werewolf is...
+Dialogue: 21,0:02:08.86,0:02:10.25,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H7E7066&\bord2.9\blur0.4}The werewolf is...
+Dialogue: 20,0:02:10.30,0:02:13.40,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}...you!
+Dialogue: 21,0:02:10.30,0:02:13.40,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&HB07700&\bord2.9\blur0.4}...you!
+Dialogue: 15,0:00:53.87,0:01:01.07,SIGN,,0,0,0,,{\an4\move(1360.7,436.8,1324.5,451.2)\fs75.7\t(0,7200,\fs43.0)\fad(250,420)\1a&HFF&\3c&H140C08&\bord7\blur8}The werewolf...
+Dialogue: 16,0:00:53.87,0:01:01.07,SIGN,,0,0,0,,{\an4\move(1360.7,436.8,1324.5,451.2)\fs75.7\t(0,7200,\fs43.0)\fad(250,420)\bord0\blur0.5}The werewolf...
+Dialogue: 15,0:00:53.87,0:01:01.07,SIGN,,0,0,0,,{\an4\move(1360.7,503.2,1324.5,488.8)\fs75.7\t(0,7200,\fs43.0)\fad(250,420)\1a&HFF&\3c&H140C08&\bord7\blur8}legend?
+Dialogue: 16,0:00:53.87,0:01:01.07,SIGN,,0,0,0,,{\an4\move(1360.7,503.2,1324.5,488.8)\fs75.7\t(0,7200,\fs43.0)\fad(250,420)\bord0\blur0.5}legend?
+Dialogue: 15,0:00:56.13,0:01:03.80,SIGN,,0,0,0,,{\an8\move(995.0,931.6,995.0,900.8)\fs84.4\t(0,7670,\fs57.5)\fad(250,420)\1a&HFF&\3c&H140C08&\bord7\blur8}But I thought it was just a rumor...
+Dialogue: 16,0:00:56.13,0:01:03.80,SIGN,,0,0,0,,{\an8\move(995.0,931.6,995.0,900.8)\fs84.4\t(0,7670,\fs57.5)\fad(250,420)\bord0\blur0.5}But I thought it was just a rumor...
+Dialogue: 15,0:00:58.33,0:01:03.40,SIGN,,0,0,0,,{\an8\move(719.7,649.2,764.3,611.6)\fs76.7\t(0,5070,\fs58.9)\fad(250,420)\1a&HFF&\3c&H140C08&\bord7\blur8}There's a werewolf... hiding among us?!
+Dialogue: 16,0:00:58.33,0:01:03.40,SIGN,,0,0,0,,{\an8\move(719.7,649.2,764.3,611.6)\fs76.7\t(0,5070,\fs58.9)\fad(250,420)\bord0\blur0.5}There's a werewolf... hiding among us?!
+Dialogue: 15,0:01:01.95,0:01:07.45,SIGN,,0,0,0,,{\an4\move(1420.9,298.1,1387.1,360.4)\fs78.0\t(0,5500,\fs58.7)\fad(250,420)\1a&HFF&\3c&H140C08&\bord7\blur8}Eek! Just now...
+Dialogue: 16,0:01:01.95,0:01:07.45,SIGN,,0,0,0,,{\an4\move(1420.9,298.1,1387.1,360.4)\fs78.0\t(0,5500,\fs58.7)\fad(250,420)\bord0\blur0.5}Eek! Just now...
+Dialogue: 15,0:01:01.95,0:01:07.45,SIGN,,0,0,0,,{\an4\move(1420.9,366.6,1387.1,412.0)\fs78.0\t(0,5500,\fs58.7)\fad(250,420)\1a&HFF&\3c&H140C08&\bord7\blur8}at the window!!
+Dialogue: 16,0:01:01.95,0:01:07.45,SIGN,,0,0,0,,{\an4\move(1420.9,366.6,1387.1,412.0)\fs78.0\t(0,5500,\fs58.7)\fad(250,420)\bord0\blur0.5}at the window!!
+Dialogue: 15,0:01:04.80,0:01:09.07,SIGN,,0,0,0,,{\an6\move(421.5,461.6,457.4,468.2)\fs71.5\t(0,4270,\fs56.6)\fad(250,420)\1a&HFF&\3c&H140C08&\bord7\blur8}But you
+Dialogue: 16,0:01:04.80,0:01:09.07,SIGN,,0,0,0,,{\an6\move(421.5,461.6,457.4,468.2)\fs71.5\t(0,4270,\fs56.6)\fad(250,420)\bord0\blur0.5}But you
+Dialogue: 15,0:01:04.80,0:01:09.07,SIGN,,0,0,0,,{\an6\move(421.5,524.4,457.4,517.8)\fs71.5\t(0,4270,\fs56.6)\fad(250,420)\1a&HFF&\3c&H140C08&\bord7\blur8}promised!
+Dialogue: 16,0:01:04.80,0:01:09.07,SIGN,,0,0,0,,{\an6\move(421.5,524.4,457.4,517.8)\fs71.5\t(0,4270,\fs56.6)\fad(250,420)\bord0\blur0.5}promised!
+Dialogue: 15,0:01:06.27,0:01:11.73,SIGN,,0,0,0,,{\an8\move(947.6,538.3,1000.0,501.7)\fs70.6\t(0,5460,\fs53.2)\fad(250,420)\1a&HFF&\3c&H140C08&\bord7\blur8}Who...? Who is it?!
+Dialogue: 16,0:01:06.27,0:01:11.73,SIGN,,0,0,0,,{\an8\move(947.6,538.3,1000.0,501.7)\fs70.6\t(0,5460,\fs53.2)\fad(250,420)\bord0\blur0.5}Who...? Who is it?!
+Dialogue: 15,0:01:07.97,0:01:13.23,SIGN,,0,0,0,,{\an8\move(607.0,956.5,607.0,917.6)\fs70.9\t(0,5260,\fs54.2)\fad(250,420)\1a&HFF&\3c&H140C08&\bord7\blur8}No way... That has to be a lie!
+Dialogue: 16,0:01:07.97,0:01:13.23,SIGN,,0,0,0,,{\an8\move(607.0,956.5,607.0,917.6)\fs70.9\t(0,5260,\fs54.2)\fad(250,420)\bord0\blur0.5}No way... That has to be a lie!
+Dialogue: 15,0:01:10.33,0:01:14.73,SIGN,,0,0,0,,{\an4\move(1643.6,492.7,1617.2,498.1)\fs62.2\t(0,4400,\fs49.9)\fad(250,420)\1a&HFF&\3c&H140C08&\bord7\blur8}This is just
+Dialogue: 16,0:01:10.33,0:01:14.73,SIGN,,0,0,0,,{\an4\move(1643.6,492.7,1617.2,498.1)\fs62.2\t(0,4400,\fs49.9)\fad(250,420)\bord0\blur0.5}This is just
+Dialogue: 15,0:01:10.33,0:01:14.73,SIGN,,0,0,0,,{\an4\move(1643.6,547.3,1617.2,541.9)\fs62.2\t(0,4400,\fs49.9)\fad(250,420)\1a&HFF&\3c&H140C08&\bord7\blur8}too barbaric!
+Dialogue: 16,0:01:10.33,0:01:14.73,SIGN,,0,0,0,,{\an4\move(1643.6,547.3,1617.2,541.9)\fs62.2\t(0,4400,\fs49.9)\fad(250,420)\bord0\blur0.5}too barbaric!
+Dialogue: 15,0:01:12.90,0:01:17.05,SIGN,,0,0,0,,{\an7\move(425.9,604.6,368.8,615.2)\fs70.5\t(0,4150,\fs78.1)\fad(300,60)\1a&HFF&\3c&H140C08&\bord7\blur8}Sorry,
+Dialogue: 16,0:01:12.90,0:01:17.05,SIGN,,0,0,0,,{\an7\move(425.9,604.6,368.8,615.2)\fs70.5\t(0,4150,\fs78.1)\fad(300,60)\bord0\blur0.5}Sorry,
+Dialogue: 15,0:01:14.60,0:01:17.05,SIGN,,0,0,0,,{\an7\move(569.2,608.9,545.6,615.2)\fs73.6\t(0,2450,\fs78.1)\fad(300,60)\1a&HFF&\3c&H140C08&\bord7\blur8}but we're the ones who'll win in the end.
+Dialogue: 16,0:01:14.60,0:01:17.05,SIGN,,0,0,0,,{\an7\move(569.2,608.9,545.6,615.2)\fs73.6\t(0,2450,\fs78.1)\fad(300,60)\bord0\blur0.5}but we're the ones who'll win in the end.
+Dialogue: 15,0:02:14.90,0:02:19.40,SIGN,,0,0,0,,{\an8\pos(960,618)\fs71.8\fad(500,0)\1a&HFF&\3c&HFFFFFF&\bord8\blur7}Ikizulive Club! Werewolf
+Dialogue: 16,0:02:14.90,0:02:19.40,SIGN,,0,0,0,,{\an8\pos(960,618)\fs71.8\fad(500,0)\1c&H140A3C&\3c&HFFFFFF&\bord3.2\blur0.6}Ikizulive Club! Werewolf
+Dialogue: 15,0:02:19.40,0:02:23.95,SIGN,,0,0,0,,{\an8\pos(960,618)\fs71.8\fad(120,60)\1a&HFF&\3c&HFFFFFF&\bord8\blur7}Ikizulive Club! Werewolf begins soon
+Dialogue: 16,0:02:19.40,0:02:23.95,SIGN,,0,0,0,,{\an8\pos(960,618)\fs71.8\fad(120,60)\1c&H140A3C&\3c&HFFFFFF&\bord3.2\blur0.6}Ikizulive Club! Werewolf begins soon

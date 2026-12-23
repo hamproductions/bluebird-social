@@ -1,0 +1,472 @@
+{
+  "status": "approved",
+  "reviewedAt": "2026-12-23T15:38:09Z",
+  "tracks": [
+    {
+      "language": "en",
+      "label": "English",
+      "cues": [
+        {
+          "start": 0.95,
+          "end": 4.7,
+          "text": "You know, Polka finally figured it out.",
+          "speaker": "Polka"
+        },
+        {
+          "start": 6.1,
+          "end": 11.3,
+          "text": "I really, really loved this village.",
+          "speaker": "Polka"
+        },
+        {
+          "start": 14.7,
+          "end": 19.4,
+          "text": "The babbling of that stream,\nthe rustling of the faraway woods,",
+          "speaker": "Polka"
+        },
+        {
+          "start": 20.0,
+          "end": 24.0,
+          "text": "the little birds\nthat sang almost every day...",
+          "speaker": "Polka"
+        },
+        {
+          "start": 25.05,
+          "end": 28.8,
+          "text": "I loved it all. Every last bit of it.",
+          "speaker": "Polka"
+        },
+        {
+          "start": 32.2,
+          "end": 33.4,
+          "text": "So...",
+          "speaker": "Polka"
+        },
+        {
+          "start": 34.95,
+          "end": 36.4,
+          "text": "So, you see...",
+          "speaker": "Polka"
+        },
+        {
+          "start": 38.0,
+          "end": 40.6,
+          "text": "You...",
+          "speaker": "Polka"
+        },
+        {
+          "start": 42.0,
+          "end": 46.2,
+          "text": "You'd never leave this village, would you?",
+          "speaker": "Polka"
+        },
+        {
+          "start": 53.87,
+          "end": 56.05,
+          "text": "The werewolf... legend?",
+          "speaker": "Akira"
+        },
+        {
+          "start": 56.13,
+          "end": 58.28,
+          "text": "But I thought it was just a rumor..."
+        },
+        {
+          "start": 58.33,
+          "end": 61.85,
+          "text": "There's a werewolf... hiding among us?!"
+        },
+        {
+          "start": 61.95,
+          "end": 64.7,
+          "text": "Eek! Just now... at the window!!"
+        },
+        {
+          "start": 64.8,
+          "end": 66.2,
+          "text": "But you promised!",
+          "speaker": "Yukuri"
+        },
+        {
+          "start": 66.27,
+          "end": 67.92,
+          "text": "Who...? Who is it?!"
+        },
+        {
+          "start": 67.97,
+          "end": 70.28,
+          "text": "No way... That has to be a lie!"
+        },
+        {
+          "start": 70.33,
+          "end": 72.82,
+          "text": "This is just too barbaric!"
+        },
+        {
+          "start": 72.9,
+          "end": 77.1,
+          "text": "Sorry, but we're the ones\nwho'll win in the end.",
+          "speaker": "Shion"
+        },
+        {
+          "start": 82.9,
+          "end": 86.95,
+          "text": "The truth is, I can read people's minds.",
+          "speaker": "Noriko"
+        },
+        {
+          "start": 87.4,
+          "end": 89.85,
+          "text": "This stage belongs to me.",
+          "speaker": "Yukuri"
+        },
+        {
+          "start": 89.95,
+          "end": 94.3,
+          "text": "Found you, my cute little liar.",
+          "speaker": "Aurora"
+        },
+        {
+          "start": 94.5,
+          "end": 96.45,
+          "text": "Elementary!",
+          "speaker": "Miracle"
+        },
+        {
+          "start": 96.55,
+          "end": 100.85,
+          "text": "With human reason,\nI will slay the werewolf.",
+          "speaker": "Mai"
+        },
+        {
+          "start": 100.98,
+          "end": 103.5,
+          "text": "Isn't that a contradiction?",
+          "speaker": "Midori"
+        },
+        {
+          "start": 103.9,
+          "end": 107.45,
+          "text": "Ahaha! I see how it is.",
+          "speaker": "Shion"
+        },
+        {
+          "start": 107.6,
+          "end": 110.3,
+          "text": "I believe you.",
+          "speaker": "Akira"
+        },
+        {
+          "start": 110.4,
+          "end": 113.6,
+          "text": "Now, let's begin the discussion.",
+          "speaker": "Hanabi"
+        },
+        {
+          "start": 114.5,
+          "end": 117.6,
+          "text": "Oh, I get it now.",
+          "speaker": "Polka"
+        },
+        {
+          "start": 118.35,
+          "end": 119.95,
+          "text": "The werewolf is...",
+          "speaker": "Polka"
+        },
+        {
+          "start": 119.95,
+          "end": 121.12,
+          "text": "The werewolf is...",
+          "speaker": "Mai"
+        },
+        {
+          "start": 121.12,
+          "end": 122.14,
+          "text": "The werewolf is...",
+          "speaker": "Akira"
+        },
+        {
+          "start": 122.14,
+          "end": 123.38,
+          "text": "The werewolf is...",
+          "speaker": "Hanabi"
+        },
+        {
+          "start": 123.38,
+          "end": 124.44,
+          "text": "The werewolf is...",
+          "speaker": "Miracle"
+        },
+        {
+          "start": 124.44,
+          "end": 125.54,
+          "text": "The werewolf is...",
+          "speaker": "Noriko"
+        },
+        {
+          "start": 125.54,
+          "end": 126.46,
+          "text": "The werewolf is...",
+          "speaker": "Yukuri"
+        },
+        {
+          "start": 126.46,
+          "end": 127.88,
+          "text": "The werewolf is...",
+          "speaker": "Aurora"
+        },
+        {
+          "start": 127.88,
+          "end": 128.86,
+          "text": "The werewolf is...",
+          "speaker": "Midori"
+        },
+        {
+          "start": 128.86,
+          "end": 130.25,
+          "text": "The werewolf is...",
+          "speaker": "Shion"
+        },
+        {
+          "start": 130.3,
+          "end": 133.4,
+          "text": "...you!"
+        }
+      ]
+    },
+    {
+      "language": "ja",
+      "label": "日本語",
+      "cues": [
+        {
+          "start": 0.95,
+          "end": 4.7,
+          "text": "ポルカね、やっと分かったんだ。",
+          "speaker": "ポルカ"
+        },
+        {
+          "start": 6.1,
+          "end": 11.3,
+          "text": "ポルカはこの村が、とっても、とっても好きだったんだって。",
+          "speaker": "ポルカ"
+        },
+        {
+          "start": 14.7,
+          "end": 19.4,
+          "text": "あの川のせせらぎも、遠い森のさざめきも、",
+          "speaker": "ポルカ"
+        },
+        {
+          "start": 20.0,
+          "end": 24.0,
+          "text": "毎日のように歌う鳥さんたちの声も、",
+          "speaker": "ポルカ"
+        },
+        {
+          "start": 25.05,
+          "end": 28.8,
+          "text": "全部が全部、大好きで。",
+          "speaker": "ポルカ"
+        },
+        {
+          "start": 32.2,
+          "end": 33.4,
+          "text": "だから……",
+          "speaker": "ポルカ"
+        },
+        {
+          "start": 34.95,
+          "end": 36.4,
+          "text": "だからね、",
+          "speaker": "ポルカ"
+        },
+        {
+          "start": 38.0,
+          "end": 40.6,
+          "text": "……ちゃんは、",
+          "speaker": "ポルカ"
+        },
+        {
+          "start": 42.0,
+          "end": 46.2,
+          "text": "この村から出ていったりしないよね？",
+          "speaker": "ポルカ"
+        },
+        {
+          "start": 53.87,
+          "end": 56.05,
+          "text": "人狼……伝説？",
+          "speaker": "玲"
+        },
+        {
+          "start": 56.13,
+          "end": 58.28,
+          "text": "ただの噂話だって思ってたのに――"
+        },
+        {
+          "start": 58.33,
+          "end": 61.85,
+          "text": "人狼が……私たちの中に潜んでるっていうの！？"
+        },
+        {
+          "start": 61.95,
+          "end": 64.7,
+          "text": "きゃーっ！ ……今、窓にっ！！"
+        },
+        {
+          "start": 64.8,
+          "end": 66.2,
+          "text": "約束だって言ってたのにっ！",
+          "speaker": "ゆくり"
+        },
+        {
+          "start": 66.27,
+          "end": 67.92,
+          "text": "誰っ……誰なの！？"
+        },
+        {
+          "start": 67.97,
+          "end": 70.28,
+          "text": "嘘、そんなの絶対嘘っ！"
+        },
+        {
+          "start": 70.33,
+          "end": 72.82,
+          "text": "こんなの――野蛮すぎます！"
+        },
+        {
+          "start": 72.9,
+          "end": 77.1,
+          "text": "悪いね――最後に勝つのはボクたちだ",
+          "speaker": "翔音"
+        },
+        {
+          "start": 82.9,
+          "end": 86.95,
+          "text": "実は私、人の心が読めるんです。",
+          "speaker": "のりこ"
+        },
+        {
+          "start": 87.4,
+          "end": 89.85,
+          "text": "この舞台は、私のもの。",
+          "speaker": "ゆくり"
+        },
+        {
+          "start": 89.95,
+          "end": 94.3,
+          "text": "見つけちゃった。キュートな嘘つきさん。",
+          "speaker": "輝夜"
+        },
+        {
+          "start": 94.5,
+          "end": 96.45,
+          "text": "エレメンタリー！",
+          "speaker": "奇跡"
+        },
+        {
+          "start": 96.55,
+          "end": 100.85,
+          "text": "人としての合理性を持って、人狼を討つ。",
+          "speaker": "麻衣"
+        },
+        {
+          "start": 100.98,
+          "end": 103.5,
+          "text": "それって、矛盾していませんか？",
+          "speaker": "真緑"
+        },
+        {
+          "start": 103.9,
+          "end": 107.45,
+          "text": "あははは！ なるほどね。",
+          "speaker": "翔音"
+        },
+        {
+          "start": 107.6,
+          "end": 110.3,
+          "text": "私は信じてるよ。",
+          "speaker": "玲"
+        },
+        {
+          "start": 110.4,
+          "end": 113.6,
+          "text": "さあ、議論を始めましょう。",
+          "speaker": "花火"
+        },
+        {
+          "start": 114.5,
+          "end": 117.6,
+          "text": "そっか、分かっちゃった。",
+          "speaker": "ポルカ"
+        },
+        {
+          "start": 118.35,
+          "end": 119.95,
+          "text": "人狼は――",
+          "speaker": "ポルカ"
+        },
+        {
+          "start": 119.95,
+          "end": 121.12,
+          "text": "人狼は――",
+          "speaker": "麻衣"
+        },
+        {
+          "start": 121.12,
+          "end": 122.14,
+          "text": "人狼は――",
+          "speaker": "玲"
+        },
+        {
+          "start": 122.14,
+          "end": 123.38,
+          "text": "人狼は――",
+          "speaker": "花火"
+        },
+        {
+          "start": 123.38,
+          "end": 124.44,
+          "text": "人狼は――",
+          "speaker": "奇跡"
+        },
+        {
+          "start": 124.44,
+          "end": 125.54,
+          "text": "人狼は――",
+          "speaker": "のりこ"
+        },
+        {
+          "start": 125.54,
+          "end": 126.46,
+          "text": "人狼は――",
+          "speaker": "ゆくり"
+        },
+        {
+          "start": 126.46,
+          "end": 127.88,
+          "text": "人狼は――",
+          "speaker": "輝夜"
+        },
+        {
+          "start": 127.88,
+          "end": 128.86,
+          "text": "人狼は――",
+          "speaker": "真緑"
+        },
+        {
+          "start": 128.86,
+          "end": 130.25,
+          "text": "人狼は――",
+          "speaker": "翔音"
+        },
+        {
+          "start": 130.3,
+          "end": 133.4,
+          "text": "あなただ！"
+        }
+      ]
+    }
+  ]
+}
