@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T21:25:57Z",
+ "reviewedAt": "2026-12-23T07:33:39Z",
  "tracks": [
   {
    "language": "en",
@@ -89,7 +89,7 @@
     {
      "start": 1878.96,
      "end": 1885.82,
-     "text": "Okay, next! Everyone,\nare you being cute today?",
+     "text": "Okay, next! Hi! Are you\nall looking cute today?",
      "speaker": "Akane"
     },
     {
@@ -445,7 +445,7 @@
     {
      "start": 2205.26,
      "end": 2209.82,
-     "text": "So I'm the flubber now?\nThey're even expecting me to flub!"
+     "text": "So now I'm the one who flubs?\nThey're even waiting for it!"
     },
     {
      "start": 2209.98,
@@ -787,7 +787,7 @@
     {
      "start": 2513.3,
      "end": 2519.64,
-     "text": "We ran from total wrecks\nto not crying at all.",
+     "text": "We ran the whole range,\nfrom total wrecks to dry eyes.",
      "speaker": "Rina"
     },
     {
@@ -1285,7 +1285,7 @@
     {
      "start": 2992.95,
      "end": 3000.93,
-     "text": "So cute! Right up until the show,\nI couldn't really find my form,",
+     "text": "So cute! Right up until the show,\nI wasn't really on my game,",
      "speaker": "Ria"
     },
     {
@@ -1296,7 +1296,7 @@
     {
      "start": 3005.71,
      "end": 3009.92,
-     "text": "everyone really got things so lively,"
+     "text": "you all really got things going,"
     },
     {
      "start": 3009.92,
@@ -2113,7 +2113,7 @@
     {
      "start": 3744.89,
      "end": 3748.71,
-     "text": "Double meanings and everything,\nsuch stylish tricks!"
+     "text": "Double meanings and everything,\nsuch clever touches!"
     },
     {
      "start": 3748.71,
@@ -2391,7 +2391,7 @@
     {
      "start": 3967.46,
      "end": 3973.48,
-     "text": "With I, me, and Y, you, we can\nfight even in a world full of noise.",
+     "text": "With I for me and Y for you, we two\ncan take on even a world full of noise.",
      "speaker": "Aoi"
     },
     {
@@ -3465,7 +3465,7 @@
     {
      "start": 4789.73,
      "end": 4793.8,
-     "text": "It's such a surprise to be\ntold that! That startled me."
+     "text": "Aw, I didn't expect you to\nsay that! That startled me."
     },
     {
      "start": 4793.8,
@@ -4078,7 +4078,7 @@
     {
      "start": 5340.76,
      "end": 5349.4,
-     "text": "Sorry, sorry! We're really going for it.\nLooks like we're getting yayed.",
+     "text": "Sorry, sorry! We're going all out.\nFeels like we're getting yayed at.",
      "speaker": "Aiha"
     },
     {
@@ -4461,7 +4461,7 @@
     {
      "start": 5706.17,
      "end": 5712.33,
-     "text": "I'm making all sorts of faces.\nKokoro makes so many faces, so please do!"
+     "text": "We're making all kinds of faces.\nKokoro makes so many, so please look!"
     },
     {
      "start": 5712.33,
@@ -5118,7 +5118,7 @@
     {
      "start": 6245.89,
      "end": 6250.55,
-     "text": "LoveLive! Bluebird's fifth live stream,\nand it's almost time to say goodbye.",
+     "text": "LOVELIVE! BLUEBIRD's fifth live stream,\nand it's almost time to say goodbye.",
      "speaker": "Rina"
     },
     {
@@ -5659,13 +5659,13 @@
     {
      "start": 2155.17,
      "end": 2162.22,
-     "text": "坂野愛羽です。鮭のベイベー、\n縮めて鮭ちゃんって覚えてくださーい。そうそう",
+     "text": "坂野愛羽です。シャケのベイベー、\n縮めてシャケちゃんって覚えてくださーい。そうそう",
      "speaker": "坂野"
     },
     {
      "start": 2162.26,
      "end": 2165.76,
-     "text": "鮭だよ。5回目ですね。5回目って",
+     "text": "シャケだよ。5回目ですね。5回目って",
      "speaker": "坂野"
     },
     {
@@ -9601,7 +9601,7 @@
     {
      "start": 5574.94,
      "end": 5579.42,
-     "text": "イキヅライブ原案の君野桜子さんが自ら執筆する",
+     "text": "イキヅライブ原案の公野櫻子さんが自ら執筆する",
      "speaker": "小戸森"
     },
     {

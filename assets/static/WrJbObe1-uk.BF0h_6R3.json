@@ -1,6 +1,6 @@
 {
  "status": "approved",
- "reviewedAt": "2026-12-22T21:20:20Z",
+ "reviewedAt": "2026-12-23T07:33:39Z",
  "tracks": [
   {
    "language": "en",
@@ -115,7 +115,7 @@
     {
      "start": 1904.01,
      "end": 1909.46,
-     "text": "Um, please call me Koto-chan!\nKoto-chan, your 2026",
+     "text": "Um, please call me Koto-chan!\nKoto-chan's 2026",
      "speaker": "Honoka"
     },
     {
@@ -257,13 +257,13 @@
     {
      "start": 2022.1,
      "end": 2026.76,
-     "text": "Low on girl power, not two-faced,\nbeautiful code and logical thinking.",
+     "text": "Not very girly, no hidden side,\nloves beautiful code and logic,",
      "speaker": "Rina"
     },
     {
      "start": 2026.8,
      "end": 2032.75,
-     "text": "I'm Mai-Mai, lover of TRON PCs,\nMai Azabu. Nice to meet you.",
+     "text": "and TRON PCs: I'm Mai-Mai,\nMai Azabu. Nice to meet you.",
      "speaker": "Rina"
     },
     {
@@ -471,7 +471,7 @@
     {
      "start": 2197.14,
      "end": 2200.22,
-     "text": "I'm the super patissier written\n\"kiseki\" but read \"Miracle\",",
+     "text": "I'm the super patissiere written\n\"kiseki\", read \"Miracle\",",
      "speaker": "Aiha"
     },
     {
@@ -1221,19 +1221,19 @@
     {
      "start": 2814.23,
      "end": 2817.27,
-     "text": "Noriko-chan eating sweets so deliciously,",
+     "text": "seeing Noriko-chan enjoy\nher sweets so much,",
      "speaker": "Ria"
     },
     {
      "start": 2817.27,
      "end": 2821.71,
-     "text": "and how cute she is and how well she eats,",
+     "text": "and Miracle-chan praising how cute\nshe is and how heartily she eats:",
      "speaker": "Ria"
     },
     {
      "start": 2821.71,
      "end": 2824.27,
-     "text": "and Miracle-chan praising it. So lovely!",
+     "text": "their dynamic was so lovely.",
      "speaker": "Ria"
     },
     {
@@ -1391,7 +1391,7 @@
     {
      "start": 2947.34,
      "end": 2951.47,
-     "text": "but she's actually calling out\nfree-spirited Miracle properly,",
+     "text": "but she's actually giving\nfree-spirited Miracle proper comebacks,",
      "speaker": "Aoi"
     },
     {
@@ -1977,7 +1977,7 @@
     {
      "start": 3424.93,
      "end": 3430.16,
-     "text": "Like, um, there was coming to\nTokyo, and at times like that,",
+     "text": "Um, like when she came to Tokyo,\nand at times like that,",
      "speaker": "Ria, Seri"
     },
     {
@@ -2157,7 +2157,7 @@
     {
      "start": 3570.77,
      "end": 3577.12,
-     "text": "A butterfly, so did they mean Hanabi-chan?\nNot sure, but I decided that,",
+     "text": "A butterfly, so did they mean Hanabi-chan?\nNo idea, but I've decided so,",
      "speaker": "Akane"
     },
     {
@@ -3039,7 +3039,7 @@
     {
      "start": 4278.44,
      "end": 4280.66,
-     "text": "First, collecting chemical lights!",
+     "text": "First, collecting glow sticks!",
      "speaker": "Honoka"
     },
     {
@@ -3291,7 +3291,7 @@
     {
      "start": 4492.07,
      "end": 4494.63,
-     "text": "may we protect Earth's\nfuture with many people.",
+     "text": "let's protect Earth's\nfuture with lots of people.",
      "speaker": "Honoka"
     },
     {
@@ -3368,13 +3368,13 @@
     {
      "start": 4544.12,
      "end": 4551.06,
-     "text": "But it's all precious experience toward\nbeing a super patissier who brings smiles.",
+     "text": "But it's all precious experience to\nbecome a super patissiere of smiles.",
      "speaker": "Aiha"
     },
     {
      "start": 4551.06,
      "end": 4555.74,
-     "text": "Me too. In trying to get lots of\npeople to love Ikizulive Club,",
+     "text": "As for me, in trying to get lots\nof people to love Ikizulive Club,",
      "speaker": "Aiha"
     },
     {
@@ -3918,7 +3918,7 @@
     {
      "start": 4952.61,
      "end": 4957.65,
-     "text": "At 1st LIVE, so that Akira Goto and\nIkizulive reach even more of you,",
+     "text": "At 1st LIVE, so Akira Goto and\nIkizulive reach even more people,",
      "speaker": "Seri"
     },
     {
