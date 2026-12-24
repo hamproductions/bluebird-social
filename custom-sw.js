@@ -2,12 +2,16 @@ const CHECK_INTERVAL = 60 * 60 * 1000; // 1 hour
 
 const TRANSLATIONS = {
   en: {
-    title: 'New Content Available!',
-    body: (count) => `New history data has been added! (${count} items)`
+    title: 'New posts on Bluebird Social',
+    body: 'Open the site to read them.'
   },
   ja: {
-    title: '新しい更新があります',
-    body: (count) => `${count}件の新しいデータが見つかりました。`
+    title: '新しいポストがあります',
+    body: 'サイトを開くと読めます。'
+  },
+  ko: {
+    title: '새 게시물이 있습니다',
+    body: '사이트를 열면 읽을 수 있습니다.'
   }
 };
 
@@ -45,7 +49,7 @@ async function checkForUpdates() {
         if (!isAppVisible && self.Notification.permission === 'granted') {
             const texts = TRANSLATIONS[currentLanguage] || TRANSLATIONS['en'];
             self.registration.showNotification(texts.title, {
-              body: texts.body(data.length),
+              body: texts.body,
               icon: '/pwa-192x192.png',
               requireInteraction: true
             });
@@ -68,8 +72,8 @@ self.addEventListener('message', (event) => {
     console.log('SW: Received TEST_NOTIFICATION request');
     if (self.Notification.permission === 'granted') {
       console.log('SW: Permission granted, attempting to show notification...');
-      self.registration.showNotification('Test Notification', {
-        body: 'This is a test notification from the Service Worker!',
+      self.registration.showNotification('Bluebird Social', {
+        body: 'Notifications work.',
         icon: '/pwa-192x192.png',
         requireInteraction: true // Keep it visible
       })
