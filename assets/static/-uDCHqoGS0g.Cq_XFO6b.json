@@ -1,6 +1,6 @@
 {
   "status": "approved",
-  "reviewedAt": "2026-12-27T13:12:45Z",
+  "reviewedAt": "2026-12-27T14:14:06Z",
   "tracks": [
     {
       "language": "en",
@@ -183,11 +183,11 @@
         },
         {
           "start": 176.24,
-          "end": 182.25,
+          "end": 181.93,
           "text": "Even if you lose sight\nof what you want to do"
         },
         {
-          "start": 182.25,
+          "start": 181.93,
           "end": 187.3,
           "text": "You'll find it someday\nEven if you lose it, someday, someday..."
         },
@@ -544,16 +544,16 @@
         },
         {
           "start": 178.62,
-          "end": 180.34,
+          "end": 179.73,
           "text": "どこにあったか"
         },
         {
-          "start": 181.42,
-          "end": 182.25,
+          "start": 179.73,
+          "end": 181.93,
           "text": "見失っても"
         },
         {
-          "start": 182.25,
+          "start": 181.93,
           "end": 185.35,
           "text": "いつか見つかるかも"
         },

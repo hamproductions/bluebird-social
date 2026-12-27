@@ -1,6 +1,6 @@
 {
   "status": "approved",
-  "reviewedAt": "2026-12-27T13:12:45Z",
+  "reviewedAt": "2026-12-27T14:14:06Z",
   "tracks": [
     {
       "language": "en",
@@ -103,16 +103,16 @@
         },
         {
           "start": 92.44,
-          "end": 98.0,
+          "end": 97.44,
           "text": "These vague desires might\nbe the very first step (Yeah!)"
         },
         {
-          "start": 98.0,
-          "end": 103.43,
+          "start": 97.44,
+          "end": 103.88,
           "text": "Could the ones dreaming up something big\nBe us someday, someday?"
         },
         {
-          "start": 103.43,
+          "start": 103.88,
           "end": 109.26,
           "text": "It's a mystery, and that's why"
         },
@@ -218,16 +218,16 @@
         },
         {
           "start": 207.01,
-          "end": 212.54,
+          "end": 212.53,
           "text": "I need a hint to happiness\nIs there one out there? (No!)"
         },
         {
-          "start": 212.54,
-          "end": 218.06,
+          "start": 212.53,
+          "end": 218.51,
           "text": "If not, let's just make our own\nAs always, as always, in our own way,"
         },
         {
-          "start": 218.06,
+          "start": 218.51,
           "end": 224.5,
           "text": "let's keep looking forward,\nLooking forward, and moving ahead"
         },
@@ -273,26 +273,26 @@
         },
         {
           "start": 275.18,
-          "end": 280.5,
+          "end": 280.28,
           "text": "These vague desires might\nbe the very first step (Yeah!)"
         },
         {
-          "start": 280.5,
-          "end": 286.17,
+          "start": 280.28,
+          "end": 286.62,
           "text": "Could the ones dreaming up something big\nBe us someday, someday?"
         },
         {
-          "start": 286.17,
-          "end": 290.61,
+          "start": 286.62,
+          "end": 290.03,
           "text": "It's a mystery, and that's why"
         },
         {
-          "start": 290.61,
-          "end": 297.49,
+          "start": 290.03,
+          "end": 296.97,
           "text": "That's why, that's why we'll raise\nour voices the only way we can"
         },
         {
-          "start": 297.49,
+          "start": 296.97,
           "end": 307.26,
           "text": "Right here, right now,\nwill something new begin…?"
         }
@@ -419,22 +419,22 @@
         },
         {
           "start": 92.44,
-          "end": 98.0,
+          "end": 97.44,
           "text": "カタチなき想いこそ一歩目かもね (yeah)"
         },
         {
-          "start": 98.0,
-          "end": 103.43,
+          "start": 97.44,
+          "end": 100.48,
           "text": "大きな願いを描くのは"
         },
         {
-          "start": 103.43,
-          "end": 105.26,
+          "start": 100.48,
+          "end": 105.13,
           "text": "(いつか) いつかの僕らなのか謎だよ"
         },
         {
-          "start": 105.26,
-          "end": 107.77,
+          "start": 105.13,
+          "end": 107.78,
           "text": "謎だからこそ"
         },
         {
@@ -554,21 +554,21 @@
         },
         {
           "start": 207.01,
-          "end": 212.54,
+          "end": 212.53,
           "text": "シアワセのヒントが欲しい どこかにあるかい? (なーい!)"
         },
         {
-          "start": 212.54,
-          "end": 218.06,
+          "start": 212.53,
+          "end": 215.03,
           "text": "ないなら適当に作ろう"
         },
         {
-          "start": 218.06,
-          "end": 219.75,
+          "start": 215.03,
+          "end": 219.58,
           "text": "(いつも) いつもの僕らなりに前向いて"
         },
         {
-          "start": 219.75,
+          "start": 219.58,
           "end": 222.37,
           "text": "前向いて進もう"
         },
@@ -624,37 +624,37 @@
         },
         {
           "start": 275.18,
-          "end": 280.5,
+          "end": 280.28,
           "text": "カタチなき想いこそ一歩目かもね (yeah)"
         },
         {
-          "start": 280.5,
-          "end": 284.19,
+          "start": 280.28,
+          "end": 283.18,
           "text": "大きな願いを描くのは"
         },
         {
-          "start": 286.17,
-          "end": 287.96,
+          "start": 283.18,
+          "end": 287.83,
           "text": "(いつか) いつかの僕らなのか謎だよ"
         },
         {
-          "start": 287.96,
-          "end": 290.01,
+          "start": 287.83,
+          "end": 290.03,
           "text": "謎だからね"
         },
         {
-          "start": 290.01,
-          "end": 290.61,
-          "text": "いつもの僕らなりの声をあげてみよう"
-        },
-        {
-          "start": 290.61,
-          "end": 296.38,
+          "start": 290.03,
+          "end": 291.58,
           "text": "だからだから"
         },
         {
-          "start": 296.38,
-          "end": 307.55,
+          "start": 291.58,
+          "end": 296.97,
+          "text": "いつもの僕らなりの声をあげてみよう"
+        },
+        {
+          "start": 296.97,
+          "end": 307.65,
           "text": "いまはここで あたらしいこと始まる?"
         }
       ]

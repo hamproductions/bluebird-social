@@ -1,6 +1,6 @@
 {
   "status": "approved",
-  "reviewedAt": "2026-12-27T13:12:45Z",
+  "reviewedAt": "2026-12-27T14:14:06Z",
   "tracks": [
     {
       "language": "en",
@@ -103,16 +103,16 @@
         },
         {
           "start": 183.6,
-          "end": 189.16,
+          "end": 188.6,
           "text": "These vague desires might\nbe the very first step (Yeah!)"
         },
         {
-          "start": 189.16,
-          "end": 194.59,
+          "start": 188.6,
+          "end": 195.04,
           "text": "Could the ones dreaming up something big\nBe us someday, someday?"
         },
         {
-          "start": 194.59,
+          "start": 195.04,
           "end": 200.42,
           "text": "It's a mystery, and that's why"
         },
@@ -143,31 +143,31 @@
         },
         {
           "start": 229.5,
-          "end": 234.41,
+          "end": 234.9,
           "text": "Together, we flutter with joy;\nspring colors fill the world."
         },
         {
-          "start": 234.41,
+          "start": 234.9,
           "end": 237.94,
           "text": "See? There was no point in worrying"
         },
         {
           "start": 237.94,
-          "end": 240.6,
+          "end": 240.59,
           "text": "Hey, it's okay\nI love you"
         },
         {
-          "start": 240.6,
+          "start": 240.59,
           "end": 243.31,
           "text": "Dance with me"
         },
         {
           "start": 243.31,
-          "end": 247.5,
+          "end": 247.06,
           "text": "I'll make it a happy ending\nI'll make it"
         },
         {
-          "start": 247.5,
+          "start": 247.06,
           "end": 251.27,
           "text": "Let's make it, yay!"
         },
@@ -258,16 +258,16 @@
         },
         {
           "start": 341.78,
-          "end": 344.25,
+          "end": 345.01,
           "text": "I'm invincible when I wear it.\nStronger—and freer."
         },
         {
-          "start": 344.25,
-          "end": 347.82,
+          "start": 345.01,
+          "end": 347.88,
           "text": "May the 84,000 yakshas protect me\nI'll make a stand-fight!"
         },
         {
-          "start": 347.82,
+          "start": 347.88,
           "end": 351.36,
           "text": "Jo - The bell gongs\nHa - Cast off the mooring"
         },
@@ -1084,22 +1084,22 @@
         },
         {
           "start": 183.6,
-          "end": 189.16,
+          "end": 188.6,
           "text": "カタチなき想いこそ一歩目かもね (yeah)"
         },
         {
-          "start": 189.16,
-          "end": 194.59,
+          "start": 188.6,
+          "end": 191.64,
           "text": "大きな願いを描くのは"
         },
         {
-          "start": 194.59,
-          "end": 196.42,
+          "start": 191.64,
+          "end": 196.29,
           "text": "(いつか) いつかの僕らなのか謎だよ"
         },
         {
-          "start": 196.42,
-          "end": 198.93,
+          "start": 196.29,
+          "end": 198.94,
           "text": "謎だからこそ"
         },
         {
@@ -1139,37 +1139,37 @@
         },
         {
           "start": 229.5,
-          "end": 232.4,
+          "end": 232.16,
           "text": "ふたり並びふわりときめく"
         },
         {
-          "start": 232.4,
-          "end": 234.41,
+          "start": 232.16,
+          "end": 234.9,
           "text": "世界にっちもさっちもどっちもこっちも春色"
         },
         {
-          "start": 234.41,
-          "end": 240.6,
+          "start": 234.9,
+          "end": 240.59,
           "text": "ほらね悩んで損した ねぇ大丈夫 愛してる"
         },
         {
-          "start": 240.6,
+          "start": 240.59,
           "end": 243.31,
           "text": "一緒に踊ろう"
         },
         {
           "start": 243.31,
-          "end": 245.91,
+          "end": 245.61,
           "text": "ハッピーエンドにいたします"
         },
         {
-          "start": 245.91,
-          "end": 246.44,
+          "start": 245.61,
+          "end": 247.06,
           "text": "いたします"
         },
         {
-          "start": 246.44,
-          "end": 255.77,
+          "start": 247.06,
+          "end": 256.1,
           "text": "いたしましょ？"
         },
         {
@@ -1304,13 +1304,18 @@
         },
         {
           "start": 341.78,
-          "end": 344.22,
+          "end": 344.06,
           "text": "袖通せば"
         },
         {
-          "start": 344.22,
+          "start": 344.06,
+          "end": 345.01,
+          "text": "限界フリーダム"
+        },
+        {
+          "start": 345.01,
           "end": 346.04,
-          "text": "限界フリーダム 加護もらうわ 八万四千夜叉"
+          "text": "加護もらうわ 八万四千夜叉"
         },
         {
           "start": 346.04,
