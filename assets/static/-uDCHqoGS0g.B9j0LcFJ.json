@@ -1,6 +1,6 @@
 {
   "status": "approved",
-  "reviewedAt": "2026-12-27T14:14:06Z",
+  "reviewedAt": "2026-12-28T06:38:12Z",
   "tracks": [
     {
       "language": "en",
@@ -128,11 +128,11 @@
         },
         {
           "start": 122.45,
-          "end": 127.76,
+          "end": 127.77,
           "text": "A tiny ambition bursts into a pirouette\nTwirling, slipping, and getting back up!"
         },
         {
-          "start": 127.76,
+          "start": 127.77,
           "end": 133.5,
           "text": "Cheers reach the sky—dan dan dan (shining)\nYour dreams—dan dan dan (shining bright)"
         },
@@ -424,16 +424,21 @@
         },
         {
           "start": 124.67,
-          "end": 126.53,
+          "end": 125.81,
           "text": "くるくるまわって"
         },
         {
-          "start": 126.53,
-          "end": 127.76,
+          "start": 125.81,
+          "end": 126.69,
+          "text": "すべって"
+        },
+        {
+          "start": 126.69,
+          "end": 127.77,
           "text": "立ちあがって！"
         },
         {
-          "start": 127.76,
+          "start": 127.77,
           "end": 130.68,
           "text": "エールは空へ Dan dan dan(きらきら)"
         },
