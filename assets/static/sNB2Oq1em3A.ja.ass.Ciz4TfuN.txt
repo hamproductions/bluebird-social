@@ -1,0 +1,58 @@
+[Script Info]
+Title: Ikizulive! LOVELIVE! BLUEBIRD, first video - Fansub
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EN,Urbanist Sub,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,20,20,20,1
+Style: JP,Rounded Mplus 1c Bold,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,20,20,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 20,0:00:12.56,0:00:14.44,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}数学が苦手すぎて
+Dialogue: 21,0:00:12.56,0:00:14.44,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\bord3.5\blur0.4}数学が苦手すぎて
+Dialogue: 20,0:00:14.44,0:00:16.80,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}高校受験に失敗した
+Dialogue: 21,0:00:14.44,0:00:16.80,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\bord3.5\blur0.4}高校受験に失敗した
+Dialogue: 20,0:00:16.97,0:00:19.40,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}足が勝手に踊り出す少女
+Dialogue: 21,0:00:16.97,0:00:19.40,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\bord3.5\blur0.4}足が勝手に踊り出す少女
+Dialogue: 20,0:00:19.40,0:00:21.90,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}高橋ポルカ、15歳。
+Dialogue: 21,0:00:19.40,0:00:21.90,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\bord3.5\blur0.4}高橋ポルカ、15歳。
+Dialogue: 20,0:00:23.05,0:00:24.94,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}先生に勧められるままに
+Dialogue: 21,0:00:23.05,0:00:24.94,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\bord3.5\blur0.4}先生に勧められるままに
+Dialogue: 20,0:00:24.94,0:00:28.20,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}進学を決めたネット高校に入学して
+Dialogue: 21,0:00:24.94,0:00:28.20,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\bord3.5\blur0.4}進学を決めたネット高校に入学して
+Dialogue: 20,0:00:28.43,0:00:30.20,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}衝撃を受ける。
+Dialogue: 21,0:00:28.43,0:00:30.20,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\bord3.5\blur0.4}衝撃を受ける。
+Dialogue: 20,0:00:32.21,0:00:34.49,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}そこには制服もない、
+Dialogue: 21,0:00:32.21,0:00:34.49,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\bord3.5\blur0.4}そこには制服もない、
+Dialogue: 20,0:00:34.49,0:00:35.81,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}教室もない、
+Dialogue: 21,0:00:34.49,0:00:35.81,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\bord3.5\blur0.4}教室もない、
+Dialogue: 20,0:00:35.81,0:00:37.21,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}グラウンドもない、
+Dialogue: 21,0:00:35.81,0:00:37.21,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\bord3.5\blur0.4}グラウンドもない、
+Dialogue: 20,0:00:37.21,0:00:39.65,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}学食も保健室もない。
+Dialogue: 21,0:00:37.21,0:00:39.65,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\bord3.5\blur0.4}学食も保健室もない。
+Dialogue: 20,0:00:40.18,0:00:41.80,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}でも、
+Dialogue: 21,0:00:40.18,0:00:41.80,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\bord3.5\blur0.4}でも、
+Dialogue: 20,0:00:42.02,0:00:44.35,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}自分だけの夢を持つ仲間と、
+Dialogue: 21,0:00:42.02,0:00:44.35,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\bord3.5\blur0.4}自分だけの夢を持つ仲間と、
+Dialogue: 20,0:00:44.35,0:00:46.40,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}自由な時間があった。
+Dialogue: 21,0:00:44.35,0:00:46.40,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\bord3.5\blur0.4}自由な時間があった。
+Dialogue: 20,0:00:47.56,0:00:49.50,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}何にもないなら、
+Dialogue: 21,0:00:47.56,0:00:49.50,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\bord3.5\blur0.4}何にもないなら、
+Dialogue: 20,0:00:49.54,0:00:51.70,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}自分たちで作ればいい。
+Dialogue: 21,0:00:49.54,0:00:51.70,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\bord3.5\blur0.4}自分たちで作ればいい。
+Dialogue: 20,0:00:53.04,0:00:54.82,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}何もなくても、
+Dialogue: 21,0:00:53.04,0:00:54.82,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\bord3.5\blur0.4}何もなくても、
+Dialogue: 20,0:00:54.82,0:00:57.02,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}何もできなくても、
+Dialogue: 21,0:00:54.82,0:00:57.02,JP,,0,0,0,,{\an2\pos(960,1016)\fs59\3c&H28140C&\bord3.5\blur0.4}何もできなくても、
+Dialogue: 20,0:00:57.20,0:00:58.22,JP,,0,0,0,,{\an2\pos(960,816)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}だからこそ、
+Dialogue: 21,0:00:57.20,0:00:58.22,JP,,0,0,0,,{\an2\pos(960,816)\fs59\3c&H28140C&\bord3.5\blur0.4}だからこそ、
+Dialogue: 20,0:00:58.22,0:01:00.08,JP,,0,0,0,,{\an2\pos(960,816)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}自分たちがやる気になれば、
+Dialogue: 21,0:00:58.22,0:01:00.08,JP,,0,0,0,,{\an2\pos(960,816)\fs59\3c&H28140C&\bord3.5\blur0.4}自分たちがやる気になれば、
+Dialogue: 20,0:01:00.08,0:01:02.00,JP,,0,0,0,,{\an2\pos(960,816)\fs59\3c&H28140C&\1c&H28140C&\bord5.4\blur0.8\alpha&H38&}何だってできるんだ。
+Dialogue: 21,0:01:00.08,0:01:02.00,JP,,0,0,0,,{\an2\pos(960,816)\fs59\3c&H28140C&\bord3.5\blur0.4}何だってできるんだ。

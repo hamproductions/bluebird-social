@@ -1,0 +1,246 @@
+[Script Info]
+Title: Announcement of the 2nd LIVE - Fansub
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EN,Urbanist Sub,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,20,20,20,1
+Style: JP,Rounded Mplus 1c Bold,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,20,20,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 6,0:04:01.07,0:04:07.80,JP,,0,0,0,,{\an1\pos(572.9,1050)\fs54.0\3c&H120A06&\bord4\blur0.5}どうなっちゃってもこころからの願い探そう
+Dialogue: 10,0:04:01.07,0:04:07.80,JP,,0,0,0,,{\an2\pos(1173,1001)\fs28\fscx100\3c&H120A06&\bord3\blur0.4}ねが
+Dialogue: 10,0:04:01.07,0:04:07.80,JP,,0,0,0,,{\an2\pos(1250,1001)\fs28\fscx100\3c&H120A06&\bord3\blur0.4}さが
+Dialogue: 5,0:04:01.07,0:04:07.80,EN,,0,0,0,,{\an1\pos(448.8,977)\fs59.9\1a&HFF&\bord11\blur10\clip(423,867,423,1017)\t(450,500,\clip(423,867,535,1017))\t(500,892,\clip(423,867,599,1017))\t(892,1153,\clip(423,867,699,1017))\t(1153,1794,\clip(423,867,758,1017))\t(1794,2677,\clip(423,867,835,1017))\t(2677,2857,\clip(423,867,897,1017))\t(2857,3077,\clip(423,867,948,1017))\t(3077,3218,\clip(423,867,991,1017))\t(3218,3418,\clip(423,867,1055,1017))\t(3418,3759,\clip(423,867,1101,1017))\t(3759,4100,\clip(423,867,1163,1017))\t(4100,4568,\clip(423,867,1225,1017))\t(4568,4922,\clip(423,867,1281,1017))\t(4922,5162,\clip(423,867,1293,1017))\t(5162,5433,\clip(423,867,1352,1017))\t(5433,5674,\clip(423,867,1408,1017))\t(5674,5849,\clip(423,867,1453,1017))\t(5849,5924,\clip(423,867,1478,1017))}{\1c&HF8C64C&\3c&HF8C64C&}dou nacchatte mo kokoro kara no negai sagasou
+Dialogue: 8,0:04:01.07,0:04:07.80,EN,,0,0,0,,{\an1\pos(448.8,977)\fs59.9\3c&H120A06&\bord4.6\blur0.5}dou nacchatte mo kokoro kara no negai sagasou
+Dialogue: 9,0:04:01.07,0:04:07.80,EN,,0,0,0,,{\an1\pos(448.8,977)\fs59.9\clip(423,867,423,1017)\t(450,500,\clip(423,867,528,1017))\t(500,892,\clip(423,867,592,1017))\t(892,1153,\clip(423,867,692,1017))\t(1153,1794,\clip(423,867,751,1017))\t(1794,2677,\clip(423,867,828,1017))\t(2677,2857,\clip(423,867,890,1017))\t(2857,3077,\clip(423,867,941,1017))\t(3077,3218,\clip(423,867,984,1017))\t(3218,3418,\clip(423,867,1048,1017))\t(3418,3759,\clip(423,867,1094,1017))\t(3759,4100,\clip(423,867,1156,1017))\t(4100,4568,\clip(423,867,1218,1017))\t(4568,4922,\clip(423,867,1274,1017))\t(4922,5162,\clip(423,867,1286,1017))\t(5162,5433,\clip(423,867,1345,1017))\t(5433,5674,\clip(423,867,1401,1017))\t(5674,5849,\clip(423,867,1446,1017))\t(5849,5924,\clip(423,867,1471,1017))}{\1c&HF8C64C&\3c&HF8C64C&}dou nacchatte mo kokoro kara no negai sagasou
+Dialogue: 5,0:04:13.62,0:04:17.24,EN,,0,0,0,,{\an1\pos(783.5,977)\fs59.9\1a&HFF&\bord11\blur10\clip(758,867,758,1017)\t(450,1426,\clip(758,867,976,1017))\t(1426,2822,\clip(758,867,1143,1017))}{\1c&HF8C64C&\3c&HF8C64C&}Dou-Da? DOING!
+Dialogue: 8,0:04:13.62,0:04:17.24,EN,,0,0,0,,{\an1\pos(783.5,977)\fs59.9\3c&H120A06&\bord4.6\blur0.5}Dou-Da? DOING!
+Dialogue: 9,0:04:13.62,0:04:17.24,EN,,0,0,0,,{\an1\pos(783.5,977)\fs59.9\clip(758,867,758,1017)\t(450,1426,\clip(758,867,969,1017))\t(1426,2822,\clip(758,867,1136,1017))}{\1c&HF8C64C&\3c&HF8C64C&}Dou-Da? DOING!
+Dialogue: 19,0:04:01.07,0:04:03.75,EN,,0,0,0,,{\an8\pos(960,40)\fs50.5\fad(80,80)\1a&HFF&\3a&H48&\bord8\blur8}{\1c&HF8C64C&\3c&HF8C64C&}What's gonna happen? Whatever happens,
+Dialogue: 20,0:04:01.07,0:04:03.75,EN,,0,0,0,,{\an8\pos(960,40)\fs50.5\fad(80,80)\bord3.8\blur0.6}{\1c&HF8C64C&\3c&H28140C&}What's gonna happen? Whatever happens,
+Dialogue: 19,0:04:03.75,0:04:09.80,EN,,0,0,0,,{\an8\pos(960,40)\fs50.5\fad(80,80)\1a&HFF&\3a&H48&\bord8\blur8}{\1c&HF8C64C&\3c&HF8C64C&}Search for your heart's desire
+Dialogue: 20,0:04:03.75,0:04:09.80,EN,,0,0,0,,{\an8\pos(960,40)\fs50.5\fad(80,80)\bord3.8\blur0.6}{\1c&HF8C64C&\3c&H28140C&}Search for your heart's desire
+Dialogue: 19,0:04:13.62,0:04:17.24,EN,,0,0,0,,{\an8\pos(960,40)\fs50.5\fad(80,80)\1a&HFF&\3a&H48&\bord8\blur8}{\1c&HF8C64C&\3c&HF8C64C&}Dou-Da? DOING!
+Dialogue: 20,0:04:13.62,0:04:17.24,EN,,0,0,0,,{\an8\pos(960,40)\fs50.5\fad(80,80)\bord3.8\blur0.6}{\1c&HF8C64C&\3c&H28140C&}Dou-Da? DOING!
+Dialogue: 20,0:00:06.20,0:00:10.30,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}It was like a festival. That was so much fun!
+Dialogue: 21,0:00:06.20,0:00:10.30,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H006F94&\bord2.9\blur0.4}It was like a festival. That was so much fun!
+Dialogue: 20,0:00:11.09,0:00:13.35,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}There's a mountain of things to improve, though.
+Dialogue: 21,0:00:11.09,0:00:13.35,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7E7066&\bord2.9\blur0.4}There's a mountain of things to improve, though.
+Dialogue: 20,0:00:14.25,0:00:14.78,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}But...
+Dialogue: 21,0:00:14.25,0:00:14.78,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7E7066&\bord2.9\blur0.4}But...
+Dialogue: 20,0:00:15.19,0:00:15.87,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}But?
+Dialogue: 21,0:00:15.19,0:00:15.87,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H006F94&\bord2.9\blur0.4}But?
+Dialogue: 20,0:00:17.91,0:00:19.30,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}I'm glad we did it.
+Dialogue: 21,0:00:17.91,0:00:19.30,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7E7066&\bord2.9\blur0.4}I'm glad we did it.
+Dialogue: 20,0:00:20.49,0:00:21.09,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}...Yeah!
+Dialogue: 21,0:00:20.49,0:00:21.09,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H006F94&\bord2.9\blur0.4}...Yeah!
+Dialogue: 20,0:00:21.60,0:00:24.32,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Yes! It was filled with love!
+Dialogue: 21,0:00:21.60,0:00:24.32,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7C1FD6&\bord2.9\blur0.4}Yes! It was filled with love!
+Dialogue: 20,0:00:24.53,0:00:26.10,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}What are you talking about?!
+Dialogue: 21,0:00:24.53,0:00:26.10,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7E7066&\bord2.9\blur0.4}What are you talking about?!
+Dialogue: 20,0:00:26.15,0:00:30.70,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Everyone's eyes on us, the cheers, that rush.
+Dialogue: 21,0:00:26.15,0:00:30.70,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HA67B1F&\bord2.9\blur0.4}Everyone's eyes on us, the cheers, that rush.
+Dialogue: 20,0:00:30.70,0:00:32.30,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}You felt it too, didn't you, Shion?
+Dialogue: 21,0:00:30.70,0:00:32.30,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HA67B1F&\bord2.9\blur0.4}You felt it too, didn't you, Shion?
+Dialogue: 20,0:00:32.50,0:00:34.38,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}That is what love is!
+Dialogue: 21,0:00:32.50,0:00:34.38,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7C1FD6&\bord2.9\blur0.4}That is what love is!
+Dialogue: 20,0:00:34.97,0:00:36.32,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Love, huh.
+Dialogue: 21,0:00:34.97,0:00:36.32,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7E7066&\bord2.9\blur0.4}Love, huh.
+Dialogue: 20,0:00:36.78,0:00:38.22,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}It's love.
+Dialogue: 21,0:00:36.78,0:00:38.22,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HA67B1F&\bord2.9\blur0.4}It's love.
+Dialogue: 20,0:00:38.66,0:00:39.70,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Yes!
+Dialogue: 21,0:00:38.66,0:00:39.70,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H50820B&\bord2.9\blur0.4}Yes!
+Dialogue: 20,0:00:39.70,0:00:42.88,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}It's the love of everyone at Love High!
+Dialogue: 21,0:00:39.70,0:00:42.88,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H50820B&\bord2.9\blur0.4}It's the love of everyone at Love High!
+Dialogue: 20,0:00:43.32,0:00:44.66,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}A meadow of light...
+Dialogue: 21,0:00:43.32,0:00:44.66,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H18843B&\bord2.9\blur0.4}A meadow of light...
+Dialogue: 20,0:00:45.31,0:00:47.19,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}So that's the view you get
+Dialogue: 21,0:00:45.31,0:00:47.19,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H18843B&\bord2.9\blur0.4}So that's the view you get
+Dialogue: 20,0:00:47.34,0:00:49.19,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}when that many people come together.
+Dialogue: 21,0:00:47.34,0:00:49.19,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H18843B&\bord2.9\blur0.4}when that many people come together.
+Dialogue: 20,0:00:49.79,0:00:51.70,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}All those people...
+Dialogue: 21,0:00:49.79,0:00:51.70,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HDA3693&\bord2.9\blur0.4}All those people...
+Dialogue: 20,0:00:52.50,0:00:55.51,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}They spent their time on us...
+Dialogue: 21,0:00:52.50,0:00:55.51,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HDA3693&\bord2.9\blur0.4}They spent their time on us...
+Dialogue: 20,0:00:56.61,0:01:00.61,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}and their money too, just to be there...
+Dialogue: 21,0:00:56.61,0:01:00.61,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HDA3693&\bord2.9\blur0.4}and their money too, just to be there...
+Dialogue: 20,0:01:01.60,0:01:03.08,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Oh, right...
+Dialogue: 21,0:01:01.60,0:01:03.08,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H006F94&\bord2.9\blur0.4}Oh, right...
+Dialogue: 20,0:01:04.84,0:01:06.45,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}So that means lots of people
+Dialogue: 21,0:01:04.84,0:01:06.45,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H006F94&\bord2.9\blur0.4}So that means lots of people
+Dialogue: 20,0:01:06.77,0:01:10.54,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}pitched in for Ikizulive Club.
+Dialogue: 21,0:01:06.77,0:01:10.54,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H006F94&\bord2.9\blur0.4}pitched in for Ikizulive Club.
+Dialogue: 20,0:01:11.01,0:01:12.60,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Exactly.
+Dialogue: 21,0:01:11.01,0:01:12.60,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HC8741A&\bord2.9\blur0.4}Exactly.
+Dialogue: 20,0:01:12.64,0:01:14.72,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Going to a live isn't free, either.
+Dialogue: 21,0:01:12.64,0:01:14.72,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HC8741A&\bord2.9\blur0.4}Going to a live isn't free, either.
+Dialogue: 20,0:01:15.72,0:01:18.40,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Thanks to them, we've now got
+Dialogue: 21,0:01:15.72,0:01:18.40,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HC8741A&\bord2.9\blur0.4}Thanks to them, we've now got
+Dialogue: 20,0:01:18.45,0:01:20.35,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}plenty of money for the club.
+Dialogue: 21,0:01:18.45,0:01:20.35,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HC8741A&\bord2.9\blur0.4}plenty of money for the club.
+Dialogue: 20,0:01:21.46,0:01:23.60,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}With these earnings as our war chest,
+Dialogue: 21,0:01:21.46,0:01:23.60,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H2623CF&\bord2.9\blur0.4}With these earnings as our war chest,
+Dialogue: 20,0:01:24.46,0:01:28.70,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}we might be able to try something new, don't you think?
+Dialogue: 21,0:01:24.46,0:01:28.70,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H2623CF&\bord2.9\blur0.4}we might be able to try something new, don't you think?
+Dialogue: 20,0:01:29.10,0:01:29.84,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Ahem.
+Dialogue: 21,0:01:29.10,0:01:29.84,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7B3BCF&\bord2.9\blur0.4}Ahem.
+Dialogue: 20,0:01:30.74,0:01:32.50,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}So, with that,
+Dialogue: 21,0:01:30.74,0:01:32.50,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7B3BCF&\bord2.9\blur0.4}So, with that,
+Dialogue: 20,0:01:32.50,0:01:34.90,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}to celebrate Ikizulive Club growing,
+Dialogue: 21,0:01:32.50,0:01:34.90,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7B3BCF&\bord2.9\blur0.4}to celebrate Ikizulive Club growing,
+Dialogue: 20,0:01:35.00,0:01:37.90,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}let the Great Idea Contest begin!
+Dialogue: 21,0:01:35.00,0:01:37.90,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7B3BCF&\bord2.9\blur0.4}let the Great Idea Contest begin!
+Dialogue: 20,0:01:37.90,0:01:39.30,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Ready, set, go!
+Dialogue: 21,0:01:37.90,0:01:39.30,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7B3BCF&\bord2.9\blur0.4}Ready, set, go!
+Dialogue: 20,0:01:40.97,0:01:42.80,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}We could buy new training gear
+Dialogue: 21,0:01:40.97,0:01:42.80,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H18843B&\bord2.9\blur0.4}We could buy new training gear
+Dialogue: 20,0:01:43.00,0:01:44.60,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}and make how-to videos?
+Dialogue: 21,0:01:43.00,0:01:44.60,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H18843B&\bord2.9\blur0.4}and make how-to videos?
+Dialogue: 20,0:01:44.71,0:01:45.70,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}People would watch that!
+Dialogue: 21,0:01:44.71,0:01:45.70,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7B3BCF&\bord2.9\blur0.4}People would watch that!
+Dialogue: 20,0:01:46.00,0:01:48.70,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}How about building our very own theater?
+Dialogue: 21,0:01:46.00,0:01:48.70,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HA67B1F&\bord2.9\blur0.4}How about building our very own theater?
+Dialogue: 20,0:01:48.89,0:01:49.80,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Now that's big!
+Dialogue: 21,0:01:48.89,0:01:49.80,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7B3BCF&\bord2.9\blur0.4}Now that's big!
+Dialogue: 20,0:01:50.06,0:01:51.80,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}How about a tree-planting event?
+Dialogue: 21,0:01:50.06,0:01:51.80,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H50820B&\bord2.9\blur0.4}How about a tree-planting event?
+Dialogue: 20,0:01:51.80,0:01:52.80,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Very eco!
+Dialogue: 21,0:01:51.80,0:01:52.80,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7B3BCF&\bord2.9\blur0.4}Very eco!
+Dialogue: 20,0:01:53.27,0:01:53.80,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Um...
+Dialogue: 21,0:01:53.27,0:01:53.80,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HC8741A&\bord2.9\blur0.4}Um...
+Dialogue: 20,0:01:53.90,0:01:54.98,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Go ahead, Maimai!
+Dialogue: 21,0:01:53.90,0:01:54.98,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7B3BCF&\bord2.9\blur0.4}Go ahead, Maimai!
+Dialogue: 20,0:01:55.14,0:01:58.18,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}There's something I'd like to try too, but...
+Dialogue: 21,0:01:55.14,0:01:58.18,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HC8741A&\bord2.9\blur0.4}There's something I'd like to try too, but...
+Dialogue: 20,0:01:58.30,0:01:59.14,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}But?
+Dialogue: 21,0:01:58.30,0:01:59.14,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7B3BCF&\bord2.9\blur0.4}But?
+Dialogue: 20,0:02:04.10,0:02:04.60,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Give... back?
+Dialogue: 21,0:02:04.10,0:02:04.60,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H006F94&\bord2.9\blur0.4}Give... back?
+Dialogue: 20,0:02:04.62,0:02:06.70,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}All of Love High
+Dialogue: 21,0:02:04.62,0:02:06.70,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HC8741A&\bord2.9\blur0.4}All of Love High
+Dialogue: 20,0:02:06.70,0:02:08.17,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}has supported our club, so...
+Dialogue: 21,0:02:06.70,0:02:08.17,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HC8741A&\bord2.9\blur0.4}has supported our club, so...
+Dialogue: 20,0:02:09.02,0:02:09.73,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}well...
+Dialogue: 21,0:02:09.02,0:02:09.73,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HC8741A&\bord2.9\blur0.4}well...
+Dialogue: 20,0:02:10.60,0:02:11.70,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}I thought maybe we should
+Dialogue: 21,0:02:10.60,0:02:11.70,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HC8741A&\bord2.9\blur0.4}I thought maybe we should
+Dialogue: 20,0:02:11.70,0:02:13.60,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}do something for them in return.
+Dialogue: 21,0:02:11.70,0:02:13.60,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HC8741A&\bord2.9\blur0.4}do something for them in return.
+Dialogue: 20,0:02:14.96,0:02:16.84,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}...In return, huh.
+Dialogue: 21,0:02:14.96,0:02:16.84,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H18843B&\bord2.9\blur0.4}...In return, huh.
+Dialogue: 20,0:02:17.47,0:02:18.60,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Ahaha!
+Dialogue: 21,0:02:17.47,0:02:18.60,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H006F94&\bord2.9\blur0.4}Ahaha!
+Dialogue: 20,0:02:18.60,0:02:20.23,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Same idea as me!
+Dialogue: 21,0:02:18.60,0:02:20.23,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H006F94&\bord2.9\blur0.4}Same idea as me!
+Dialogue: 20,0:02:20.48,0:02:21.60,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Oh, come on...!
+Dialogue: 21,0:02:20.48,0:02:21.60,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HC8741A&\bord2.9\blur0.4}Oh, come on...!
+Dialogue: 20,0:02:23.26,0:02:24.01,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}You're right.
+Dialogue: 21,0:02:23.26,0:02:24.01,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H2623CF&\bord2.9\blur0.4}You're right.
+Dialogue: 20,0:02:24.26,0:02:26.37,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}We do owe them one.
+Dialogue: 21,0:02:24.26,0:02:26.37,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H2623CF&\bord2.9\blur0.4}We do owe them one.
+Dialogue: 20,0:02:26.90,0:02:29.40,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}I haven't come up with a plan yet, but...
+Dialogue: 21,0:02:26.90,0:02:29.40,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HC8741A&\bord2.9\blur0.4}I haven't come up with a plan yet, but...
+Dialogue: 20,0:02:29.64,0:02:31.17,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}What if we do another live?
+Dialogue: 21,0:02:29.64,0:02:31.17,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H006F94&\bord2.9\blur0.4}What if we do another live?
+Dialogue: 20,0:02:31.44,0:02:33.40,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Today was so much fun together!
+Dialogue: 21,0:02:31.44,0:02:33.40,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H006F94&\bord2.9\blur0.4}Today was so much fun together!
+Dialogue: 20,0:02:33.53,0:02:35.91,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Yeah, I like that.
+Dialogue: 21,0:02:33.53,0:02:35.91,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H18843B&\bord2.9\blur0.4}Yeah, I like that.
+Dialogue: 20,0:02:36.40,0:02:37.33,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}What does everyone think?
+Dialogue: 21,0:02:36.40,0:02:37.33,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H18843B&\bord2.9\blur0.4}What does everyone think?
+Dialogue: 20,0:02:39.79,0:02:40.68,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Then it's settled.
+Dialogue: 21,0:02:39.79,0:02:40.68,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H18843B&\bord2.9\blur0.4}Then it's settled.
+Dialogue: 20,0:02:40.90,0:02:42.20,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Okay!
+Dialogue: 21,0:02:40.90,0:02:42.20,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7B3BCF&\bord2.9\blur0.4}Okay!
+Dialogue: 20,0:02:42.30,0:02:43.60,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}All right, venue booked!
+Dialogue: 21,0:02:42.30,0:02:43.60,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7B3BCF&\bord2.9\blur0.4}All right, venue booked!
+Dialogue: 20,0:02:44.00,0:02:44.92,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Already?!
+Dialogue: 21,0:02:44.00,0:02:44.92,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HDA3693&\bord2.9\blur0.4}Already?!
+Dialogue: 20,0:02:47.04,0:02:49.05,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Um, hold on a second...
+Dialogue: 21,0:02:47.04,0:02:49.05,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HC8741A&\bord2.9\blur0.4}Um, hold on a second...
+Dialogue: 20,0:02:49.35,0:02:51.80,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Isn't this place way too big?!
+Dialogue: 21,0:02:49.35,0:02:51.80,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HC8741A&\bord2.9\blur0.4}Isn't this place way too big?!
+Dialogue: 20,0:02:51.80,0:02:54.20,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}We might get to see a whole new view.
+Dialogue: 21,0:02:51.80,0:02:54.20,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H18843B&\bord2.9\blur0.4}We might get to see a whole new view.
+Dialogue: 20,0:02:54.24,0:02:56.30,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}That may be true, but...
+Dialogue: 21,0:02:54.24,0:02:56.30,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HC8741A&\bord2.9\blur0.4}That may be true, but...
+Dialogue: 20,0:02:56.54,0:02:57.60,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Everyone helped us
+Dialogue: 21,0:02:56.54,0:02:57.60,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7B3BCF&\bord2.9\blur0.4}Everyone helped us
+Dialogue: 20,0:02:57.60,0:03:00.00,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}get all this money, so...
+Dialogue: 21,0:02:57.60,0:03:00.00,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7B3BCF&\bord2.9\blur0.4}get all this money, so...
+Dialogue: 20,0:03:00.17,0:03:01.30,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}A big thank-you!
+Dialogue: 21,0:03:00.17,0:03:01.30,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7B3BCF&\bord2.9\blur0.4}A big thank-you!
+Dialogue: 20,0:03:01.30,0:03:02.70,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}A big venue!
+Dialogue: 21,0:03:01.30,0:03:02.70,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7B3BCF&\bord2.9\blur0.4}A big venue!
+Dialogue: 20,0:03:02.70,0:03:04.50,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}And a big dream!
+Dialogue: 21,0:03:02.70,0:03:04.50,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7B3BCF&\bord2.9\blur0.4}And a big dream!
+Dialogue: 20,0:03:04.74,0:03:06.60,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Will that many people really come...?
+Dialogue: 21,0:03:04.74,0:03:06.60,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HC8741A&\bord2.9\blur0.4}Will that many people really come...?
+Dialogue: 20,0:03:06.60,0:03:07.90,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Why not?
+Dialogue: 21,0:03:06.60,0:03:07.90,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7C1FD6&\bord2.9\blur0.4}Why not?
+Dialogue: 20,0:03:07.90,0:03:09.80,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}It's our big chance
+Dialogue: 21,0:03:07.90,0:03:09.80,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7C1FD6&\bord2.9\blur0.4}It's our big chance
+Dialogue: 20,0:03:09.80,0:03:13.30,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}to send our love to so many more people!
+Dialogue: 21,0:03:09.80,0:03:13.30,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7C1FD6&\bord2.9\blur0.4}to send our love to so many more people!
+Dialogue: 20,0:03:13.52,0:03:14.60,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Right?
+Dialogue: 21,0:03:13.52,0:03:14.60,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7C1FD6&\bord2.9\blur0.4}Right?
+Dialogue: 20,0:03:15.09,0:03:17.00,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}A chance...
+Dialogue: 21,0:03:15.09,0:03:17.00,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H50820B&\bord2.9\blur0.4}A chance...
+Dialogue: 20,0:03:17.32,0:03:18.39,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}You're right.
+Dialogue: 21,0:03:17.32,0:03:18.39,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H50820B&\bord2.9\blur0.4}You're right.
+Dialogue: 20,0:03:18.71,0:03:20.70,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}It's the perfect opportunity
+Dialogue: 21,0:03:18.71,0:03:20.70,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H50820B&\bord2.9\blur0.4}It's the perfect opportunity
+Dialogue: 20,0:03:20.70,0:03:22.60,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}to show people what we do!
+Dialogue: 21,0:03:20.70,0:03:22.60,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H50820B&\bord2.9\blur0.4}to show people what we do!
+Dialogue: 20,0:03:23.16,0:03:24.28,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Exactly!
+Dialogue: 21,0:03:23.16,0:03:24.28,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7C1FD6&\bord2.9\blur0.4}Exactly!
+Dialogue: 20,0:03:25.00,0:03:28.20,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Well, it's not a bad goal to have.
+Dialogue: 21,0:03:25.00,0:03:28.20,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H7E7066&\bord2.9\blur0.4}Well, it's not a bad goal to have.
+Dialogue: 20,0:03:29.21,0:03:30.81,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}This is the moment that counts.
+Dialogue: 21,0:03:29.21,0:03:30.81,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H2623CF&\bord2.9\blur0.4}This is the moment that counts.
+Dialogue: 20,0:03:31.25,0:03:32.76,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Shall we go for it?
+Dialogue: 21,0:03:31.25,0:03:32.76,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H2623CF&\bord2.9\blur0.4}Shall we go for it?
+Dialogue: 20,0:03:33.75,0:03:34.50,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Phew...
+Dialogue: 21,0:03:33.75,0:03:34.50,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HC8741A&\bord2.9\blur0.4}Phew...
+Dialogue: 20,0:03:34.98,0:03:36.23,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Looks like it...
+Dialogue: 21,0:03:34.98,0:03:36.23,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HC8741A&\bord2.9\blur0.4}Looks like it...
+Dialogue: 20,0:03:37.20,0:03:39.00,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Yeah. We've got to do it.
+Dialogue: 21,0:03:37.20,0:03:39.00,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HC8741A&\bord2.9\blur0.4}Yeah. We've got to do it.
+Dialogue: 20,0:03:39.31,0:03:40.80,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Yay!
+Dialogue: 21,0:03:39.31,0:03:40.80,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H006F94&\bord2.9\blur0.4}Yay!
+Dialogue: 20,0:03:41.37,0:03:44.50,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Heehee, good for you, Polka.
+Dialogue: 21,0:03:41.37,0:03:44.50,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&HA67B1F&\bord2.9\blur0.4}Heehee, good for you, Polka.
+Dialogue: 20,0:03:44.74,0:03:45.48,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Yeah!
+Dialogue: 21,0:03:44.74,0:03:45.48,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H006F94&\bord2.9\blur0.4}Yeah!
+Dialogue: 20,0:03:46.23,0:03:48.85,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}I hope we all have fun with it.
+Dialogue: 21,0:03:46.23,0:03:48.85,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H006F94&\bord2.9\blur0.4}I hope we all have fun with it.
+Dialogue: 20,0:03:49.13,0:03:51.50,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Let's do even more before the next live,
+Dialogue: 21,0:03:49.13,0:03:51.50,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H2623CF&\bord2.9\blur0.4}Let's do even more before the next live,
+Dialogue: 20,0:03:51.71,0:03:54.20,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}and get Ikizulive Club known
+Dialogue: 21,0:03:51.71,0:03:54.20,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H2623CF&\bord2.9\blur0.4}and get Ikizulive Club known
+Dialogue: 20,0:03:54.20,0:03:55.68,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}far, far and wide!
+Dialogue: 21,0:03:54.20,0:03:55.68,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H2623CF&\bord2.9\blur0.4}far, far and wide!
+Dialogue: 20,0:03:56.11,0:03:57.40,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Yeah!
+Dialogue: 21,0:03:56.11,0:03:57.40,EN,,0,0,0,,{\an2\pos(960,906)\fs56.1\3c&H28140C&\bord2.9\blur0.4}Yeah!
+Dialogue: 30,0:02:00.60,0:02:02.90,EN,,0,0,0,,{\an2\pos(524,900)\fs58.3\3c&H28140C&\bord2.4\blur0.6\fad(120,120)}We should give back
+Dialogue: 30,0:02:00.60,0:02:02.90,EN,,0,0,0,,{\an2\pos(1366,900)\fs58.3\3c&H28140C&\bord2.4\blur0.6\fad(120,120)}We have to thank them!
+Dialogue: 30,0:02:37.50,0:02:39.40,EN,,0,0,0,,{\an2\pos(216,262)\fs41.1\3c&H28140C&\bord2.4\blur0.6\fad(120,120)}Sounds good.
+Dialogue: 30,0:02:37.50,0:02:39.40,EN,,0,0,0,,{\an2\pos(1120,180)\fs41.1\3c&H28140C&\bord2.4\blur0.6\fad(120,120)}Nice.
+Dialogue: 30,0:02:37.50,0:02:39.40,EN,,0,0,0,,{\an2\pos(232,716)\fs41.1\3c&H28140C&\bord2.4\blur0.6\fad(120,120)}Sounds fun!
+Dialogue: 30,0:02:37.50,0:02:39.40,EN,,0,0,0,,{\an2\pos(852,688)\fs41.1\3c&H28140C&\bord2.4\blur0.6\fad(120,120)}Well, why not?
+Dialogue: 30,0:02:37.50,0:02:39.40,EN,,0,0,0,,{\an2\pos(1688,716)\fs41.1\3c&H28140C&\bord2.4\blur0.6\fad(120,120)}I'm in!
+Dialogue: 30,0:02:37.50,0:02:39.40,EN,,0,0,0,,{\an2\pos(960,1022)\fs41.1\3c&H28140C&\bord2.4\blur0.6\fad(120,120)}No objections!
+Dialogue: 30,0:02:37.50,0:02:39.40,EN,,0,0,0,,{\an2\pos(1560,1004)\fs41.1\3c&H28140C&\bord2.4\blur0.6\fad(120,120)}Agreed!
+Dialogue: 30,0:02:45.30,0:02:46.60,EN,,0,0,0,,{\an2\pos(992,622)\fs41.1\3c&H28140C&\bord2.4\blur0.6\fad(120,120)}Amazing!
+Dialogue: 30,0:02:45.60,0:02:46.60,EN,,0,0,0,,{\an2\pos(704,346)\fs41.1\3c&H28140C&\bord2.4\blur0.6\fad(120,120)}Looks spacious.
+Dialogue: 30,0:04:02.60,0:04:06.90,EN,,0,0,0,,{\an2\pos(960,176)\fs51.4\3c&H28140C&\bord2.4\blur0.6\fad(120,120)}The 2nd LIVE is happening!
+Dialogue: 30,0:04:10.60,0:04:22.40,EN,,0,0,0,,{\an1\pos(155,408)\fs48.0\3c&H28140C&\bord2.4\blur0.6\fad(120,120)}Ikizulive Club! 2nd LIVE
+Dialogue: 30,0:04:10.60,0:04:22.40,EN,,0,0,0,,{\an1\pos(170,660)\fs48.0\3c&H28140C&\bord2.4\blur0.6\fad(120,120)}Dates: Saturday, September 19 and Sunday, September 20, 2026
+Dialogue: 30,0:04:12.00,0:04:22.40,EN,,0,0,0,,{\an1\pos(170,876)\fs48.0\3c&H28140C&\bord2.4\blur0.6\fad(120,120)}Venue: Keio Arena TOKYO

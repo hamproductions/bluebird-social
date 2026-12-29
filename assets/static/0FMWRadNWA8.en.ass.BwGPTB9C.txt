@@ -1,0 +1,177 @@
+[Script Info]
+Title: Anisama 2026 behind the scenes - Fansub
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EN,Urbanist Sub,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,20,20,20,1
+Style: JP,Rounded Mplus 1c Bold,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,20,20,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 6,0:02:21.99,0:02:24.23,JP,,0,0,0,,{\an1\pos(747.1,1050)\fs54.0\3c&H120A06&\bord4\blur0.5}それなら逃げださないで
+Dialogue: 10,0:02:21.99,0:02:24.23,JP,,0,0,0,,{\an2\pos(921,1001)\fs28\fscx100\3c&H120A06&\bord3\blur0.4}に
+Dialogue: 5,0:02:21.99,0:02:24.23,EN,,0,0,0,,{\an1\pos(697.6,977)\fs59.9\1a&HFF&\bord11\blur10\clip(672,867,672,1017)\t(450,590,\clip(672,867,750,1017))\t(590,670,\clip(672,867,794,1017))\t(670,769,\clip(672,867,858,1017))\t(769,1009,\clip(672,867,904,1017))\t(1009,1088,\clip(672,867,952,1017))\t(1088,1189,\clip(672,867,1006,1017))\t(1189,1447,\clip(672,867,1062,1017))\t(1447,1587,\clip(672,867,1110,1017))\t(1587,1986,\clip(672,867,1163,1017))\t(1986,2086,\clip(672,867,1175,1017))\t(2086,2185,\clip(672,867,1229,1017))}{\1c&HF7E68F&\3c&HF7E68F&}sore nara nigedasanaide
+Dialogue: 8,0:02:21.99,0:02:24.23,EN,,0,0,0,,{\an1\pos(697.6,977)\fs59.9\3c&H120A06&\bord4.6\blur0.5}sore nara nigedasanaide
+Dialogue: 9,0:02:21.99,0:02:24.23,EN,,0,0,0,,{\an1\pos(697.6,977)\fs59.9\clip(672,867,672,1017)\t(450,590,\clip(672,867,743,1017))\t(590,670,\clip(672,867,787,1017))\t(670,769,\clip(672,867,851,1017))\t(769,1009,\clip(672,867,897,1017))\t(1009,1088,\clip(672,867,945,1017))\t(1088,1189,\clip(672,867,999,1017))\t(1189,1447,\clip(672,867,1055,1017))\t(1447,1587,\clip(672,867,1103,1017))\t(1587,1986,\clip(672,867,1156,1017))\t(1986,2086,\clip(672,867,1168,1017))\t(2086,2185,\clip(672,867,1222,1017))}{\1c&HF7E68F&\3c&HF7E68F&}sore nara nigedasanaide
+Dialogue: 6,0:02:24.23,0:02:27.55,JP,,0,0,0,,{\an1\pos(660.8,1050)\fs54.0\3c&H120A06&\bord4\blur0.5}足りないよLOVE 足りないよLOVE
+Dialogue: 10,0:02:24.23,0:02:27.55,JP,,0,0,0,,{\an2\pos(680,1001)\fs28\fscx100\3c&H120A06&\bord3\blur0.4}た
+Dialogue: 10,0:02:24.23,0:02:27.55,JP,,0,0,0,,{\an2\pos(985,1001)\fs28\fscx100\3c&H120A06&\bord3\blur0.4}た
+Dialogue: 5,0:02:24.23,0:02:27.55,EN,,0,0,0,,{\an1\pos(620.5,977)\fs59.9\1a&HFF&\bord11\blur10\clip(595,867,595,1017)\t(92,314,\clip(595,867,672,1017))\t(314,536,\clip(595,867,702,1017))\t(536,759,\clip(595,867,755,1017))\t(759,982,\clip(595,867,767,1017))\t(982,1114,\clip(595,867,830,1017))\t(1114,1641,\clip(595,867,962,1017))\t(1641,1874,\clip(595,867,1017,1017))\t(1874,2106,\clip(595,867,1046,1017))\t(2106,2349,\clip(595,867,1100,1017))\t(2349,2591,\clip(595,867,1112,1017))\t(2591,2725,\clip(595,867,1175,1017))\t(2725,3262,\clip(595,867,1306,1017))}{\1c&HF8C64C&\3c&HF8C64C&}tarinai yo LOVE tarinai yo LOVE
+Dialogue: 8,0:02:24.23,0:02:27.55,EN,,0,0,0,,{\an1\pos(620.5,977)\fs59.9\3c&H120A06&\bord4.6\blur0.5}tarinai yo LOVE tarinai yo LOVE
+Dialogue: 9,0:02:24.23,0:02:27.55,EN,,0,0,0,,{\an1\pos(620.5,977)\fs59.9\clip(595,867,595,1017)\t(92,314,\clip(595,867,665,1017))\t(314,536,\clip(595,867,695,1017))\t(536,759,\clip(595,867,748,1017))\t(759,982,\clip(595,867,760,1017))\t(982,1114,\clip(595,867,823,1017))\t(1114,1641,\clip(595,867,955,1017))\t(1641,1874,\clip(595,867,1010,1017))\t(1874,2106,\clip(595,867,1039,1017))\t(2106,2349,\clip(595,867,1093,1017))\t(2349,2591,\clip(595,867,1105,1017))\t(2591,2725,\clip(595,867,1168,1017))\t(2725,3262,\clip(595,867,1299,1017))}{\1c&HF8C64C&\3c&HF8C64C&}tarinai yo LOVE tarinai yo LOVE
+Dialogue: 6,0:02:27.55,0:02:30.81,JP,,0,0,0,,{\an1\pos(572.9,1050)\fs54.0\3c&H120A06&\bord4\blur0.5}一緒にいたくって泣きそうだって知っといて
+Dialogue: 10,0:02:27.55,0:02:30.81,JP,,0,0,0,,{\an2\pos(612,1001)\fs28\fscx100\3c&H120A06&\bord3\blur0.4}いっしょ
+Dialogue: 10,0:02:27.55,0:02:30.81,JP,,0,0,0,,{\an2\pos(902,1001)\fs28\fscx100\3c&H120A06&\bord3\blur0.4}な
+Dialogue: 10,0:02:27.55,0:02:30.81,JP,,0,0,0,,{\an2\pos(1173,1001)\fs28\fscx100\3c&H120A06&\bord3\blur0.4}し
+Dialogue: 5,0:02:27.55,0:02:30.81,EN,,0,0,0,,{\an1\pos(551.5,977)\fs59.9\1a&HFF&\bord11\blur10\clip(525,867,525,1017)\t(40,542,\clip(525,867,570,1017))\t(542,903,\clip(525,867,662,1017))\t(903,1064,\clip(525,867,710,1017))\t(1064,1204,\clip(525,867,733,1017))\t(1204,1405,\clip(525,867,777,1017))\t(1405,1505,\clip(525,867,827,1017))\t(1505,1786,\clip(525,867,897,1017))\t(1786,1966,\clip(525,867,961,1017))\t(1966,2046,\clip(525,867,998,1017))\t(2046,2166,\clip(525,867,1044,1017))\t(2166,2227,\clip(525,867,1068,1017))\t(2227,2397,\clip(525,867,1136,1017))\t(2397,2628,\clip(525,867,1194,1017))\t(2628,2878,\clip(525,867,1263,1017))\t(2878,2993,\clip(525,867,1322,1017))\t(2993,3047,\clip(525,867,1333,1017))\t(3047,3169,\clip(525,867,1376,1017))}{\1c&H4AE0FF&\3c&H4AE0FF&}issho ni itaku tte nakisou datte shittoite
+Dialogue: 8,0:02:27.55,0:02:30.81,EN,,0,0,0,,{\an1\pos(551.5,977)\fs59.9\3c&H120A06&\bord4.6\blur0.5}issho ni itaku tte nakisou datte shittoite
+Dialogue: 9,0:02:27.55,0:02:30.81,EN,,0,0,0,,{\an1\pos(551.5,977)\fs59.9\clip(525,867,525,1017)\t(40,542,\clip(525,867,563,1017))\t(542,903,\clip(525,867,655,1017))\t(903,1064,\clip(525,867,703,1017))\t(1064,1204,\clip(525,867,726,1017))\t(1204,1405,\clip(525,867,770,1017))\t(1405,1505,\clip(525,867,820,1017))\t(1505,1786,\clip(525,867,890,1017))\t(1786,1966,\clip(525,867,954,1017))\t(1966,2046,\clip(525,867,991,1017))\t(2046,2166,\clip(525,867,1037,1017))\t(2166,2227,\clip(525,867,1061,1017))\t(2227,2397,\clip(525,867,1129,1017))\t(2397,2628,\clip(525,867,1187,1017))\t(2628,2878,\clip(525,867,1256,1017))\t(2878,2993,\clip(525,867,1315,1017))\t(2993,3047,\clip(525,867,1326,1017))\t(3047,3169,\clip(525,867,1369,1017))}{\1c&H4AE0FF&\3c&H4AE0FF&}issho ni itaku tte nakisou datte shittoite
+Dialogue: 6,0:02:30.81,0:02:32.39,JP,,0,0,0,,{\an1\pos(863.2,1050)\fs54.0\3c&H120A06&\bord4\blur0.5}願いよ届け
+Dialogue: 10,0:02:30.81,0:02:32.39,JP,,0,0,0,,{\an2\pos(883,1001)\fs28\fscx100\3c&H120A06&\bord3\blur0.4}ねが
+Dialogue: 10,0:02:30.81,0:02:32.39,JP,,0,0,0,,{\an2\pos(999,1001)\fs28\fscx100\3c&H120A06&\bord3\blur0.4}とど
+Dialogue: 5,0:02:30.81,0:02:32.39,EN,,0,0,0,,{\an1\pos(789.6,977)\fs59.9\1a&HFF&\bord11\blur10\clip(764,867,764,1017)\t(450,679,\clip(764,867,848,1017))\t(679,827,\clip(764,867,904,1017))\t(827,894,\clip(764,867,916,1017))\t(894,1055,\clip(764,867,979,1017))\t(1055,1244,\clip(764,867,1032,1017))\t(1244,1378,\clip(764,867,1087,1017))\t(1378,1459,\clip(764,867,1137,1017))}{\1c&HAE6FFF&\3c&HAE6FFF&}negai yo todoke
+Dialogue: 8,0:02:30.81,0:02:32.39,EN,,0,0,0,,{\an1\pos(789.6,977)\fs59.9\3c&H120A06&\bord4.6\blur0.5}negai yo todoke
+Dialogue: 9,0:02:30.81,0:02:32.39,EN,,0,0,0,,{\an1\pos(789.6,977)\fs59.9\clip(764,867,764,1017)\t(450,679,\clip(764,867,841,1017))\t(679,827,\clip(764,867,897,1017))\t(827,894,\clip(764,867,909,1017))\t(894,1055,\clip(764,867,972,1017))\t(1055,1244,\clip(764,867,1025,1017))\t(1244,1378,\clip(764,867,1080,1017))\t(1378,1459,\clip(764,867,1130,1017))}{\1c&HAE6FFF&\3c&HAE6FFF&}negai yo todoke
+Dialogue: 5,0:02:32.39,0:02:34.47,EN,,0,0,0,,{\an1\pos(733.0,977)\fs59.9\1a&HFF&\bord11\blur10\clip(707,867,707,1017)\t(450,913,\clip(707,867,907,1017))\t(913,1554,\clip(707,867,1066,1017))}{\1c&HF8C64C&\3c&HF8C64C&}REGAIN AGAIN (GO!)
+Dialogue: 8,0:02:32.39,0:02:34.47,EN,,0,0,0,,{\an1\pos(733.0,977)\fs59.9\3c&H120A06&\bord4.6\blur0.5}REGAIN AGAIN (GO!)
+Dialogue: 9,0:02:32.39,0:02:34.47,EN,,0,0,0,,{\an1\pos(733.0,977)\fs59.9\clip(707,867,707,1017)\t(450,913,\clip(707,867,900,1017))\t(913,1554,\clip(707,867,1059,1017))}{\1c&HF8C64C&\3c&HF8C64C&}REGAIN AGAIN (GO!)
+Dialogue: 6,0:02:58.73,0:03:02.68,JP,,0,0,0,,{\an1\pos(736.6,1050)\fs54.0\3c&H120A06&\bord4\blur0.5}My new life 始まりたい?
+Dialogue: 10,0:02:58.73,0:03:02.68,JP,,0,0,0,,{\an2\pos(985,1001)\fs28\fscx100\3c&H120A06&\bord3\blur0.4}はじ
+Dialogue: 5,0:02:58.73,0:03:02.68,EN,,0,0,0,,{\an1\pos(701.3,977)\fs59.9\1a&HFF&\bord11\blur10\clip(675,867,675,1017)\t(450,972,\clip(675,867,779,1017))\t(972,1433,\clip(675,867,881,1017))\t(1433,2024,\clip(675,867,958,1017))\t(2024,2315,\clip(675,867,1022,1017))\t(2315,2495,\clip(675,867,1046,1017))\t(2495,2635,\clip(675,867,1114,1017))\t(2635,3036,\clip(675,867,1144,1017))\t(3036,3056,\clip(675,867,1188,1017))\t(3056,3156,\clip(675,867,1226,1017))}{\1c&HF8C64C&\3c&HF8C64C&}My new life hajimaritai?
+Dialogue: 8,0:02:58.73,0:03:02.68,EN,,0,0,0,,{\an1\pos(701.3,977)\fs59.9\3c&H120A06&\bord4.6\blur0.5}My new life hajimaritai?
+Dialogue: 9,0:02:58.73,0:03:02.68,EN,,0,0,0,,{\an1\pos(701.3,977)\fs59.9\clip(675,867,675,1017)\t(450,972,\clip(675,867,772,1017))\t(972,1433,\clip(675,867,874,1017))\t(1433,2024,\clip(675,867,951,1017))\t(2024,2315,\clip(675,867,1015,1017))\t(2315,2495,\clip(675,867,1039,1017))\t(2495,2635,\clip(675,867,1107,1017))\t(2635,3036,\clip(675,867,1137,1017))\t(3036,3056,\clip(675,867,1181,1017))\t(3056,3156,\clip(675,867,1219,1017))}{\1c&HF8C64C&\3c&HF8C64C&}My new life hajimaritai?
+Dialogue: 6,0:03:07.69,0:03:14.41,JP,,0,0,0,,{\an1\pos(572.9,1050)\fs54.0\3c&H120A06&\bord4\blur0.5}どうなっちゃってもこころからの願い探そう
+Dialogue: 10,0:03:07.69,0:03:14.41,JP,,0,0,0,,{\an2\pos(1173,1001)\fs28\fscx100\3c&H120A06&\bord3\blur0.4}ねが
+Dialogue: 10,0:03:07.69,0:03:14.41,JP,,0,0,0,,{\an2\pos(1250,1001)\fs28\fscx100\3c&H120A06&\bord3\blur0.4}さが
+Dialogue: 5,0:03:07.69,0:03:14.41,EN,,0,0,0,,{\an1\pos(448.8,977)\fs59.9\1a&HFF&\bord11\blur10\clip(423,867,423,1017)\t(450,500,\clip(423,867,535,1017))\t(500,892,\clip(423,867,599,1017))\t(892,1153,\clip(423,867,699,1017))\t(1153,1794,\clip(423,867,758,1017))\t(1794,2677,\clip(423,867,835,1017))\t(2677,2857,\clip(423,867,897,1017))\t(2857,3077,\clip(423,867,948,1017))\t(3077,3218,\clip(423,867,991,1017))\t(3218,3418,\clip(423,867,1055,1017))\t(3418,3759,\clip(423,867,1101,1017))\t(3759,4100,\clip(423,867,1163,1017))\t(4100,4568,\clip(423,867,1225,1017))\t(4568,4922,\clip(423,867,1281,1017))\t(4922,5162,\clip(423,867,1293,1017))\t(5162,5433,\clip(423,867,1352,1017))\t(5433,5674,\clip(423,867,1408,1017))\t(5674,5849,\clip(423,867,1453,1017))\t(5849,5924,\clip(423,867,1478,1017))}{\1c&HF8C64C&\3c&HF8C64C&}dou nacchatte mo kokoro kara no negai sagasou
+Dialogue: 8,0:03:07.69,0:03:14.41,EN,,0,0,0,,{\an1\pos(448.8,977)\fs59.9\3c&H120A06&\bord4.6\blur0.5}dou nacchatte mo kokoro kara no negai sagasou
+Dialogue: 9,0:03:07.69,0:03:14.41,EN,,0,0,0,,{\an1\pos(448.8,977)\fs59.9\clip(423,867,423,1017)\t(450,500,\clip(423,867,528,1017))\t(500,892,\clip(423,867,592,1017))\t(892,1153,\clip(423,867,692,1017))\t(1153,1794,\clip(423,867,751,1017))\t(1794,2677,\clip(423,867,828,1017))\t(2677,2857,\clip(423,867,890,1017))\t(2857,3077,\clip(423,867,941,1017))\t(3077,3218,\clip(423,867,984,1017))\t(3218,3418,\clip(423,867,1048,1017))\t(3418,3759,\clip(423,867,1094,1017))\t(3759,4100,\clip(423,867,1156,1017))\t(4100,4568,\clip(423,867,1218,1017))\t(4568,4922,\clip(423,867,1274,1017))\t(4922,5162,\clip(423,867,1286,1017))\t(5162,5433,\clip(423,867,1345,1017))\t(5433,5674,\clip(423,867,1401,1017))\t(5674,5849,\clip(423,867,1446,1017))\t(5849,5924,\clip(423,867,1471,1017))}{\1c&HF8C64C&\3c&HF8C64C&}dou nacchatte mo kokoro kara no negai sagasou
+Dialogue: 5,0:03:20.23,0:03:23.85,EN,,0,0,0,,{\an1\pos(783.5,977)\fs59.9\1a&HFF&\bord11\blur10\clip(758,867,758,1017)\t(450,1426,\clip(758,867,976,1017))\t(1426,2822,\clip(758,867,1143,1017))}{\1c&HF8C64C&\3c&HF8C64C&}Dou-Da? DOING!
+Dialogue: 8,0:03:20.23,0:03:23.85,EN,,0,0,0,,{\an1\pos(783.5,977)\fs59.9\3c&H120A06&\bord4.6\blur0.5}Dou-Da? DOING!
+Dialogue: 9,0:03:20.23,0:03:23.85,EN,,0,0,0,,{\an1\pos(783.5,977)\fs59.9\clip(758,867,758,1017)\t(450,1426,\clip(758,867,969,1017))\t(1426,2822,\clip(758,867,1136,1017))}{\1c&HF8C64C&\3c&HF8C64C&}Dou-Da? DOING!
+Dialogue: 19,0:02:21.99,0:02:24.23,EN,,0,0,0,,{\an8\pos(960,40)\fs50.5\fad(80,80)\1a&HFF&\3a&H48&\bord8\blur8}{\1c&HF7E68F&\3c&HF7E68F&}So don't run away
+Dialogue: 20,0:02:21.99,0:02:24.23,EN,,0,0,0,,{\an8\pos(960,40)\fs50.5\fad(80,80)\bord3.8\blur0.6}{\1c&HF7E68F&\3c&H28140C&}So don't run away
+Dialogue: 19,0:02:24.23,0:02:26.07,EN,,0,0,0,,{\an8\pos(960,40)\fs50.5\fad(80,80)\1a&HFF&\3a&H48&\bord8\blur8}{\1c&HF8C64C&\3c&HF8C64C&}It's not enough LOVE
+Dialogue: 20,0:02:24.23,0:02:26.07,EN,,0,0,0,,{\an8\pos(960,40)\fs50.5\fad(80,80)\bord3.8\blur0.6}{\1c&HF8C64C&\3c&H28140C&}It's not enough LOVE
+Dialogue: 19,0:02:26.07,0:02:27.55,EN,,0,0,0,,{\an8\pos(960,40)\fs50.5\fad(80,80)\1a&HFF&\3a&H48&\bord8\blur8}{\1c&HF8C64C&\3c&HF8C64C&}It's not enough LOVE
+Dialogue: 20,0:02:26.07,0:02:27.55,EN,,0,0,0,,{\an8\pos(960,40)\fs50.5\fad(80,80)\bord3.8\blur0.6}{\1c&HF8C64C&\3c&H28140C&}It's not enough LOVE
+Dialogue: 19,0:02:27.55,0:02:30.81,EN,,0,0,0,,{\an8\pos(960,40)\fs50.5\fad(80,80)\1a&HFF&\3a&H48&\bord8\blur8}{\1c&H4AE0FF&\3c&H4AE0FF&}My desire to be with you makes
+Dialogue: 20,0:02:27.55,0:02:30.81,EN,,0,0,0,,{\an8\pos(960,40)\fs50.5\fad(80,80)\bord3.8\blur0.6}{\1c&H4AE0FF&\3c&H28140C&}My desire to be with you makes
+Dialogue: 19,0:02:27.55,0:02:30.81,EN,,0,0,0,,{\an8\pos(960,84)\fs50.5\fad(80,80)\1a&HFF&\3a&H48&\bord8\blur8}{\1c&H4AE0FF&\3c&H4AE0FF&}me want to cry
+Dialogue: 20,0:02:27.55,0:02:30.81,EN,,0,0,0,,{\an8\pos(960,84)\fs50.5\fad(80,80)\bord3.8\blur0.6}{\1c&H4AE0FF&\3c&H28140C&}me want to cry
+Dialogue: 19,0:02:30.81,0:02:34.83,EN,,0,0,0,,{\an8\pos(960,40)\fs50.5\fad(80,80)\1a&HFF&\3a&H48&\bord8\blur8}{\1c&HAE6FFF&\3c&HAE6FFF&}Let my wish{\1c&HF8C64C&\3c&HF8C64C&} reach you REGAIN AGAIN (GO!)
+Dialogue: 20,0:02:30.81,0:02:34.83,EN,,0,0,0,,{\an8\pos(960,40)\fs50.5\fad(80,80)\bord3.8\blur0.6}{\1c&HAE6FFF&\3c&H28140C&}Let my wish{\1c&HF8C64C&\3c&H28140C&} reach you REGAIN AGAIN (GO!)
+Dialogue: 19,0:02:58.73,0:03:02.68,EN,,0,0,0,,{\an8\pos(960,40)\fs50.5\fad(80,80)\1a&HFF&\3a&H48&\bord8\blur8}{\1c&HF8C64C&\3c&HF8C64C&}Do I want to start “my new LIFE”?
+Dialogue: 20,0:02:58.73,0:03:02.68,EN,,0,0,0,,{\an8\pos(960,40)\fs50.5\fad(80,80)\bord3.8\blur0.6}{\1c&HF8C64C&\3c&H28140C&}Do I want to start “my new LIFE”?
+Dialogue: 19,0:03:07.69,0:03:10.37,EN,,0,0,0,,{\an8\pos(960,40)\fs50.5\fad(80,80)\1a&HFF&\3a&H48&\bord8\blur8}{\1c&HF8C64C&\3c&HF8C64C&}What's gonna happen? Whatever happens,
+Dialogue: 20,0:03:07.69,0:03:10.37,EN,,0,0,0,,{\an8\pos(960,40)\fs50.5\fad(80,80)\bord3.8\blur0.6}{\1c&HF8C64C&\3c&H28140C&}What's gonna happen? Whatever happens,
+Dialogue: 19,0:03:10.37,0:03:16.42,EN,,0,0,0,,{\an8\pos(960,40)\fs50.5\fad(80,80)\1a&HFF&\3a&H48&\bord8\blur8}{\1c&HF8C64C&\3c&HF8C64C&}Search for your heart's desire
+Dialogue: 20,0:03:10.37,0:03:16.42,EN,,0,0,0,,{\an8\pos(960,40)\fs50.5\fad(80,80)\bord3.8\blur0.6}{\1c&HF8C64C&\3c&H28140C&}Search for your heart's desire
+Dialogue: 19,0:03:20.23,0:03:23.85,EN,,0,0,0,,{\an8\pos(960,40)\fs50.5\fad(80,80)\1a&HFF&\3a&H48&\bord8\blur8}{\1c&HF8C64C&\3c&HF8C64C&}Dou-Da? DOING!
+Dialogue: 20,0:03:20.23,0:03:23.85,EN,,0,0,0,,{\an8\pos(960,40)\fs50.5\fad(80,80)\bord3.8\blur0.6}{\1c&HF8C64C&\3c&H28140C&}Dou-Da? DOING!
+Dialogue: 20,0:00:08.20,0:00:09.40,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Hello, everyone!
+Dialogue: 21,0:00:08.20,0:00:09.40,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&HB07700&\bord2.9\blur0.4}Hello, everyone!
+Dialogue: 20,0:00:09.40,0:00:13.80,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}We're Ikizulive Club!
+Dialogue: 21,0:00:09.40,0:00:13.80,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&HB07700&\bord2.9\blur0.4}We're Ikizulive Club!
+Dialogue: 20,0:00:14.23,0:00:17.30,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Today is our dress rehearsal!
+Dialogue: 21,0:00:14.23,0:00:17.30,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\bord2.9\blur0.4}Today is our dress rehearsal!
+Dialogue: 20,0:00:26.20,0:00:29.50,EN,,0,0,0,,{\an2\pos(960,817)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Let's go one by one
+Dialogue: 21,0:00:26.20,0:00:29.50,EN,,0,0,0,,{\an2\pos(960,817)\fs56.1\3c&H28140C&\bord2.9\blur0.4}Let's go one by one
+Dialogue: 20,0:00:26.20,0:00:29.50,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}and say how fired up we are!
+Dialogue: 21,0:00:26.20,0:00:29.50,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&H28140C&\bord2.9\blur0.4}and say how fired up we are!
+Dialogue: 20,0:00:30.39,0:00:32.46,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Miracle-sama starts right here!
+Dialogue: 21,0:00:30.39,0:00:32.46,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&H7B3BCF&\bord2.9\blur0.4}Miracle-sama starts right here!
+Dialogue: 20,0:00:34.90,0:00:37.10,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}I'll give it a real summer feel!
+Dialogue: 21,0:00:34.90,0:00:37.10,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&H50820B&\bord2.9\blur0.4}I'll give it a real summer feel!
+Dialogue: 20,0:00:37.60,0:00:38.90,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Yay!
+Dialogue: 21,0:00:37.60,0:00:38.90,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&HB07700&\bord2.9\blur0.4}Yay!
+Dialogue: 20,0:00:40.40,0:00:44.60,EN,,0,0,0,,{\an2\pos(960,817)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Um, whatever goes wrong today is going
+Dialogue: 21,0:00:40.40,0:00:44.60,EN,,0,0,0,,{\an2\pos(960,817)\fs56.1\3c&HDA3693&\bord2.9\blur0.4}Um, whatever goes wrong today is going
+Dialogue: 20,0:00:40.40,0:00:44.60,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}to haunt me at the real show,
+Dialogue: 21,0:00:40.40,0:00:44.60,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&HDA3693&\bord2.9\blur0.4}to haunt me at the real show,
+Dialogue: 20,0:00:44.60,0:00:46.75,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}so I want to learn from my mistakes
+Dialogue: 21,0:00:44.60,0:00:46.75,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&HDA3693&\bord2.9\blur0.4}so I want to learn from my mistakes
+Dialogue: 20,0:00:46.75,0:00:49.10,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}and go into it having fun.
+Dialogue: 21,0:00:46.75,0:00:49.10,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&HDA3693&\bord2.9\blur0.4}and go into it having fun.
+Dialogue: 20,0:00:49.10,0:00:50.55,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Let's enjoy it!
+Dialogue: 21,0:00:49.10,0:00:50.55,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\bord2.9\blur0.4}Let's enjoy it!
+Dialogue: 20,0:00:51.20,0:00:55.30,EN,,0,0,0,,{\an2\pos(960,817)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}We're going to fill
+Dialogue: 21,0:00:51.20,0:00:55.30,EN,,0,0,0,,{\an2\pos(960,817)\fs56.1\3c&H7C1FD6&\bord2.9\blur0.4}We're going to fill
+Dialogue: 20,0:00:51.20,0:00:55.30,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}it with love and peace!
+Dialogue: 21,0:00:51.20,0:00:55.30,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&H7C1FD6&\bord2.9\blur0.4}it with love and peace!
+Dialogue: 20,0:00:58.20,0:01:01.60,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Um, I'm here to learn all I can.
+Dialogue: 21,0:00:58.20,0:01:01.60,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&H7E7066&\bord2.9\blur0.4}Um, I'm here to learn all I can.
+Dialogue: 20,0:01:04.90,0:01:09.60,EN,,0,0,0,,{\an2\pos(960,817)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}It's my first Anisama, so I want
+Dialogue: 21,0:01:04.90,0:01:09.60,EN,,0,0,0,,{\an2\pos(960,817)\fs56.1\3c&HA67B1F&\bord2.9\blur0.4}It's my first Anisama, so I want
+Dialogue: 20,0:01:04.90,0:01:09.60,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}to enjoy every bit of it.
+Dialogue: 21,0:01:04.90,0:01:09.60,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&HA67B1F&\bord2.9\blur0.4}to enjoy every bit of it.
+Dialogue: 20,0:01:13.75,0:01:15.50,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Oh, is it my turn?
+Dialogue: 21,0:01:13.75,0:01:15.50,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&H2623CF&\bord2.9\blur0.4}Oh, is it my turn?
+Dialogue: 20,0:01:16.90,0:01:23.00,EN,,0,0,0,,{\an2\pos(960,817)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}I'll do my best to get people
+Dialogue: 21,0:01:16.90,0:01:23.00,EN,,0,0,0,,{\an2\pos(960,817)\fs56.1\3c&H2623CF&\bord2.9\blur0.4}I'll do my best to get people
+Dialogue: 20,0:01:16.90,0:01:23.00,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}interested in Ikizulive!
+Dialogue: 21,0:01:16.90,0:01:23.00,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&H2623CF&\bord2.9\blur0.4}interested in Ikizulive!
+Dialogue: 20,0:01:26.10,0:01:28.90,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Everyone, feel the breeze with me!
+Dialogue: 21,0:01:26.10,0:01:28.90,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&H18843B&\bord2.9\blur0.4}Everyone, feel the breeze with me!
+Dialogue: 20,0:01:33.41,0:01:36.01,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}I'll make this a hot summer! Thank you!
+Dialogue: 21,0:01:33.41,0:01:36.01,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&HC8741A&\bord2.9\blur0.4}I'll make this a hot summer! Thank you!
+Dialogue: 20,0:01:38.90,0:01:42.40,EN,,0,0,0,,{\an2\pos(960,817)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}I'm going all out
+Dialogue: 21,0:01:38.90,0:01:42.40,EN,,0,0,0,,{\an2\pos(960,817)\fs56.1\3c&H006F94&\bord2.9\blur0.4}I'm going all out
+Dialogue: 20,0:01:38.90,0:01:42.40,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}to enjoy Animelo Summer Live!
+Dialogue: 21,0:01:38.90,0:01:42.40,EN,,0,0,0,,{\an2\pos(960,866)\fs56.1\3c&H006F94&\bord2.9\blur0.4}to enjoy Animelo Summer Live!
+Dialogue: 20,0:01:50.20,0:01:52.40,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}And with that, we'll do our best!
+Dialogue: 21,0:01:50.20,0:01:52.40,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\bord2.9\blur0.4}And with that, we'll do our best!
+Dialogue: 20,0:01:54.42,0:01:55.60,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}We'll do our best!
+Dialogue: 21,0:01:54.42,0:01:55.60,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&HB07700&\bord2.9\blur0.4}We'll do our best!
+Dialogue: 20,0:01:55.60,0:01:57.40,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Hey, hey, hooray!
+Dialogue: 21,0:01:55.60,0:01:57.40,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&HB07700&\bord2.9\blur0.4}Hey, hey, hooray!
+Dialogue: 20,0:01:59.60,0:02:01.50,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Be sure to watch!
+Dialogue: 21,0:01:59.60,0:02:01.50,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&HB07700&\bord2.9\blur0.4}Be sure to watch!
+Dialogue: 20,0:02:05.08,0:02:06.45,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Be sure to watch!
+Dialogue: 21,0:02:05.08,0:02:06.45,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&HB07700&\bord2.9\blur0.4}Be sure to watch!
+Dialogue: 20,0:02:16.60,0:02:18.95,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Hello, Anisama!
+Dialogue: 21,0:02:16.60,0:02:18.95,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H006F94&\bord2.9\blur0.4}Hello, Anisama!
+Dialogue: 20,0:02:18.95,0:02:21.65,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}We're Ikizulive Club! Nice to meet you!
+Dialogue: 21,0:02:18.95,0:02:21.65,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&HB07700&\bord2.9\blur0.4}We're Ikizulive Club! Nice to meet you!
+Dialogue: 20,0:02:34.47,0:02:37.00,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}After this, it's the real Anisama!
+Dialogue: 21,0:02:34.47,0:02:37.00,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H006F94&\bord2.9\blur0.4}After this, it's the real Anisama!
+Dialogue: 20,0:02:39.86,0:02:42.80,EN,,0,0,0,,{\an2\pos(960,967)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}We'll give it everything
+Dialogue: 21,0:02:39.86,0:02:42.80,EN,,0,0,0,,{\an2\pos(960,967)\fs56.1\3c&H28140C&\bord2.9\blur0.4}We'll give it everything
+Dialogue: 20,0:02:39.86,0:02:42.80,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}we've got, together.
+Dialogue: 21,0:02:39.86,0:02:42.80,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\bord2.9\blur0.4}we've got, together.
+Dialogue: 20,0:02:42.80,0:02:44.95,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}We'll do our best!
+Dialogue: 21,0:02:42.80,0:02:44.95,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&HB07700&\bord2.9\blur0.4}We'll do our best!
+Dialogue: 20,0:02:45.25,0:02:46.70,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}I'll do my best!
+Dialogue: 21,0:02:45.25,0:02:46.70,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\bord2.9\blur0.4}I'll do my best!
+Dialogue: 20,0:02:48.05,0:02:49.85,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}I'll do my best!
+Dialogue: 21,0:02:48.05,0:02:49.85,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\bord2.9\blur0.4}I'll do my best!
+Dialogue: 20,0:02:49.90,0:02:51.20,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}I'll do my best!
+Dialogue: 21,0:02:49.90,0:02:51.20,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\bord2.9\blur0.4}I'll do my best!
+Dialogue: 20,0:02:51.20,0:02:52.35,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}I'll do my best!
+Dialogue: 21,0:02:51.20,0:02:52.35,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\bord2.9\blur0.4}I'll do my best!
+Dialogue: 20,0:02:52.35,0:02:53.65,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}I'll do my best!
+Dialogue: 21,0:02:52.35,0:02:53.65,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\bord2.9\blur0.4}I'll do my best!
+Dialogue: 20,0:03:24.65,0:03:26.35,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}REGAIN AGAIN LLLLOVE!
+Dialogue: 21,0:03:24.65,0:03:26.35,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\bord2.9\blur0.4}REGAIN AGAIN LLLLOVE!
+Dialogue: 20,0:03:26.35,0:03:30.00,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Let us hear you, even louder!
+Dialogue: 21,0:03:26.35,0:03:30.00,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\bord2.9\blur0.4}Let us hear you, even louder!
+Dialogue: 20,0:03:49.80,0:03:53.20,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}That was Ikizulive Club! Thank you!
+Dialogue: 21,0:03:49.80,0:03:53.20,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&HB07700&\bord2.9\blur0.4}That was Ikizulive Club! Thank you!
+Dialogue: 20,0:03:53.30,0:03:55.30,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&H28140C&\1c&H28140C&\bord4.3\blur0.8\alpha&H38&}Thank you so much!
+Dialogue: 21,0:03:53.30,0:03:55.30,EN,,0,0,0,,{\an2\pos(960,1016)\fs56.1\3c&HB07700&\bord2.9\blur0.4}Thank you so much!
+Dialogue: 30,0:00:29.10,0:00:32.30,EN,,0,0,0,,{\an1\pos(1236,1012)\fs46.3\3c&H28140C&\bord2.4\blur0.6\fad(120,120)}Aiha Sakano as Miracle Kanazawa
+Dialogue: 30,0:00:35.00,0:00:38.20,EN,,0,0,0,,{\an1\pos(1236,1012)\fs46.3\3c&H28140C&\bord2.4\blur0.6\fad(120,120)}Honoka Kotomori as Midori Yamada
+Dialogue: 30,0:00:40.50,0:00:48.80,EN,,0,0,0,,{\an1\pos(1236,1012)\fs46.3\3c&H28140C&\bord2.4\blur0.6\fad(120,120)}Ria Seko as Noriko Chofu
+Dialogue: 30,0:00:51.30,0:00:56.00,EN,,0,0,0,,{\an1\pos(1236,1012)\fs46.3\3c&H28140C&\bord2.4\blur0.6\fad(120,120)}Akane Amasawa as Aurora Konohana
+Dialogue: 30,0:00:58.00,0:01:03.40,EN,,0,0,0,,{\an1\pos(1236,1012)\fs46.3\3c&H28140C&\bord2.4\blur0.6\fad(120,120)}Aoi Suzunose as Shion Sasaki
+Dialogue: 30,0:01:05.00,0:01:10.20,EN,,0,0,0,,{\an1\pos(1236,1012)\fs46.3\3c&H28140C&\bord2.4\blur0.6\fad(120,120)}Yuki Okumura as Yukuri Harumiya
+Dialogue: 30,0:01:15.40,0:01:23.00,EN,,0,0,0,,{\an1\pos(1236,1012)\fs46.3\3c&H28140C&\bord2.4\blur0.6\fad(120,120)}Kokoro Fujino as Hanabi Komagata
+Dialogue: 30,0:01:25.50,0:01:30.10,EN,,0,0,0,,{\an1\pos(1236,1012)\fs46.3\3c&H28140C&\bord2.4\blur0.6\fad(120,120)}Seri Miyano as Akira Goto
+Dialogue: 30,0:01:33.00,0:01:37.20,EN,,0,0,0,,{\an1\pos(1236,1012)\fs46.3\3c&H28140C&\bord2.4\blur0.6\fad(120,120)}Rina Endo as Mai Azabu
+Dialogue: 30,0:01:38.90,0:01:44.70,EN,,0,0,0,,{\an1\pos(1236,1012)\fs46.3\3c&H28140C&\bord2.4\blur0.6\fad(120,120)}Honon Ayasaki as Polka Takahashi
