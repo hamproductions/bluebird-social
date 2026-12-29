@@ -1,4 +1,6 @@
 const CHECK_INTERVAL = 60 * 60 * 1000; // 1 hour
+const BASE = self.registration.scope;
+const ICON = new URL('pwa-192x192.png', BASE).href;
 
 const TRANSLATIONS = {
   en: {
@@ -20,7 +22,7 @@ let currentLanguage = 'en';
 
 async function checkForUpdates() {
   try {
-    const response = await fetch(new URL('/tweets/months-years.json', self.location.origin).href);
+    const response = await fetch(new URL('tweets/months-years.json', BASE).href);
     if (!response.ok) return;
 
     const data = await response.json();
@@ -29,7 +31,8 @@ async function checkForUpdates() {
     const currentDataStr = JSON.stringify(data);
     const lastDataStr = lastKnownData ? JSON.stringify(lastKnownData) : null;
 
-    const clients = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+    const clients = (await self.clients.matchAll({ type: 'window', includeUncontrolled: true }))
+      .filter((client) => client.url.startsWith(BASE));
     
     // Check if app is open and visible
     const isAppVisible = clients.some(client => client.visibilityState === 'visible');
@@ -50,7 +53,7 @@ async function checkForUpdates() {
             const texts = TRANSLATIONS[currentLanguage] || TRANSLATIONS['en'];
             self.registration.showNotification(texts.title, {
               body: texts.body,
-              icon: '/pwa-192x192.png',
+              icon: ICON,
               requireInteraction: true
             });
         }
@@ -74,7 +77,7 @@ self.addEventListener('message', (event) => {
       console.log('SW: Permission granted, attempting to show notification...');
       self.registration.showNotification('Bluebird Social', {
         body: 'Notifications work.',
-        icon: '/pwa-192x192.png',
+        icon: ICON,
         requireInteraction: true // Keep it visible
       })
       .then(() => {
@@ -117,7 +120,21 @@ self.addEventListener('install', () => {
   self.skipWaiting();
 });
 
-self.addEventListener('activate', () => {
-    event.waitUntil(clients.claim());
+async function emptyStoredPages() {
+  const requests = await (await caches.open('pages')).keys();
+  await caches.delete('pages');
+  await clients.claim();
+  return requests.map((request) => request.url);
+}
+
+async function storePagesAgain(urls) {
+  const cache = await caches.open('pages');
+  await Promise.allSettled(urls.map((url) => cache.add(new Request(url, { cache: 'reload' }))));
+}
+
+self.addEventListener('activate', (event) => {
+    const emptied = emptyStoredPages();
+    event.waitUntil(emptied);
+    emptied.then(storePagesAgain);
     checkForUpdates();
 });
